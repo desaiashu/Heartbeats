@@ -1,0 +1,142 @@
+{
+  "metadata": {
+    "id": "xkoihe",
+    "name": "Heartbeats",
+    "createdAt": "",
+    "modifiedAt": ""
+  },
+  "markers": {
+    "yqd": {
+      "id": "yqd",
+      "name": "Verse",
+      "beat": 0.0
+    },
+    "rxx": {
+      "id": "rxx",
+      "name": "Chorus",
+      "beat": 128.0
+    },
+    "fma": {
+      "id": "fma",
+      "name": "Verse",
+      "beat": 288.0
+    },
+    "iiu": {
+      "id": "iiu",
+      "name": "Pre-chorus",
+      "beat": 352.0
+    },
+    "asw": {
+      "id": "asw",
+      "name": "Chorus",
+      "beat": 384.0
+    },
+    "dad": {
+      "id": "dad",
+      "name": "Bridge",
+      "beat": 512.0
+    },
+    "xer": {
+      "id": "xer",
+      "name": "Pre-chorus",
+      "beat": 736.0
+    },
+    "ldw": {
+      "id": "ldw",
+      "name": "Chorus",
+      "beat": 768.0
+    },
+    "xdj": {
+      "id": "xdj",
+      "name": "Outro",
+      "beat": 864.0
+    },
+    "fns": {
+      "id": "fns",
+      "name": "End",
+      "beat": 928.0
+    },
+    "xea": {
+      "id": "xea",
+      "name": "Start",
+      "beat": 1024.0
+    },
+    "hrh": {
+      "id": "hrh",
+      "name": "Chorus",
+      "beat": 1088.0
+    },
+    "zif": {
+      "id": "zif",
+      "name": "Chorus",
+      "beat": 1248.0
+    },
+    "cst": {
+      "id": "cst",
+      "name": "Bridge",
+      "beat": 1376.0
+    },
+    "yul": {
+      "id": "yul",
+      "name": "Chorus",
+      "beat": 1632.0
+    },
+    "mkq": {
+      "id": "mkq",
+      "name": "Outro",
+      "beat": 1728.0
+    },
+    "vlq": {
+      "id": "vlq",
+      "name": "End",
+      "beat": 1792.0
+    }
+  },
+  "regions": {},
+  "engineConfig": {
+    "sampleRate": 48000.0,
+    "bufferSize": 512
+  },
+  "trackAppearance": {},
+  "embeddedTemplates": {},
+  "videoFilePath": null,
+  "spaces": [
+    {
+      "id": "space-yfgimp",
+      "view": "arrange",
+      "name": "Record",
+      "mixerStage": "record"
+    },
+    {
+      "id": "space-vsfvcz",
+      "view": "palette",
+      "name": "Sound Design"
+    },
+    {
+      "id": "space-rtajrn",
+      "view": "arrange",
+      "name": "Compose",
+      "mixerStage": "compose"
+    },
+    {
+      "id": "space-ghdugd",
+      "view": "arrange",
+      "name": "Mix",
+      "mixerStage": "mix"
+    },
+    {
+      "id": "space-pigihy",
+      "view": "arrange",
+      "name": "Master",
+      "mixerStage": "master"
+    },
+    {
+      "id": "space-obneph",
+      "view": "perform"
+    },
+    {
+      "id": "space-ijapdi",
+      "view": "custom"
+    }
+  ]
+}

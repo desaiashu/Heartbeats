@@ -1,0 +1,605 @@
+{
+  "name": "Heartbeats",
+  "bpm": 120.0,
+  "scale": {
+    "division": "12tet",
+    "system": "western",
+    "root": "C",
+    "mode": "chromatic",
+    "justAnchor": false
+  },
+  "timeSigNumerator": 4,
+  "timeSigDenominator": 4,
+  "tracks": {
+    "taa": {
+      "id": "taa",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tab": {
+      "id": "tab",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tac": {
+      "id": "tac",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tad": {
+      "id": "tad",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tae": {
+      "id": "tae",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "taf": {
+      "id": "taf",
+      "name": "Pad",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0,
+      "delayMs": -30.0
+    },
+    "tag": {
+      "id": "tag",
+      "name": "Pad",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0,
+      "delayMs": -87.0
+    },
+    "tah": {
+      "id": "tah",
+      "name": "Pad",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0,
+      "delayMs": 100.0
+    },
+    "tai": {
+      "id": "tai",
+      "name": "11-Kaiser Permanente San Francisco Medical Center",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "taj": {
+      "id": "taj",
+      "name": "sidechain",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tak": {
+      "id": "tak",
+      "name": "kick",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tal": {
+      "id": "tal",
+      "name": "kick",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tam": {
+      "id": "tam",
+      "name": "16-KORG MS-20 V",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tan": {
+      "id": "tan",
+      "name": "piano",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tao": {
+      "id": "tao",
+      "name": "bass",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tap": {
+      "id": "tap",
+      "name": "snare",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0,
+      "delayMs": -20.0
+    },
+    "taq": {
+      "id": "taq",
+      "name": "matriarch -m",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tar": {
+      "id": "tar",
+      "name": "juno -m",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tas": {
+      "id": "tas",
+      "name": "sub37 -m",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tat": {
+      "id": "tat",
+      "name": "polybrute -m",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tau": {
+      "id": "tau",
+      "name": "piano -m",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tav": {
+      "id": "tav",
+      "name": "juno -e",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "taw": {
+      "id": "taw",
+      "name": "heartbeat",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tax": {
+      "id": "tax",
+      "name": "heartbeat",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tay": {
+      "id": "tay",
+      "name": "29-Skaka",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "taz": {
+      "id": "taz",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tba": {
+      "id": "tba",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tbb": {
+      "id": "tbb",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tbc": {
+      "id": "tbc",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tbd": {
+      "id": "tbd",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tbe": {
+      "id": "tbe",
+      "name": "matriarch",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0,
+      "delayMs": -5.920000076293945
+    },
+    "tbf": {
+      "id": "tbf",
+      "name": "sub37",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0,
+      "delayMs": -5.920000076293945
+    },
+    "tbg": {
+      "id": "tbg",
+      "name": "38-Surge",
+      "trackType": "midi",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tbh": {
+      "id": "tbh",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tbi": {
+      "id": "tbi",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tbj": {
+      "id": "tbj",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "tbk": {
+      "id": "tbk",
+      "name": "Audio",
+      "trackType": "audio",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "raa": {
+      "id": "raa",
+      "name": "A-hall",
+      "trackType": "return",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "rab": {
+      "id": "rab",
+      "name": "B-plate",
+      "trackType": "return",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "rac": {
+      "id": "rac",
+      "name": "C-delay",
+      "trackType": "return",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "aph": {
+      "id": "aph",
+      "name": "2-Group",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "fnp": {
+      "id": "fnp",
+      "name": "midi",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "xpo": {
+      "id": "xpo",
+      "name": "30-Group",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "fqr": {
+      "id": "fqr",
+      "name": "Atmosphere",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    },
+    "nxg": {
+      "id": "nxg",
+      "name": "12-Group",
+      "trackType": "group",
+      "auditionLane": null,
+      "takeLaneCount": 0,
+      "audioFlipped": false,
+      "dubState": "empty",
+      "audioTakeLaneCount": 0
+    }
+  },
+  "trackOrder": [
+    "fqr",
+    "aph",
+    "taa",
+    "tab",
+    "tac",
+    "tad",
+    "tae",
+    "taf",
+    "tag",
+    "tah",
+    "tai",
+    "nxg",
+    "taj",
+    "tak",
+    "tal",
+    "tam",
+    "tan",
+    "tao",
+    "tap",
+    "fnp",
+    "taq",
+    "tar",
+    "tas",
+    "tat",
+    "tau",
+    "tav",
+    "taw",
+    "tax",
+    "tay",
+    "xpo",
+    "taz",
+    "tba",
+    "tbb",
+    "tbc",
+    "tbd",
+    "tbe",
+    "tbf",
+    "tbg",
+    "tbh",
+    "tbi",
+    "tbj",
+    "tbk",
+    "raa",
+    "rab",
+    "rac"
+  ],
+  "groups": {
+    "aph": {
+      "id": "aph",
+      "members": [
+        "taa",
+        "tab",
+        "tac",
+        "tad",
+        "tae"
+      ]
+    },
+    "fnp": {
+      "id": "fnp",
+      "members": [
+        "taq",
+        "tar",
+        "tas",
+        "tat",
+        "tau",
+        "tav"
+      ]
+    },
+    "xpo": {
+      "id": "xpo",
+      "members": [
+        "taz",
+        "tba",
+        "tbb",
+        "tbc"
+      ]
+    },
+    "fqr": {
+      "id": "fqr",
+      "members": [
+        "aph",
+        "taf",
+        "tag",
+        "tah",
+        "tai"
+      ]
+    },
+    "nxg": {
+      "id": "nxg",
+      "members": [
+        "taj",
+        "tak",
+        "tal",
+        "tam",
+        "tan",
+        "tao",
+        "tap",
+        "fnp",
+        "taw",
+        "tax",
+        "tay",
+        "xpo"
+      ]
+    }
+  },
+  "sections": {
+    "oza": {
+      "id": "oza",
+      "name": "song",
+      "startBeat": 0.0,
+      "lengthBeats": 9072.0,
+      "scale": null,
+      "activeVariation": 0,
+      "variationCount": 0
+    }
+  },
+  "tempoMarkers": [],
+  "keyMarkers": [],
+  "timeSigMarkers": [],
+  "arrangements": [
+    {
+      "id": "arr-1",
+      "name": "Arrangement 1",
+      "trackIds": [],
+      "bird": "bird/arrangement-1.bird"
+    }
+  ],
+  "spatialMode": false,
+  "speakerMaps": {},
+  "speakerLevels": {},
+  "speakerMutes": {},
+  "outputBusGains": {},
+  "outputBusMutes": {}
+}

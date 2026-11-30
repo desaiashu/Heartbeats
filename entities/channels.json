@@ -1,0 +1,632 @@
+{
+  "taa": {
+    "gain": 0.6918309330940247,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tab": {
+    "gain": 0.8912508487701416,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tac": {
+    "gain": 1.2302688360214233,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tad": {
+    "gain": 0.8222426772117615,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tae": {
+    "gain": 0.630957305431366,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "taf": {
+    "gain": 0.21819275617599487,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tag": {
+    "gain": 0.029778767377138138,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tah": {
+    "gain": 0.24600405991077423,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tai": {
+    "gain": 0.7161433100700378,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "taj": {
+    "gain": 1.0,
+    "pan": -5.960464477539063e-8,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tak": {
+    "gain": 0.25118860602378845,
+    "pan": -5.960464477539063e-8,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tal": {
+    "gain": 0.23988328874111176,
+    "pan": -5.960464477539063e-8,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tam": {
+    "gain": 0.23988328874111176,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tan": {
+    "gain": 0.7244359254837036,
+    "pan": -5.960464477539063e-8,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tao": {
+    "gain": 0.2786121368408203,
+    "pan": -5.960464477539063e-8,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tap": {
+    "gain": 1.6032453775405884,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "taq": {
+    "gain": 0.0003162277571391314,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tar": {
+    "gain": 0.0003162277571391314,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tas": {
+    "gain": 0.0003162277571391314,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tat": {
+    "gain": 0.0003162277571391314,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tau": {
+    "gain": 0.0003162277571391314,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tav": {
+    "gain": 0.0003162277571391314,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "taw": {
+    "gain": 1.9952623844146729,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tax": {
+    "gain": 0.4415704607963562,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tay": {
+    "gain": 0.3548133373260498,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "taz": {
+    "gain": 0.17782795429229736,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tba": {
+    "gain": 1.0,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbb": {
+    "gain": 1.0,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbc": {
+    "gain": 1.0,
+    "pan": -0.005693197250366211,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbd": {
+    "gain": 1.0,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbe": {
+    "gain": 1.0,
+    "pan": -5.960464477539063e-8,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbf": {
+    "gain": 0.8912508487701416,
+    "pan": -5.960464477539063e-8,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbg": {
+    "gain": 0.06309572607278824,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbh": {
+    "gain": 1.0,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbi": {
+    "gain": 1.0,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbj": {
+    "gain": 0.7585775852203369,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": true,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "tbk": {
+    "gain": 1.0,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "aph": {
+    "gain": 0.2917426824569702,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "fnp": {
+    "gain": 1.0,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "xpo": {
+    "gain": 0.5011872053146362,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "fqr": {
+    "gain": 0.6531305313110352,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  },
+  "nxg": {
+    "gain": 1.0,
+    "pan": 0.0,
+    "inputGainDb": 0.0,
+    "preampModel": "clean",
+    "muted": false,
+    "solo": false,
+    "spatial": {
+      "azimuth": 0.0,
+      "elevation": 0.0,
+      "distance": 1.0
+    },
+    "channelFormat": "stereo",
+    "monoSource": "sum"
+  }
+}
