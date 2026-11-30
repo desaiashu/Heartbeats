@@ -1402,9 +1402,9 @@
     "id": "zafg",
     "trackId": "tag",
     "name": "polybrute 3",
-    "startBeat": 736.0,
-    "lengthBeats": 32.0,
-    "offsetBeats": 1536.0,
+    "startBeat": 320.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 1568.0,
     "source": {
       "type": "Audio",
       "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
@@ -1448,9 +1448,9 @@
     "id": "zafw",
     "trackId": "tag",
     "name": "polybrute 3",
-    "startBeat": 4064.0,
-    "lengthBeats": 5008.0,
-    "offsetBeats": 1600.0,
+    "startBeat": 1408.0,
+    "lengthBeats": 96.0,
+    "offsetBeats": 1568.0,
     "source": {
       "type": "Audio",
       "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
@@ -1483,11 +1483,7 @@
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
     "fadeCurve": 1.0,
-    "loopEnabled": true,
-    "loopRegion": {
-      "startBeats": 1536.0,
-      "endBeats": 1664.0
-    },
+    "loopEnabled": false,
     "reversed": false,
     "swing": {
       "amount": 0.0,
@@ -1496,11 +1492,11 @@
   },
   "zagh": {
     "id": "zagh",
-    "trackId": "tah",
+    "trackId": "tag",
     "name": "polybrute 3",
-    "startBeat": 544.0,
-    "lengthBeats": 96.0,
-    "offsetBeats": 800.0,
+    "startBeat": 16280.0,
+    "lengthBeats": 2244.0,
+    "offsetBeats": 768.0,
     "source": {
       "type": "Audio",
       "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
@@ -1524,7 +1520,8 @@
       },
       "beatGridUserEdited": true,
       "gridAnchorBeat": null,
-      "gridDownbeatBeat": 0.0
+      "gridDownbeatBeat": 0.0,
+      "pitchSemitones": 7.0
     },
     "araEnabled": false,
     "araBypassed": false,
@@ -1532,7 +1529,11 @@
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
     "fadeCurve": 1.0,
-    "loopEnabled": false,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 768.0,
+      "endBeats": 832.0
+    },
     "reversed": false,
     "swing": {
       "amount": 0.0,
@@ -1543,7 +1544,7 @@
     "id": "zagx",
     "trackId": "tah",
     "name": "polybrute 3",
-    "startBeat": 1696.0,
+    "startBeat": 832.0,
     "lengthBeats": 96.0,
     "offsetBeats": 800.0,
     "source": {
@@ -1586,23 +1587,35 @@
   },
   "zahe": {
     "id": "zahe",
-    "trackId": "tai",
-    "name": "11-Kaiser Permanente San Francisco Medical Center - clip",
-    "startBeat": 128.0,
-    "lengthBeats": 96.0,
-    "offsetBeats": 0.0,
+    "trackId": "tah",
+    "name": "polybrute 3",
+    "startBeat": 1376.0,
+    "lengthBeats": 32.0,
+    "offsetBeats": 864.0,
     "source": {
-      "type": "Midi",
-      "notes": [
-        {
-          "id": "ncsaad",
-          "note": 72,
-          "velocity": 92,
-          "beat": 3.25,
-          "durationBeats": 1.0,
-          "channel": 0
-        }
-      ]
+      "type": "Audio",
+      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 53856000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
     },
     "araEnabled": false,
     "araBypassed": false,
@@ -1610,11 +1623,7 @@
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
     "fadeCurve": 1.0,
-    "loopEnabled": true,
-    "loopRegion": {
-      "startBeats": 0.0,
-      "endBeats": 8.0
-    },
+    "loopEnabled": false,
     "reversed": false,
     "swing": {
       "amount": 0.0,
@@ -1625,14 +1634,14 @@
     "id": "zahu",
     "trackId": "tai",
     "name": "11-Kaiser Permanente San Francisco Medical Center - clip",
-    "startBeat": 1376.0,
+    "startBeat": 64.0,
     "lengthBeats": 32.0,
     "offsetBeats": 0.0,
     "source": {
       "type": "Midi",
       "notes": [
         {
-          "id": "dyivvc",
+          "id": "ugfwtv",
           "note": 72,
           "velocity": 92,
           "beat": 3.25,
@@ -1660,16 +1669,53 @@
   },
   "zaif": {
     "id": "zaif",
-    "trackId": "taj",
-    "name": "sidechain - clip",
-    "startBeat": 1056.0,
-    "lengthBeats": 32.0,
+    "trackId": "tai",
+    "name": "11-Kaiser Permanente San Francisco Medical Center - clip",
+    "startBeat": 832.0,
+    "lengthBeats": 96.0,
     "offsetBeats": 0.0,
     "source": {
       "type": "Midi",
       "notes": [
         {
-          "id": "npggpc",
+          "id": "sztzrm",
+          "note": 72,
+          "velocity": 92,
+          "beat": 3.25,
+          "durationBeats": 1.0,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 8.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaiv": {
+    "id": "zaiv",
+    "trackId": "taj",
+    "name": "sidechain - clip",
+    "startBeat": 512.0,
+    "lengthBeats": 416.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "fbuoiy",
           "note": 60,
           "velocity": 100,
           "beat": 0.0,
@@ -1677,7 +1723,7 @@
           "channel": 0
         },
         {
-          "id": "vnjrkb",
+          "id": "fiubhq",
           "note": 60,
           "velocity": 100,
           "beat": 1.0,
@@ -1685,7 +1731,7 @@
           "channel": 0
         },
         {
-          "id": "ovvjjo",
+          "id": "umgpje",
           "note": 60,
           "velocity": 100,
           "beat": 2.0,
@@ -1693,7 +1739,7 @@
           "channel": 0
         },
         {
-          "id": "hunaur",
+          "id": "dlaupq",
           "note": 60,
           "velocity": 100,
           "beat": 3.0,
@@ -1719,95 +1765,18 @@
       "mode": "eighth"
     }
   },
-  "zaiv": {
-    "id": "zaiv",
-    "trackId": "tak",
-    "name": "kick - clip",
-    "startBeat": 1024.0,
-    "lengthBeats": 30.0,
-    "offsetBeats": 0.0,
-    "source": {
-      "type": "Midi",
-      "notes": [
-        {
-          "id": "qowbgs",
-          "note": 36,
-          "velocity": 100,
-          "beat": 0.0,
-          "durationBeats": 0.25,
-          "channel": 0
-        },
-        {
-          "id": "imaptl",
-          "note": 36,
-          "velocity": 100,
-          "beat": 1.0,
-          "durationBeats": 0.25,
-          "channel": 0
-        },
-        {
-          "id": "jiycin",
-          "note": 36,
-          "velocity": 41,
-          "beat": 1.5,
-          "durationBeats": 0.13071069555444556,
-          "channel": 0
-        },
-        {
-          "id": "zabhmw",
-          "note": 36,
-          "velocity": 100,
-          "beat": 2.0,
-          "durationBeats": 0.25,
-          "channel": 0
-        },
-        {
-          "id": "dihxdz",
-          "note": 36,
-          "velocity": 25,
-          "beat": 2.25,
-          "durationBeats": 0.25,
-          "channel": 0
-        },
-        {
-          "id": "trbjts",
-          "note": 36,
-          "velocity": 100,
-          "beat": 3.0,
-          "durationBeats": 0.25,
-          "channel": 0
-        }
-      ]
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 1.0,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": true,
-    "loopRegion": {
-      "startBeats": 0.0,
-      "endBeats": 4.0
-    },
-    "reversed": false,
-    "swing": {
-      "amount": 0.06639999896287918,
-      "mode": "eighth"
-    }
-  },
   "zajk": {
     "id": "zajk",
-    "trackId": "tal",
+    "trackId": "tak",
     "name": "kick - clip",
-    "startBeat": 384.0,
+    "startBeat": 448.0,
     "lengthBeats": 64.0,
     "offsetBeats": 0.0,
     "source": {
       "type": "Midi",
       "notes": [
         {
-          "id": "jymgcr",
+          "id": "pwssav",
           "note": 36,
           "velocity": 100,
           "beat": 0.0,
@@ -1815,7 +1784,7 @@
           "channel": 0
         },
         {
-          "id": "amoihs",
+          "id": "wwgtjm",
           "note": 36,
           "velocity": 100,
           "beat": 1.0,
@@ -1823,7 +1792,7 @@
           "channel": 0
         },
         {
-          "id": "yaupvg",
+          "id": "gzaoms",
           "note": 36,
           "velocity": 41,
           "beat": 1.5,
@@ -1831,7 +1800,7 @@
           "channel": 0
         },
         {
-          "id": "zgnujn",
+          "id": "fpopsi",
           "note": 36,
           "velocity": 100,
           "beat": 2.0,
@@ -1839,7 +1808,7 @@
           "channel": 0
         },
         {
-          "id": "pgmpsi",
+          "id": "lvvcna",
           "note": 36,
           "velocity": 25,
           "beat": 2.25,
@@ -1847,7 +1816,7 @@
           "channel": 0
         },
         {
-          "id": "kzxgfu",
+          "id": "lijilu",
           "note": 36,
           "velocity": 100,
           "beat": 3.0,
@@ -1875,20 +1844,453 @@
   },
   "zakl": {
     "id": "zakl",
-    "trackId": "tam",
-    "name": "KORG MS-20 V 4",
-    "startBeat": 1056.0,
-    "lengthBeats": 29.0,
+    "trackId": "tal",
+    "name": "kick - clip",
+    "startBeat": 1024.0,
+    "lengthBeats": 4.0,
     "offsetBeats": 0.0,
     "source": {
       "type": "Midi",
       "notes": [
         {
-          "id": "yapuzp",
-          "note": 38,
+          "id": "htdrfy",
+          "note": 64,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "qsmxfx",
+          "note": 64,
+          "velocity": 100,
+          "beat": 1.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "xczykp",
+          "note": 64,
+          "velocity": 41,
+          "beat": 1.5,
+          "durationBeats": 0.13071069555444556,
+          "channel": 0
+        },
+        {
+          "id": "fageee",
+          "note": 64,
+          "velocity": 100,
+          "beat": 2.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "vewdlh",
+          "note": 64,
+          "velocity": 25,
+          "beat": 2.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "nhtpmw",
+          "note": 64,
+          "velocity": 100,
+          "beat": 3.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.06639999896287918,
+      "mode": "eighth"
+    }
+  },
+  "zali": {
+    "id": "zali",
+    "trackId": "tam",
+    "name": "Piano V3 2",
+    "startBeat": 921.6746667395105,
+    "lengthBeats": 102.32533326048951,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "cnovfj",
+          "note": 41,
+          "velocity": 30,
+          "beat": 6.453833146020656,
+          "durationBeats": 0.12233339577089578,
+          "channel": 0,
+          "releaseVelocity": 38
+        },
+        {
+          "id": "pwhpff",
+          "note": 36,
+          "velocity": 76,
+          "beat": 8.78612481268732,
+          "durationBeats": 1.0522500936563437,
+          "channel": 0,
+          "releaseVelocity": 34
+        },
+        {
+          "id": "ahteit",
+          "note": 41,
+          "velocity": 76,
+          "beat": 9.79024985431235,
+          "durationBeats": 0.9485418227605728,
+          "channel": 0,
+          "releaseVelocity": 10
+        },
+        {
+          "id": "okwadt",
+          "note": 40,
+          "velocity": 80,
+          "beat": 12.927916614635365,
+          "durationBeats": 0.7803750936563436,
+          "channel": 0,
+          "releaseVelocity": 39
+        },
+        {
+          "id": "egsvzy",
+          "note": 41,
+          "velocity": 85,
+          "beat": 13.690083354145855,
+          "durationBeats": 0.3810416146353646,
+          "channel": 0,
+          "releaseVelocity": 37
+        },
+        {
+          "id": "izenqs",
+          "note": 45,
+          "velocity": 63,
+          "beat": 20.885625052031315,
+          "durationBeats": 0.8551664481351982,
+          "channel": 0,
+          "releaseVelocity": 42
+        },
+        {
+          "id": "mtzxfr",
+          "note": 41,
+          "velocity": 80,
+          "beat": 21.659249864718618,
+          "durationBeats": 0.7019168331668332,
+          "channel": 0,
+          "releaseVelocity": 29
+        },
+        {
+          "id": "sbqzxr",
+          "note": 40,
+          "velocity": 73,
+          "beat": 22.449083208458205,
+          "durationBeats": 1.8707917082917083,
+          "channel": 0,
+          "releaseVelocity": 59
+        },
+        {
+          "id": "whkvnp",
+          "note": 36,
           "velocity": 90,
-          "beat": 0.09137503121883128,
-          "durationBeats": 28.90862496878117,
+          "beat": 28.41095831252082,
+          "durationBeats": 0.5097498855311355,
+          "channel": 0,
+          "releaseVelocity": 37
+        },
+        {
+          "id": "geizbg",
+          "note": 35,
+          "velocity": 66,
+          "beat": 29.01808321886446,
+          "durationBeats": 0.6361666978854479,
+          "channel": 0,
+          "releaseVelocity": 63
+        },
+        {
+          "id": "bvntjl",
+          "note": 36,
+          "velocity": 75,
+          "beat": 29.787541625041627,
+          "durationBeats": 0.9686248647186148,
+          "channel": 0,
+          "releaseVelocity": 29
+        },
+        {
+          "id": "qwzaoi",
+          "note": 36,
+          "velocity": 97,
+          "beat": 36.32766660422911,
+          "durationBeats": 0.6008749063436564,
+          "channel": 0,
+          "releaseVelocity": 47
+        },
+        {
+          "id": "aucodm",
+          "note": 40,
+          "velocity": 98,
+          "beat": 37.097291510572774,
+          "durationBeats": 0.48325008325008323,
+          "channel": 0,
+          "releaseVelocity": 46
+        },
+        {
+          "id": "auvbmu",
+          "note": 41,
+          "velocity": 97,
+          "beat": 37.90329150016652,
+          "durationBeats": 1.2367918539793539,
+          "channel": 0,
+          "releaseVelocity": 9
+        },
+        {
+          "id": "ukzbww",
+          "note": 41,
+          "velocity": 74,
+          "beat": 44.33158326048951,
+          "durationBeats": 0.6067916458541458,
+          "channel": 0,
+          "releaseVelocity": 47
+        },
+        {
+          "id": "csubgq",
+          "note": 40,
+          "velocity": 85,
+          "beat": 45.00675002081252,
+          "durationBeats": 0.7095831252081252,
+          "channel": 0,
+          "releaseVelocity": 93
+        },
+        {
+          "id": "inbvrh",
+          "note": 41,
+          "velocity": 90,
+          "beat": 45.8202916874792,
+          "durationBeats": 1.0139581772394273,
+          "channel": 0,
+          "releaseVelocity": 35
+        },
+        {
+          "id": "geteaj",
+          "note": 45,
+          "velocity": 100,
+          "beat": 52.37204150016652,
+          "durationBeats": 0.4623751248751249,
+          "channel": 0,
+          "releaseVelocity": 59
+        },
+        {
+          "id": "durrgp",
+          "note": 41,
+          "velocity": 83,
+          "beat": 53.01841647935399,
+          "durationBeats": 0.6009167915417916,
+          "channel": 0,
+          "releaseVelocity": 41
+        },
+        {
+          "id": "mbmzwc",
+          "note": 40,
+          "velocity": 88,
+          "beat": 53.780166708291716,
+          "durationBeats": 0.7632916562604063,
+          "channel": 0,
+          "releaseVelocity": 88
+        },
+        {
+          "id": "csywhx",
+          "note": 36,
+          "velocity": 97,
+          "beat": 60.30508319805196,
+          "durationBeats": 0.39120827089577087,
+          "channel": 0,
+          "releaseVelocity": 31
+        },
+        {
+          "id": "wzdund",
+          "note": 35,
+          "velocity": 83,
+          "beat": 61.10095815642691,
+          "durationBeats": 0.5632084061771562,
+          "channel": 0,
+          "releaseVelocity": 13
+        },
+        {
+          "id": "xvyqsh",
+          "note": 36,
+          "velocity": 71,
+          "beat": 61.77983318764569,
+          "durationBeats": 1.546750124875125,
+          "channel": 0,
+          "releaseVelocity": 5
+        },
+        {
+          "id": "vmfjfa",
+          "note": 36,
+          "velocity": 103,
+          "beat": 68.48041671869797,
+          "durationBeats": 0.44858318764568766,
+          "channel": 0,
+          "releaseVelocity": 34
+        },
+        {
+          "id": "oyvmzh",
+          "note": 35,
+          "velocity": 81,
+          "beat": 69.0567081356144,
+          "durationBeats": 0.5581668331668331,
+          "channel": 0,
+          "releaseVelocity": 32
+        },
+        {
+          "id": "lqewxe",
+          "note": 33,
+          "velocity": 58,
+          "beat": 69.68041671869798,
+          "durationBeats": 1.104374791874792,
+          "channel": 0,
+          "releaseVelocity": 36
+        },
+        {
+          "id": "dcjsfq",
+          "note": 41,
+          "velocity": 75,
+          "beat": 71.41641665626042,
+          "durationBeats": 0.8419999271561771,
+          "channel": 0,
+          "releaseVelocity": 88
+        },
+        {
+          "id": "amfbco",
+          "note": 41,
+          "velocity": 95,
+          "beat": 76.35237496878122,
+          "durationBeats": 0.5958749583749584,
+          "channel": 0,
+          "releaseVelocity": 48
+        },
+        {
+          "id": "mhuoqj",
+          "note": 45,
+          "velocity": 71,
+          "beat": 77.07245827089577,
+          "durationBeats": 0.4302499583749584,
+          "channel": 0,
+          "releaseVelocity": 38
+        },
+        {
+          "id": "fobmee",
+          "note": 40,
+          "velocity": 73,
+          "beat": 77.67779147935397,
+          "durationBeats": 1.0207084582084582,
+          "channel": 0,
+          "releaseVelocity": 37
+        },
+        {
+          "id": "umalax",
+          "note": 41,
+          "velocity": 88,
+          "beat": 78.86591663544789,
+          "durationBeats": 0.9075416770729271,
+          "channel": 0,
+          "releaseVelocity": 21
+        },
+        {
+          "id": "gxonpp",
+          "note": 41,
+          "velocity": 102,
+          "beat": 84.41929164585414,
+          "durationBeats": 0.5415415313852814,
+          "channel": 0,
+          "releaseVelocity": 69
+        },
+        {
+          "id": "pvqadh",
+          "note": 43,
+          "velocity": 88,
+          "beat": 85.02637492715618,
+          "durationBeats": 0.43837490634365633,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "kkuygo",
+          "note": 45,
+          "velocity": 97,
+          "beat": 85.68133325008324,
+          "durationBeats": 0.5824168019480519,
+          "channel": 0,
+          "releaseVelocity": 42
+        },
+        {
+          "id": "dncvdi",
+          "note": 45,
+          "velocity": 76,
+          "beat": 86.86866648976024,
+          "durationBeats": 1.5678750936563437,
+          "channel": 0,
+          "releaseVelocity": 34
+        },
+        {
+          "id": "gvvykq",
+          "note": 45,
+          "velocity": 88,
+          "beat": 92.32158336455211,
+          "durationBeats": 0.6415831564269064,
+          "channel": 0,
+          "releaseVelocity": 58
+        },
+        {
+          "id": "ejwwtr",
+          "note": 47,
+          "velocity": 80,
+          "beat": 92.95637487512488,
+          "durationBeats": 0.4895417082917083,
+          "channel": 0,
+          "releaseVelocity": 36
+        },
+        {
+          "id": "bhagzb",
+          "note": 48,
+          "velocity": 92,
+          "beat": 93.73758325008325,
+          "durationBeats": 2.6122499895937397,
+          "channel": 0,
+          "releaseVelocity": 38
+        },
+        {
+          "id": "wixoyx",
+          "note": 45,
+          "velocity": 87,
+          "beat": 96.31720831252082,
+          "durationBeats": 1.6119583541458542,
+          "channel": 0,
+          "releaseVelocity": 10
+        },
+        {
+          "id": "ltqego",
+          "note": 40,
+          "velocity": 85,
+          "beat": 100.99054148976023,
+          "durationBeats": 0.8616250936563437,
+          "channel": 0,
+          "releaseVelocity": 66
+        },
+        {
+          "id": "ufufah",
+          "note": 41,
+          "velocity": 88,
+          "beat": 101.8573332917083,
+          "durationBeats": 0.4679999687812142,
           "channel": 0
         }
       ]
@@ -1906,82 +2308,98 @@
       "mode": "eighth"
     }
   },
-  "zali": {
-    "id": "zali",
-    "trackId": "tan",
-    "name": "piano 3",
-    "startBeat": 754.0,
-    "lengthBeats": 1.0,
-    "offsetBeats": 745.125,
-    "source": {
-      "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif",
-      "sampleRate": 48000.0,
-      "channels": 2,
-      "lengthSamples": 53856000,
-      "timeStretchMode": "Signalsmith",
-      "sourceBpm": 120.0,
-      "sourceBpmOrigin": "User",
-      "beatGrid": {
-        "points": [
-          {
-            "beat": 0.0,
-            "secs": 0.0
-          },
-          {
-            "beat": 0.03125,
-            "secs": 0.015625
-          }
-        ]
-      },
-      "beatGridUserEdited": true,
-      "gridAnchorBeat": null,
-      "gridDownbeatBeat": 0.0
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 1.0,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": false,
-    "reversed": false,
-    "swing": {
-      "amount": 0.0,
-      "mode": "eighth"
-    }
-  },
   "zaly": {
     "id": "zaly",
-    "trackId": "tan",
-    "name": "piano 3",
-    "startBeat": 1382.0,
-    "lengthBeats": 236.0,
-    "offsetBeats": 510.125,
+    "trackId": "tam",
+    "name": "Piano V3 3",
+    "startBeat": 1088.0,
+    "lengthBeats": 57.674666739510485,
+    "offsetBeats": 0.0,
     "source": {
-      "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif",
-      "sampleRate": 48000.0,
-      "channels": 2,
-      "lengthSamples": 53856000,
-      "timeStretchMode": "Signalsmith",
-      "sourceBpm": 120.0,
-      "sourceBpmOrigin": "User",
-      "beatGrid": {
-        "points": [
-          {
-            "beat": 0.0,
-            "secs": 0.0
-          },
-          {
-            "beat": 0.03125,
-            "secs": 0.015625
-          }
-        ]
-      },
-      "beatGridUserEdited": true,
-      "gridAnchorBeat": null,
-      "gridDownbeatBeat": 0.0
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "ctrdrs",
+          "note": 41,
+          "velocity": 92,
+          "beat": 6.043458364552123,
+          "durationBeats": 0.6326665521978022,
+          "channel": 0,
+          "releaseVelocity": 40
+        },
+        {
+          "id": "hrfpfe",
+          "note": 40,
+          "velocity": 71,
+          "beat": 6.70991664585415,
+          "durationBeats": 0.7347082604895104,
+          "channel": 0,
+          "releaseVelocity": 37
+        },
+        {
+          "id": "hfiwmm",
+          "note": 41,
+          "velocity": 71,
+          "beat": 7.430458343739588,
+          "durationBeats": 0.8983334373959374,
+          "channel": 0,
+          "releaseVelocity": 11
+        },
+        {
+          "id": "ztaesn",
+          "note": 45,
+          "velocity": 66,
+          "beat": 13.914624958374958,
+          "durationBeats": 0.6049166978854479,
+          "channel": 0,
+          "releaseVelocity": 14
+        },
+        {
+          "id": "kqsfkd",
+          "note": 41,
+          "velocity": 56,
+          "beat": 14.629833447802184,
+          "durationBeats": 0.5282915001665002,
+          "channel": 0,
+          "releaseVelocity": 36
+        },
+        {
+          "id": "hhrzsc",
+          "note": 40,
+          "velocity": 47,
+          "beat": 15.30329176032302,
+          "durationBeats": 2.3522498334998336,
+          "channel": 0,
+          "releaseVelocity": 20
+        },
+        {
+          "id": "smwgrs",
+          "note": 36,
+          "velocity": 73,
+          "beat": 21.959999895937386,
+          "durationBeats": 0.47112522893772896,
+          "channel": 0,
+          "releaseVelocity": 35
+        },
+        {
+          "id": "jfdqqu",
+          "note": 35,
+          "velocity": 66,
+          "beat": 22.59683337495838,
+          "durationBeats": 0.57820825008325,
+          "channel": 0,
+          "releaseVelocity": 23
+        },
+        {
+          "id": "qsmphe",
+          "note": 36,
+          "velocity": 73,
+          "beat": 23.324541604229097,
+          "durationBeats": 1.6380000208125207,
+          "channel": 0,
+          "releaseVelocity": 10
+        }
+      ]
     },
     "araEnabled": false,
     "araBypassed": false,
@@ -2000,7 +2418,7 @@
     "id": "zamj",
     "trackId": "tan",
     "name": "piano 3",
-    "startBeat": 1628.0,
+    "startBeat": 756.0,
     "lengthBeats": 1.0,
     "offsetBeats": 745.125,
     "source": {
@@ -2032,7 +2450,7 @@
     "araBypassed": false,
     "gain": 1.0,
     "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.9999997398434899,
+    "fadeOutBeats": 0.0,
     "fadeCurve": 1.0,
     "loopEnabled": false,
     "reversed": false,
@@ -2043,9 +2461,9 @@
   },
   "zamz": {
     "id": "zamz",
-    "trackId": "tao",
+    "trackId": "tan",
     "name": "piano 3",
-    "startBeat": 759.0,
+    "startBeat": 1619.0,
     "lengthBeats": 1.0,
     "offsetBeats": 745.125,
     "source": {
@@ -2088,11 +2506,56 @@
   },
   "zano": {
     "id": "zano",
+    "trackId": "tan",
+    "name": "piano 1",
+    "startBeat": 9412.0,
+    "lengthBeats": 592.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0001 [2023-05-16 205215].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 14208000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaop": {
+    "id": "zaop",
     "trackId": "tao",
     "name": "piano 3",
-    "startBeat": 1621.0,
-    "lengthBeats": 1.0,
-    "offsetBeats": 745.125,
+    "startBeat": 1382.0,
+    "lengthBeats": 236.0,
+    "offsetBeats": 510.125,
     "source": {
       "type": "Audio",
       "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif",
@@ -2131,11 +2594,2440 @@
       "mode": "eighth"
     }
   },
-  "zaop": {
-    "id": "zaop",
-    "trackId": "taq",
+  "zapm": {
+    "id": "zapm",
+    "trackId": "tap",
+    "name": "drums 1",
+    "startBeat": 256.0,
+    "lengthBeats": 128.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 5184000,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 32.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaqn": {
+    "id": "zaqn",
+    "trackId": "tas",
+    "name": "sub37 -m - clip",
+    "startBeat": 512.0,
+    "lengthBeats": 288.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "iekszx",
+          "note": 57,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "hfubgb",
+          "note": 57,
+          "velocity": 100,
+          "beat": 0.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "ssolkl",
+          "note": 57,
+          "velocity": 100,
+          "beat": 0.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "gqrlnl",
+          "note": 57,
+          "velocity": 100,
+          "beat": 0.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "mgmpzq",
+          "note": 57,
+          "velocity": 100,
+          "beat": 1.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "kexkhq",
+          "note": 57,
+          "velocity": 100,
+          "beat": 1.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "iohqsx",
+          "note": 57,
+          "velocity": 100,
+          "beat": 1.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "avgogt",
+          "note": 57,
+          "velocity": 100,
+          "beat": 1.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "rkgflr",
+          "note": 57,
+          "velocity": 100,
+          "beat": 2.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "alayug",
+          "note": 57,
+          "velocity": 100,
+          "beat": 2.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "vzgvlt",
+          "note": 57,
+          "velocity": 100,
+          "beat": 2.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "ztgjqf",
+          "note": 57,
+          "velocity": 100,
+          "beat": 2.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "lspmov",
+          "note": 57,
+          "velocity": 100,
+          "beat": 3.0,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "bapxng",
+          "note": 57,
+          "velocity": 100,
+          "beat": 3.25,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "lmgcln",
+          "note": 57,
+          "velocity": 100,
+          "beat": 3.5,
+          "durationBeats": 0.25,
+          "channel": 0
+        },
+        {
+          "id": "jvyfqp",
+          "note": 57,
+          "velocity": 100,
+          "beat": 3.75,
+          "durationBeats": 0.25,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 4.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zarc": {
+    "id": "zarc",
+    "trackId": "tat",
+    "name": "polybrute -m 5",
+    "startBeat": 1033.8906666250416,
+    "lengthBeats": 758.1093333749584,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "ciomcg",
+          "note": 45,
+          "velocity": 116,
+          "beat": 22.001916833166888,
+          "durationBeats": 4.03445825008325,
+          "channel": 0,
+          "releaseVelocity": 90
+        },
+        {
+          "id": "bvyzzs",
+          "note": 41,
+          "velocity": 113,
+          "beat": 25.98745837495835,
+          "durationBeats": 3.638916552197802,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "jzyfrq",
+          "note": 40,
+          "velocity": 111,
+          "beat": 29.54470841658349,
+          "durationBeats": 0.5169583021145521,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "holkdt",
+          "note": 38,
+          "velocity": 97,
+          "beat": 30.02900016650017,
+          "durationBeats": 8.135458291708291,
+          "channel": 0,
+          "releaseVelocity": 49
+        },
+        {
+          "id": "wobgsh",
+          "note": 45,
+          "velocity": 100,
+          "beat": 38.02949992715617,
+          "durationBeats": 3.627916874791875,
+          "channel": 0,
+          "releaseVelocity": 59
+        },
+        {
+          "id": "rkrxxp",
+          "note": 41,
+          "velocity": 119,
+          "beat": 41.619750041625025,
+          "durationBeats": 4.056041614635364,
+          "channel": 0,
+          "releaseVelocity": 83
+        },
+        {
+          "id": "fptexu",
+          "note": 40,
+          "velocity": 107,
+          "beat": 45.59504167707291,
+          "durationBeats": 4.572250145687645,
+          "channel": 0,
+          "releaseVelocity": 34
+        },
+        {
+          "id": "izpvpa",
+          "note": 38,
+          "velocity": 105,
+          "beat": 50.111041822760626,
+          "durationBeats": 4.088458156426906,
+          "channel": 0,
+          "releaseVelocity": 44
+        },
+        {
+          "id": "opovab",
+          "note": 45,
+          "velocity": 108,
+          "beat": 54.059708260489515,
+          "durationBeats": 4.040333364552114,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "gvwgho",
+          "note": 41,
+          "velocity": 122,
+          "beat": 58.05112491674993,
+          "durationBeats": 8.062125114468865,
+          "channel": 0,
+          "releaseVelocity": 82
+        },
+        {
+          "id": "xqkomw",
+          "note": 40,
+          "velocity": 113,
+          "beat": 66.04262508325007,
+          "durationBeats": 4.073249927156177,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "ypyrfy",
+          "note": 38,
+          "velocity": 98,
+          "beat": 70.08250005203138,
+          "durationBeats": 8.063583291708293,
+          "channel": 0,
+          "releaseVelocity": 59
+        },
+        {
+          "id": "bmvdyt",
+          "note": 45,
+          "velocity": 102,
+          "beat": 78.02662493756247,
+          "durationBeats": 3.480583479020979,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "qkhgfh",
+          "note": 41,
+          "velocity": 117,
+          "beat": 81.46158346861478,
+          "durationBeats": 4.616583156426906,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "tszvub",
+          "note": 40,
+          "velocity": 111,
+          "beat": 86.04170829170835,
+          "durationBeats": 8.196666874791875,
+          "channel": 0,
+          "releaseVelocity": 57
+        },
+        {
+          "id": "pvgley",
+          "note": 38,
+          "velocity": 92,
+          "beat": 94.15341663544791,
+          "durationBeats": 8.055083458208458,
+          "channel": 0,
+          "releaseVelocity": 61
+        },
+        {
+          "id": "yuwxzg",
+          "note": 45,
+          "velocity": 105,
+          "beat": 102.07983344780223,
+          "durationBeats": 3.996458229270729,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "aepnao",
+          "note": 41,
+          "velocity": 121,
+          "beat": 106.05808332292713,
+          "durationBeats": 1.9239999583749583,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "zeswci",
+          "note": 40,
+          "velocity": 121,
+          "beat": 107.95979177072934,
+          "durationBeats": 2.1602915313852815,
+          "channel": 0,
+          "releaseVelocity": 70
+        },
+        {
+          "id": "yihild",
+          "note": 38,
+          "velocity": 105,
+          "beat": 110.05245847902097,
+          "durationBeats": 4.543541614635364,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "sftsff",
+          "note": 40,
+          "velocity": 108,
+          "beat": 114.49400001040624,
+          "durationBeats": 0.6162917811355312,
+          "channel": 0,
+          "releaseVelocity": 56
+        },
+        {
+          "id": "pnhkpr",
+          "note": 41,
+          "velocity": 100,
+          "beat": 114.9559999895938,
+          "durationBeats": 0.6916250416250416,
+          "channel": 0
+        },
+        {
+          "id": "puzugd",
+          "note": 40,
+          "velocity": 100,
+          "beat": 115.53316683316689,
+          "durationBeats": 0.6017081876456877,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "raddwj",
+          "note": 41,
+          "velocity": 111,
+          "beat": 116.00633325008323,
+          "durationBeats": 0.6560002497502497,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "qrwlmx",
+          "note": 40,
+          "velocity": 108,
+          "beat": 116.57750010406266,
+          "durationBeats": 0.6274582188644688,
+          "channel": 0
+        },
+        {
+          "id": "czvhjp",
+          "note": 38,
+          "velocity": 76,
+          "beat": 117.13762513528138,
+          "durationBeats": 16.916874791874793,
+          "channel": 0,
+          "releaseVelocity": 38
+        },
+        {
+          "id": "ykxnxg",
+          "note": 45,
+          "velocity": 108,
+          "beat": 134.0135416666667,
+          "durationBeats": 3.866208270895771,
+          "channel": 0,
+          "releaseVelocity": 47
+        },
+        {
+          "id": "ztuoht",
+          "note": 41,
+          "velocity": 124,
+          "beat": 137.92341668747918,
+          "durationBeats": 4.193958385364636,
+          "channel": 0,
+          "releaseVelocity": 87
+        },
+        {
+          "id": "uedmhk",
+          "note": 40,
+          "velocity": 127,
+          "beat": 142.05512508325012,
+          "durationBeats": 7.883208198051948,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "fuavrr",
+          "note": 38,
+          "velocity": 108,
+          "beat": 149.9802083333334,
+          "durationBeats": 24.190916635447884,
+          "channel": 0,
+          "releaseVelocity": 49
+        },
+        {
+          "id": "wataqi",
+          "note": 45,
+          "velocity": 100,
+          "beat": 174.0637084269897,
+          "durationBeats": 3.9792915417915418,
+          "channel": 0,
+          "releaseVelocity": 56
+        },
+        {
+          "id": "hxeogf",
+          "note": 41,
+          "velocity": 121,
+          "beat": 178.0094166250417,
+          "durationBeats": 4.263583291708292,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "udumsv",
+          "note": 40,
+          "velocity": 111,
+          "beat": 182.1911666458542,
+          "durationBeats": 7.795916843573093,
+          "channel": 0,
+          "releaseVelocity": 53
+        },
+        {
+          "id": "fkzvpz",
+          "note": 45,
+          "velocity": 111,
+          "beat": 190.0518749479687,
+          "durationBeats": 4.014750093656343,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "ecacnf",
+          "note": 41,
+          "velocity": 121,
+          "beat": 193.9975417811355,
+          "durationBeats": 4.188416531385282,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "txtzcf",
+          "note": 38,
+          "velocity": 124,
+          "beat": 198.05845846861473,
+          "durationBeats": 8.098708322927074,
+          "channel": 0,
+          "releaseVelocity": 61
+        },
+        {
+          "id": "lvghba",
+          "note": 45,
+          "velocity": 113,
+          "beat": 206.03750000000002,
+          "durationBeats": 8.143541614635364,
+          "channel": 0,
+          "releaseVelocity": 88
+        },
+        {
+          "id": "egoacl",
+          "note": 41,
+          "velocity": 100,
+          "beat": 214.11808347902104,
+          "durationBeats": 3.8627500104062604,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "tteeko",
+          "note": 40,
+          "velocity": 113,
+          "beat": 217.99400001040624,
+          "durationBeats": 4.088916812354312,
+          "channel": 0,
+          "releaseVelocity": 56
+        },
+        {
+          "id": "wyuazj",
+          "note": 38,
+          "velocity": 105,
+          "beat": 222.0205833229271,
+          "durationBeats": 8.03191678113553,
+          "channel": 0,
+          "releaseVelocity": 38
+        },
+        {
+          "id": "hdaynr",
+          "note": 45,
+          "velocity": 113,
+          "beat": 229.99933347902095,
+          "durationBeats": 3.8977499063436563,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "taugum",
+          "note": 41,
+          "velocity": 119,
+          "beat": 233.83200003121885,
+          "durationBeats": 4.3030417499167495,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "bjqafj",
+          "note": 40,
+          "velocity": 121,
+          "beat": 238.08749999999998,
+          "durationBeats": 3.820583322927073,
+          "channel": 0,
+          "releaseVelocity": 88
+        },
+        {
+          "id": "irngtx",
+          "note": 38,
+          "velocity": 119,
+          "beat": 241.94491680194812,
+          "durationBeats": 4.1426664481351985,
+          "channel": 0,
+          "releaseVelocity": 40
+        },
+        {
+          "id": "rbrccv",
+          "note": 45,
+          "velocity": 119,
+          "beat": 246.0600417811355,
+          "durationBeats": 4.061291573010323,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "ahaujc",
+          "note": 41,
+          "velocity": 127,
+          "beat": 250.07058332292718,
+          "durationBeats": 3.9900833541458542,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "ueptoy",
+          "note": 38,
+          "velocity": 93,
+          "beat": 254.10079165626053,
+          "durationBeats": 7.8305415938228435,
+          "channel": 0,
+          "releaseVelocity": 54
+        },
+        {
+          "id": "mjzcba",
+          "note": 45,
+          "velocity": 113,
+          "beat": 261.932541677073,
+          "durationBeats": 4.281958406177156,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "ffpiyn",
+          "note": 41,
+          "velocity": 124,
+          "beat": 266.14412514568767,
+          "durationBeats": 2.4942916458541458,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "krambe",
+          "note": 45,
+          "velocity": 103,
+          "beat": 268.59562494796864,
+          "durationBeats": 0.771291729104229,
+          "channel": 0,
+          "releaseVelocity": 82
+        },
+        {
+          "id": "jekvdm",
+          "note": 41,
+          "velocity": 111,
+          "beat": 269.2708749583751,
+          "durationBeats": 0.6051667082917083,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "lunokk",
+          "note": 40,
+          "velocity": 105,
+          "beat": 269.78312494796864,
+          "durationBeats": 3.0808334894272393,
+          "channel": 0,
+          "releaseVelocity": 83
+        },
+        {
+          "id": "calagp",
+          "note": 41,
+          "velocity": 98,
+          "beat": 272.7997499895937,
+          "durationBeats": 0.6306251040626041,
+          "channel": 0
+        },
+        {
+          "id": "oapzwg",
+          "note": 40,
+          "velocity": 85,
+          "beat": 273.323166677073,
+          "durationBeats": 0.6127083853646353,
+          "channel": 0,
+          "releaseVelocity": 51
+        },
+        {
+          "id": "rtlkjl",
+          "note": 38,
+          "velocity": 88,
+          "beat": 273.9005000208126,
+          "durationBeats": 4.195583322927073,
+          "channel": 0,
+          "releaseVelocity": 70
+        },
+        {
+          "id": "pydzik",
+          "note": 45,
+          "velocity": 114,
+          "beat": 278.0147084686148,
+          "durationBeats": 3.7473331356143857,
+          "channel": 0,
+          "releaseVelocity": 56
+        },
+        {
+          "id": "nejfnr",
+          "note": 41,
+          "velocity": 127,
+          "beat": 281.7701249271563,
+          "durationBeats": 4.334916906010656,
+          "channel": 0,
+          "releaseVelocity": 87
+        },
+        {
+          "id": "ubhlhp",
+          "note": 40,
+          "velocity": 122,
+          "beat": 286.04087501040635,
+          "durationBeats": 2.57516676032301,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "qgznjt",
+          "note": 41,
+          "velocity": 100,
+          "beat": 288.5570416562605,
+          "durationBeats": 0.7928750936563437,
+          "channel": 0,
+          "releaseVelocity": 59
+        },
+        {
+          "id": "gfjcel",
+          "note": 38,
+          "velocity": 92,
+          "beat": 289.31716668747913,
+          "durationBeats": 4.8445416562604064,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "zxhmah",
+          "note": 40,
+          "velocity": 111,
+          "beat": 294.0808334894273,
+          "durationBeats": 4.030708093989344,
+          "channel": 0,
+          "releaseVelocity": 38
+        },
+        {
+          "id": "rdxews",
+          "note": 41,
+          "velocity": 85,
+          "beat": 297.9592084998335,
+          "durationBeats": 3.5891665626040625,
+          "channel": 0,
+          "releaseVelocity": 54
+        },
+        {
+          "id": "qsjreu",
+          "note": 40,
+          "velocity": 88,
+          "beat": 301.3911666458541,
+          "durationBeats": 0.6377083853646354,
+          "channel": 0,
+          "releaseVelocity": 46
+        },
+        {
+          "id": "frddon",
+          "note": 38,
+          "velocity": 97,
+          "beat": 301.9970001352815,
+          "durationBeats": 24.182541677072926,
+          "channel": 0,
+          "releaseVelocity": 52
+        },
+        {
+          "id": "yhbxgm",
+          "note": 45,
+          "velocity": 100,
+          "beat": 326.0099582708958,
+          "durationBeats": 4.003291760323011,
+          "channel": 0,
+          "releaseVelocity": 86
+        },
+        {
+          "id": "dkhlbu",
+          "note": 41,
+          "velocity": 121,
+          "beat": 329.93229166666674,
+          "durationBeats": 2.693958385364635,
+          "channel": 0,
+          "releaseVelocity": 93
+        },
+        {
+          "id": "aenkkc",
+          "note": 40,
+          "velocity": 113,
+          "beat": 332.5829584478022,
+          "durationBeats": 0.8218333749583749,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "mkvbmu",
+          "note": 41,
+          "velocity": 100,
+          "beat": 333.29775016650024,
+          "durationBeats": 4.68724998959374,
+          "channel": 0,
+          "releaseVelocity": 61
+        },
+        {
+          "id": "dgexqt",
+          "note": 38,
+          "velocity": 98,
+          "beat": 337.9801250832502,
+          "durationBeats": 12.216666666666667,
+          "channel": 0,
+          "releaseVelocity": 37
+        },
+        {
+          "id": "gjtcni",
+          "note": 40,
+          "velocity": 98,
+          "beat": 350.05512508325,
+          "durationBeats": 0.9279166146353647,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "citvpg",
+          "note": 41,
+          "velocity": 105,
+          "beat": 350.8592501248752,
+          "durationBeats": 2.0303332084582086,
+          "channel": 0,
+          "releaseVelocity": 66
+        },
+        {
+          "id": "uhengq",
+          "note": 45,
+          "velocity": 66,
+          "beat": 352.7784166354479,
+          "durationBeats": 7.313708426989677,
+          "channel": 0,
+          "releaseVelocity": 82
+        },
+        {
+          "id": "ykmgqm",
+          "note": 41,
+          "velocity": 111,
+          "beat": 360.02487512487505,
+          "durationBeats": 3.9996248543123545,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "nnobnc",
+          "note": 40,
+          "velocity": 116,
+          "beat": 363.95037514568776,
+          "durationBeats": 3.9995832292707294,
+          "channel": 0,
+          "releaseVelocity": 85
+        },
+        {
+          "id": "yqrpsd",
+          "note": 38,
+          "velocity": 97,
+          "beat": 368.01733344780223,
+          "durationBeats": 7.001916573010323,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "xxxorc",
+          "note": 45,
+          "velocity": 111,
+          "beat": 463.1653333645522,
+          "durationBeats": 11.84704176032301,
+          "channel": 0,
+          "releaseVelocity": 36
+        },
+        {
+          "id": "psfwbg",
+          "note": 41,
+          "velocity": 107,
+          "beat": 474.9408750104062,
+          "durationBeats": 4.2022917186979685,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "lhciwt",
+          "note": 40,
+          "velocity": 105,
+          "beat": 479.05608349983345,
+          "durationBeats": 4.2223747606560105,
+          "channel": 0,
+          "releaseVelocity": 49
+        },
+        {
+          "id": "qmpfwx",
+          "note": 38,
+          "velocity": 82,
+          "beat": 483.24324997918757,
+          "durationBeats": 11.877250093656343,
+          "channel": 0,
+          "releaseVelocity": 40
+        },
+        {
+          "id": "qprzna",
+          "note": 45,
+          "velocity": 95,
+          "beat": 495.0080416978856,
+          "durationBeats": 4.1448332917082915,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "ofknyu",
+          "note": 41,
+          "velocity": 100,
+          "beat": 499.0398749687813,
+          "durationBeats": 4.180541853979354,
+          "channel": 0,
+          "releaseVelocity": 61
+        },
+        {
+          "id": "igqaqc",
+          "note": 38,
+          "velocity": 93,
+          "beat": 503.1427499583749,
+          "durationBeats": 7.943458364552114,
+          "channel": 0,
+          "releaseVelocity": 34
+        },
+        {
+          "id": "zqhpmt",
+          "note": 45,
+          "velocity": 85,
+          "beat": 510.9308334894272,
+          "durationBeats": 4.159249864718615,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "vbzbbg",
+          "note": 41,
+          "velocity": 105,
+          "beat": 514.9910417707292,
+          "durationBeats": 4.049666479353979,
+          "channel": 0,
+          "releaseVelocity": 87
+        },
+        {
+          "id": "ckuspq",
+          "note": 40,
+          "velocity": 113,
+          "beat": 518.9837917291043,
+          "durationBeats": 4.21849998959374,
+          "channel": 0,
+          "releaseVelocity": 54
+        },
+        {
+          "id": "thzowf",
+          "note": 38,
+          "velocity": 97,
+          "beat": 523.1397084686148,
+          "durationBeats": 3.933208198051948,
+          "channel": 0,
+          "releaseVelocity": 49
+        },
+        {
+          "id": "sbgeoi",
+          "note": 45,
+          "velocity": 100,
+          "beat": 526.9809999895938,
+          "durationBeats": 4.168458364552115,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "piohxl",
+          "note": 41,
+          "velocity": 127,
+          "beat": 531.0127083853647,
+          "durationBeats": 2.925624895937396,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "thhspt",
+          "note": 40,
+          "velocity": 105,
+          "beat": 533.853416635448,
+          "durationBeats": 0.7534166354478854,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "zfnwub",
+          "note": 41,
+          "velocity": 105,
+          "beat": 534.4799583229271,
+          "durationBeats": 0.6080000728438228,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "mfgcii",
+          "note": 38,
+          "velocity": 99,
+          "beat": 535.0167082917083,
+          "durationBeats": 16.02350019771895,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "fglmee",
+          "note": 45,
+          "velocity": 100,
+          "beat": 550.9770833333334,
+          "durationBeats": 8.174083468614718,
+          "channel": 0,
+          "releaseVelocity": 38
+        },
+        {
+          "id": "sbmgnh",
+          "note": 41,
+          "velocity": 113,
+          "beat": 559.1005416458543,
+          "durationBeats": 4.019958426989677,
+          "channel": 0,
+          "releaseVelocity": 82
+        },
+        {
+          "id": "kqjayw",
+          "note": 40,
+          "velocity": 100,
+          "beat": 563.0355834269897,
+          "durationBeats": 3.9628748855311353,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "eubdlp",
+          "note": 45,
+          "velocity": 98,
+          "beat": 566.9340833645522,
+          "durationBeats": 8.085499916749917,
+          "channel": 0,
+          "releaseVelocity": 87
+        },
+        {
+          "id": "omxpkc",
+          "note": 41,
+          "velocity": 116,
+          "beat": 574.9531666250416,
+          "durationBeats": 4.0813335102397605,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "eaklfn",
+          "note": 40,
+          "velocity": 119,
+          "beat": 578.8967501248751,
+          "durationBeats": 3.1558748543123545,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "vycrjf",
+          "note": 45,
+          "velocity": 99,
+          "beat": 581.960541801948,
+          "durationBeats": 4.217458322927073,
+          "channel": 0,
+          "releaseVelocity": 85
+        },
+        {
+          "id": "qypifo",
+          "note": 41,
+          "velocity": 103,
+          "beat": 586.054416677073,
+          "durationBeats": 3.972000135281385,
+          "channel": 0,
+          "releaseVelocity": 70
+        },
+        {
+          "id": "larkvd",
+          "note": 40,
+          "velocity": 119,
+          "beat": 589.9232083021145,
+          "durationBeats": 8.317416697885449,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "icuwqo",
+          "note": 45,
+          "velocity": 103,
+          "beat": 598.0484999375624,
+          "durationBeats": 4.065083354145854,
+          "channel": 0,
+          "releaseVelocity": 88
+        },
+        {
+          "id": "clkshe",
+          "note": 41,
+          "velocity": 121,
+          "beat": 602.0535417707292,
+          "durationBeats": 4.096583364552115,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "jfgujz",
+          "note": 40,
+          "velocity": 116,
+          "beat": 606.063500041625,
+          "durationBeats": 4.069083260489511,
+          "channel": 0,
+          "releaseVelocity": 33
+        },
+        {
+          "id": "vcahwg",
+          "note": 38,
+          "velocity": 111,
+          "beat": 610.0349166458541,
+          "durationBeats": 4.135666677072927,
+          "channel": 0,
+          "releaseVelocity": 61
+        },
+        {
+          "id": "cfxlvi",
+          "note": 45,
+          "velocity": 103,
+          "beat": 614.0266668227605,
+          "durationBeats": 3.9382916562604064,
+          "channel": 0,
+          "releaseVelocity": 85
+        },
+        {
+          "id": "lceeix",
+          "note": 41,
+          "velocity": 121,
+          "beat": 617.8821667915417,
+          "durationBeats": 3.554916697885448,
+          "channel": 0,
+          "releaseVelocity": 70
+        },
+        {
+          "id": "qtbkel",
+          "note": 40,
+          "velocity": 100,
+          "beat": 621.3361666978856,
+          "durationBeats": 0.7122083645521146,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "jhzavb",
+          "note": 38,
+          "velocity": 95,
+          "beat": 621.960375041625,
+          "durationBeats": 8.12854177072927,
+          "channel": 0,
+          "releaseVelocity": 66
+        },
+        {
+          "id": "lazwgw",
+          "note": 45,
+          "velocity": 105,
+          "beat": 629.9825833021146,
+          "durationBeats": 8.05566672910423,
+          "channel": 0,
+          "releaseVelocity": 92
+        },
+        {
+          "id": "ifzxcq",
+          "note": 41,
+          "velocity": 119,
+          "beat": 637.9763333021147,
+          "durationBeats": 4.182458426989677,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "dgublc",
+          "note": 40,
+          "velocity": 68,
+          "beat": 641.4914166562605,
+          "durationBeats": 0.11266676032301032,
+          "channel": 0,
+          "releaseVelocity": 58
+        },
+        {
+          "id": "ctlzhe",
+          "note": 40,
+          "velocity": 116,
+          "beat": 642.0270417082918,
+          "durationBeats": 3.926250052031302,
+          "channel": 0,
+          "releaseVelocity": 35
+        },
+        {
+          "id": "grpjnu",
+          "note": 38,
+          "velocity": 108,
+          "beat": 645.9327500624377,
+          "durationBeats": 16.192291562604062,
+          "channel": 0,
+          "releaseVelocity": 23
+        },
+        {
+          "id": "hbfhfz",
+          "note": 45,
+          "velocity": 99,
+          "beat": 661.9492083437397,
+          "durationBeats": 4.133541718697969,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "igqkav",
+          "note": 41,
+          "velocity": 121,
+          "beat": 665.9492083437397,
+          "durationBeats": 3.790124979187479,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "dokpab",
+          "note": 40,
+          "velocity": 93,
+          "beat": 669.6016249375625,
+          "durationBeats": 8.39704176032301,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "rzczgz",
+          "note": 45,
+          "velocity": 97,
+          "beat": 677.9445416562605,
+          "durationBeats": 4.823375062437562,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "ivjllu",
+          "note": 41,
+          "velocity": 116,
+          "beat": 682.670874958375,
+          "durationBeats": 3.049416729104229,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "hgbusb",
+          "note": 40,
+          "velocity": 97,
+          "beat": 685.5934583645521,
+          "durationBeats": 0.5049166978854479,
+          "channel": 0,
+          "releaseVelocity": 54
+        },
+        {
+          "id": "vdewml",
+          "note": 38,
+          "velocity": 90,
+          "beat": 686.0249583749585,
+          "durationBeats": 24.095666573010323,
+          "channel": 0,
+          "releaseVelocity": 56
+        },
+        {
+          "id": "tppitu",
+          "note": 45,
+          "velocity": 97,
+          "beat": 709.9910001456876,
+          "durationBeats": 7.560041520979021,
+          "channel": 0,
+          "releaseVelocity": 83
+        },
+        {
+          "id": "bbclmv",
+          "note": 41,
+          "velocity": 100,
+          "beat": 717.4231666770729,
+          "durationBeats": 4.634375,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "xektfg",
+          "note": 40,
+          "velocity": 113,
+          "beat": 721.960666677073,
+          "durationBeats": 4.010125031218781,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "lmsnvh",
+          "note": 38,
+          "velocity": 88,
+          "beat": 725.9585000936563,
+          "durationBeats": 32.150833281302084,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zars": {
+    "id": "zars",
+    "trackId": "tat",
+    "name": "polybrute -m 4",
+    "startBeat": 1024.0,
+    "lengthBeats": 768.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "dvamvn",
+          "note": 45,
+          "velocity": 100,
+          "beat": 31.97179174991675,
+          "durationBeats": 15.998583187645687,
+          "channel": 0,
+          "releaseVelocity": 87
+        },
+        {
+          "id": "phklak",
+          "note": 41,
+          "velocity": 108,
+          "beat": 47.89579170829171,
+          "durationBeats": 4.090458239676989,
+          "channel": 0,
+          "releaseVelocity": 85
+        },
+        {
+          "id": "elhhln",
+          "note": 40,
+          "velocity": 113,
+          "beat": 51.921166593822846,
+          "durationBeats": 4.1089584894272395,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "lblbpw",
+          "note": 45,
+          "velocity": 103,
+          "beat": 56.00133330211455,
+          "durationBeats": 16.035041781135533,
+          "channel": 0,
+          "releaseVelocity": 58
+        },
+        {
+          "id": "nxmssu",
+          "note": 41,
+          "velocity": 125,
+          "beat": 71.97929154179154,
+          "durationBeats": 4.047750166500166,
+          "channel": 0,
+          "releaseVelocity": 66
+        },
+        {
+          "id": "vvgued",
+          "note": 40,
+          "velocity": 124,
+          "beat": 75.97191662504163,
+          "durationBeats": 4.066041770729271,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "cqsgdp",
+          "note": 38,
+          "velocity": 113,
+          "beat": 79.9554583437396,
+          "durationBeats": 16.04416677072927,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "ewamgv",
+          "note": 45,
+          "velocity": 107,
+          "beat": 95.89595820845821,
+          "durationBeats": 4.029666687479187,
+          "channel": 0,
+          "releaseVelocity": 95
+        },
+        {
+          "id": "rvwook",
+          "note": 41,
+          "velocity": 119,
+          "beat": 99.86141670829171,
+          "durationBeats": 4.125458395770896,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "inuktd",
+          "note": 40,
+          "velocity": 113,
+          "beat": 103.93866654179155,
+          "durationBeats": 8.080458343739593,
+          "channel": 0,
+          "releaseVelocity": 49
+        },
+        {
+          "id": "auzgjw",
+          "note": 38,
+          "velocity": 99,
+          "beat": 111.94774990634366,
+          "durationBeats": 16.096916885198134,
+          "channel": 0,
+          "releaseVelocity": 59
+        },
+        {
+          "id": "irlmqo",
+          "note": 45,
+          "velocity": 97,
+          "beat": 127.896708239677,
+          "durationBeats": 4.109083364552115,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "asturb",
+          "note": 41,
+          "velocity": 95,
+          "beat": 131.88425012487514,
+          "durationBeats": 8.100708146020645,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "byavsl",
+          "note": 40,
+          "velocity": 99,
+          "beat": 139.90241659382284,
+          "durationBeats": 4.041291781135532,
+          "channel": 0,
+          "releaseVelocity": 51
+        },
+        {
+          "id": "foaqzv",
+          "note": 38,
+          "velocity": 99,
+          "beat": 143.93275006243755,
+          "durationBeats": 16.168874875124875,
+          "channel": 0,
+          "releaseVelocity": 63
+        },
+        {
+          "id": "zslefu",
+          "note": 45,
+          "velocity": 97,
+          "beat": 159.95633325008325,
+          "durationBeats": 4.068166729104229,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "hjeize",
+          "note": 41,
+          "velocity": 108,
+          "beat": 163.91033341658343,
+          "durationBeats": 4.117083177239428,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "hxcotg",
+          "note": 40,
+          "velocity": 93,
+          "beat": 167.91224998959373,
+          "durationBeats": 4.129458302114552,
+          "channel": 0,
+          "releaseVelocity": 39
+        },
+        {
+          "id": "ssdhjz",
+          "note": 38,
+          "velocity": 80,
+          "beat": 171.9179583437396,
+          "durationBeats": 4.144874916749917,
+          "channel": 0,
+          "releaseVelocity": 36
+        },
+        {
+          "id": "nuhpzl",
+          "note": 45,
+          "velocity": 95,
+          "beat": 175.89916671869796,
+          "durationBeats": 4.243041593822844,
+          "channel": 0,
+          "releaseVelocity": 32
+        },
+        {
+          "id": "dsqhsl",
+          "note": 41,
+          "velocity": 116,
+          "beat": 179.95758330211456,
+          "durationBeats": 4.037375124875125,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "qqcjyp",
+          "note": 40,
+          "velocity": 116,
+          "beat": 183.93470826048951,
+          "durationBeats": 8.031208374958375,
+          "channel": 0,
+          "releaseVelocity": 54
+        },
+        {
+          "id": "lqymlx",
+          "note": 38,
+          "velocity": 93,
+          "beat": 191.88145838536462,
+          "durationBeats": 31.976750072843824,
+          "channel": 0,
+          "releaseVelocity": 58
+        },
+        {
+          "id": "fawnik",
+          "note": 45,
+          "velocity": 95,
+          "beat": 223.73333333333332,
+          "durationBeats": 6.2890416874791875,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "rknrhh",
+          "note": 41,
+          "velocity": 90,
+          "beat": 229.85399990634366,
+          "durationBeats": 2.023250187312687,
+          "channel": 0,
+          "releaseVelocity": 69
+        },
+        {
+          "id": "erqfnw",
+          "note": 40,
+          "velocity": 88,
+          "beat": 231.78129162504163,
+          "durationBeats": 16.183124947968697,
+          "channel": 0,
+          "releaseVelocity": 44
+        },
+        {
+          "id": "dgwidn",
+          "note": 38,
+          "velocity": 85,
+          "beat": 247.83966658341657,
+          "durationBeats": 8.092250197718947,
+          "channel": 0,
+          "releaseVelocity": 58
+        },
+        {
+          "id": "xzbzms",
+          "note": 45,
+          "velocity": 100,
+          "beat": 255.8276666042291,
+          "durationBeats": 4.1728750416250415,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "jqplop",
+          "note": 41,
+          "velocity": 119,
+          "beat": 259.9451249271562,
+          "durationBeats": 4.0344585102397605,
+          "channel": 0,
+          "releaseVelocity": 53
+        },
+        {
+          "id": "plssqo",
+          "note": 40,
+          "velocity": 108,
+          "beat": 263.9206249479687,
+          "durationBeats": 5.646166593822844,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "evzxbw",
+          "note": 41,
+          "velocity": 111,
+          "beat": 269.4707917082917,
+          "durationBeats": 2.466416656260406,
+          "channel": 0,
+          "releaseVelocity": 35
+        },
+        {
+          "id": "rabnhh",
+          "note": 38,
+          "velocity": 95,
+          "beat": 271.8814583853646,
+          "durationBeats": 16.069833291708292,
+          "channel": 0,
+          "releaseVelocity": 51
+        },
+        {
+          "id": "jxqkga",
+          "note": 45,
+          "velocity": 100,
+          "beat": 287.8792499167499,
+          "durationBeats": 4.053000124875125,
+          "channel": 0,
+          "releaseVelocity": 87
+        },
+        {
+          "id": "sppirk",
+          "note": 41,
+          "velocity": 105,
+          "beat": 291.85900011446887,
+          "durationBeats": 4.09670823967699,
+          "channel": 0,
+          "releaseVelocity": 82
+        },
+        {
+          "id": "fonqyx",
+          "note": 40,
+          "velocity": 100,
+          "beat": 295.89145828130205,
+          "durationBeats": 8.042291822760573,
+          "channel": 0,
+          "releaseVelocity": 54
+        },
+        {
+          "id": "loicwa",
+          "note": 38,
+          "velocity": 95,
+          "beat": 303.8887500520313,
+          "durationBeats": 16.2295415521978,
+          "channel": 0,
+          "releaseVelocity": 51
+        },
+        {
+          "id": "xrorkj",
+          "note": 45,
+          "velocity": 98,
+          "beat": 319.97775011446885,
+          "durationBeats": 3.9935832396769895,
+          "channel": 0,
+          "releaseVelocity": 83
+        },
+        {
+          "id": "mvpghl",
+          "note": 41,
+          "velocity": 108,
+          "beat": 323.88883330211456,
+          "durationBeats": 4.061166697885448,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "hctmjd",
+          "note": 40,
+          "velocity": 98,
+          "beat": 327.87054169788547,
+          "durationBeats": 4.697208260489511,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "klmqbe",
+          "note": 41,
+          "velocity": 105,
+          "beat": 332.49962511446887,
+          "durationBeats": 1.4489583333333333,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "aquutw",
+          "note": 40,
+          "velocity": 113,
+          "beat": 333.8117915938228,
+          "durationBeats": 2.128125,
+          "channel": 0,
+          "releaseVelocity": 52
+        },
+        {
+          "id": "iczwtm",
+          "note": 38,
+          "velocity": 105,
+          "beat": 335.9087082188645,
+          "durationBeats": 8.059875020812521,
+          "channel": 0,
+          "releaseVelocity": 39
+        },
+        {
+          "id": "leadsi",
+          "note": 45,
+          "velocity": 95,
+          "beat": 343.82429159382286,
+          "durationBeats": 8.05929174991675,
+          "channel": 0,
+          "releaseVelocity": 99
+        },
+        {
+          "id": "xreamc",
+          "note": 45,
+          "velocity": 19,
+          "beat": 385.90179169788547,
+          "durationBeats": 0.7727499063436564,
+          "channel": 0,
+          "releaseVelocity": 26
+        },
+        {
+          "id": "eqnqed",
+          "note": 45,
+          "velocity": 30,
+          "beat": 386.97087495837496,
+          "durationBeats": 0.2523749687812188,
+          "channel": 0,
+          "releaseVelocity": 31
+        },
+        {
+          "id": "ubcvjl",
+          "note": 45,
+          "velocity": 32,
+          "beat": 387.84866669788545,
+          "durationBeats": 0.323749947968698,
+          "channel": 0,
+          "releaseVelocity": 33
+        },
+        {
+          "id": "fsrasm",
+          "note": 45,
+          "velocity": 34,
+          "beat": 392.35050002081255,
+          "durationBeats": 0.27362507284382287,
+          "channel": 0,
+          "releaseVelocity": 10
+        },
+        {
+          "id": "oxcoup",
+          "note": 45,
+          "velocity": 17,
+          "beat": 392.93520828130204,
+          "durationBeats": 0.11508335414585415,
+          "channel": 0,
+          "releaseVelocity": 26
+        },
+        {
+          "id": "cbnvqz",
+          "note": 45,
+          "velocity": 52,
+          "beat": 393.3969166250416,
+          "durationBeats": 0.3481666770729271,
+          "channel": 0,
+          "releaseVelocity": 29
+        },
+        {
+          "id": "resyst",
+          "note": 45,
+          "velocity": 70,
+          "beat": 394.29208343739595,
+          "durationBeats": 1.0114999583749584,
+          "channel": 0,
+          "releaseVelocity": 103
+        },
+        {
+          "id": "nhkrpy",
+          "note": 45,
+          "velocity": 33,
+          "beat": 400.887666760323,
+          "durationBeats": 32.08299981268731,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "esmvxu",
+          "note": 41,
+          "velocity": 111,
+          "beat": 432.87283341658343,
+          "durationBeats": 4.150916531385281,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "uheiam",
+          "note": 40,
+          "velocity": 108,
+          "beat": 436.9746251144689,
+          "durationBeats": 2.8697081564269062,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "rfnwsi",
+          "note": 41,
+          "velocity": 92,
+          "beat": 439.7155417499167,
+          "durationBeats": 1.3028749895937395,
+          "channel": 0,
+          "releaseVelocity": 37
+        },
+        {
+          "id": "lueypz",
+          "note": 38,
+          "velocity": 88,
+          "beat": 440.9673750728438,
+          "durationBeats": 8.649666479353979,
+          "channel": 0,
+          "releaseVelocity": 63
+        },
+        {
+          "id": "klmkxv",
+          "note": 45,
+          "velocity": 98,
+          "beat": 449.48912493756245,
+          "durationBeats": 4.177750114468864,
+          "channel": 0,
+          "releaseVelocity": 83
+        },
+        {
+          "id": "wlvlks",
+          "note": 41,
+          "velocity": 103,
+          "beat": 453.58225004162506,
+          "durationBeats": 3.346333354145854,
+          "channel": 0,
+          "releaseVelocity": 66
+        },
+        {
+          "id": "oxszlj",
+          "note": 40,
+          "velocity": 94,
+          "beat": 456.81925002081255,
+          "durationBeats": 6.084625010406261,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "yeajxy",
+          "note": 41,
+          "velocity": 108,
+          "beat": 462.80695840617716,
+          "durationBeats": 0.9074165417915417,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "bjyqoe",
+          "note": 45,
+          "velocity": 92,
+          "beat": 463.5476666562604,
+          "durationBeats": 5.117749958374958,
+          "channel": 0,
+          "releaseVelocity": 88
+        },
+        {
+          "id": "avbnqt",
+          "note": 41,
+          "velocity": 108,
+          "beat": 468.54116664585416,
+          "durationBeats": 8.403999906343657,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "rfkilo",
+          "note": 40,
+          "velocity": 111,
+          "beat": 476.87787498959375,
+          "durationBeats": 4.063750052031302,
+          "channel": 0,
+          "releaseVelocity": 68
+        },
+        {
+          "id": "vcyqvr",
+          "note": 38,
+          "velocity": 97,
+          "beat": 480.8580833229271,
+          "durationBeats": 8.090291739510489,
+          "channel": 0,
+          "releaseVelocity": 38
+        },
+        {
+          "id": "cjumkx",
+          "note": 40,
+          "velocity": 90,
+          "beat": 488.8033750104063,
+          "durationBeats": 8.148875083250083,
+          "channel": 0,
+          "releaseVelocity": 39
+        },
+        {
+          "id": "jfhmlq",
+          "note": 38,
+          "velocity": 82,
+          "beat": 496.8503332604895,
+          "durationBeats": 5.953541770729271,
+          "channel": 0,
+          "releaseVelocity": 65
+        },
+        {
+          "id": "nxiltu",
+          "note": 40,
+          "velocity": 99,
+          "beat": 502.73837490634367,
+          "durationBeats": 0.8662917811355312,
+          "channel": 0,
+          "releaseVelocity": 78
+        },
+        {
+          "id": "kezmlx",
+          "note": 41,
+          "velocity": 103,
+          "beat": 503.4698749167499,
+          "durationBeats": 1.3832084582084583,
+          "channel": 0,
+          "releaseVelocity": 66
+        },
+        {
+          "id": "bxyfay",
+          "note": 45,
+          "velocity": 86,
+          "beat": 504.6843333749584,
+          "durationBeats": 3.8654998647186147,
+          "channel": 0,
+          "releaseVelocity": 88
+        },
+        {
+          "id": "zzkfco",
+          "note": 41,
+          "velocity": 100,
+          "beat": 508.4715833645521,
+          "durationBeats": 2.4327500624375626,
+          "channel": 0,
+          "releaseVelocity": 70
+        },
+        {
+          "id": "mrjusq",
+          "note": 45,
+          "velocity": 95,
+          "beat": 510.7788750312188,
+          "durationBeats": 1.6166666666666667,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "mcwrte",
+          "note": 41,
+          "velocity": 88,
+          "beat": 512.2760416666666,
+          "durationBeats": 0.4575833021145521,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "hqtayc",
+          "note": 40,
+          "velocity": 88,
+          "beat": 512.5928750936563,
+          "durationBeats": 3.7309999895937396,
+          "channel": 0,
+          "releaseVelocity": 63
+        },
+        {
+          "id": "virmdk",
+          "note": 41,
+          "velocity": 97,
+          "beat": 516.140791760323,
+          "durationBeats": 0.7757916562604062,
+          "channel": 0,
+          "releaseVelocity": 87
+        },
+        {
+          "id": "edvmcg",
+          "note": 40,
+          "velocity": 95,
+          "beat": 516.789791718698,
+          "durationBeats": 0.9770833333333333,
+          "channel": 0,
+          "releaseVelocity": 73
+        },
+        {
+          "id": "srbtnt",
+          "note": 41,
+          "velocity": 105,
+          "beat": 517.6042915417916,
+          "durationBeats": 0.744958426989677,
+          "channel": 0,
+          "releaseVelocity": 69
+        },
+        {
+          "id": "caoyhp",
+          "note": 40,
+          "velocity": 105,
+          "beat": 518.2255832708958,
+          "durationBeats": 0.7582500832500833,
+          "channel": 0,
+          "releaseVelocity": 16
+        },
+        {
+          "id": "zvvopr",
+          "note": 38,
+          "velocity": 90,
+          "beat": 518.7377083853646,
+          "durationBeats": 0.7847498855311356,
+          "channel": 0,
+          "releaseVelocity": 51
+        },
+        {
+          "id": "hezuyj",
+          "note": 40,
+          "velocity": 95,
+          "beat": 519.3926250832501,
+          "durationBeats": 0.8407915001665002,
+          "channel": 0,
+          "releaseVelocity": 37
+        },
+        {
+          "id": "kjcgxs",
+          "note": 38,
+          "velocity": 99,
+          "beat": 520.0835833437396,
+          "durationBeats": 8.855083198051949,
+          "channel": 0,
+          "releaseVelocity": 70
+        },
+        {
+          "id": "xfmgyk",
+          "note": 40,
+          "velocity": 103,
+          "beat": 528.8260832917083,
+          "durationBeats": 4.107958447802198,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "sgwyli",
+          "note": 41,
+          "velocity": 98,
+          "beat": 532.8728334165834,
+          "durationBeats": 4.033749843906094,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "kuidyn",
+          "note": 45,
+          "velocity": 100,
+          "beat": 536.8224582708958,
+          "durationBeats": 8.278458520646021,
+          "channel": 0,
+          "releaseVelocity": 90
+        },
+        {
+          "id": "adrqgl",
+          "note": 41,
+          "velocity": 100,
+          "beat": 545.0132500312188,
+          "durationBeats": 3.995541697885448,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "yshrri",
+          "note": 40,
+          "velocity": 113,
+          "beat": 548.9506248959374,
+          "durationBeats": 3.992583458208458,
+          "channel": 0,
+          "releaseVelocity": 44
+        },
+        {
+          "id": "vvfwgz",
+          "note": 38,
+          "velocity": 93,
+          "beat": 552.8495832292707,
+          "durationBeats": 16.20025001040626,
+          "channel": 0,
+          "releaseVelocity": 66
+        },
+        {
+          "id": "crhsfa",
+          "note": 45,
+          "velocity": 105,
+          "beat": 568.93237491675,
+          "durationBeats": 8.010666677072926,
+          "channel": 0,
+          "releaseVelocity": 83
+        },
+        {
+          "id": "fzweld",
+          "note": 41,
+          "velocity": 111,
+          "beat": 576.866458281302,
+          "durationBeats": 6.15599998959374,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "tvamhx",
+          "note": 40,
+          "velocity": 97,
+          "beat": 582.9366250936563,
+          "durationBeats": 1.9834998334998335,
+          "channel": 0,
+          "releaseVelocity": 65
+        },
+        {
+          "id": "xrhpdo",
+          "note": 45,
+          "velocity": 99,
+          "beat": 584.8457084582085,
+          "durationBeats": 6.052624979187479,
+          "channel": 0,
+          "releaseVelocity": 92
+        },
+        {
+          "id": "xspmgm",
+          "note": 41,
+          "velocity": 108,
+          "beat": 590.8144165730104,
+          "durationBeats": 9.220208437395938,
+          "channel": 0,
+          "releaseVelocity": 70
+        },
+        {
+          "id": "iuzrcg",
+          "note": 45,
+          "velocity": 95,
+          "beat": 599.8762500520313,
+          "durationBeats": 16.115625,
+          "channel": 0,
+          "releaseVelocity": 90
+        },
+        {
+          "id": "vgslhc",
+          "note": 41,
+          "velocity": 116,
+          "beat": 615.9171250624375,
+          "durationBeats": 3.992666708291708,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "ejuldr",
+          "note": 40,
+          "velocity": 113,
+          "beat": 619.8600417811356,
+          "durationBeats": 4.147499895937396,
+          "channel": 0,
+          "releaseVelocity": 59
+        },
+        {
+          "id": "ocjwmj",
+          "note": 38,
+          "velocity": 99,
+          "beat": 623.8750832500832,
+          "durationBeats": 8.17204176032301,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "kzhokj",
+          "note": 45,
+          "velocity": 113,
+          "beat": 631.9184167395105,
+          "durationBeats": 6.711708343739594,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "bjjwon",
+          "note": 41,
+          "velocity": 108,
+          "beat": 638.5302083333333,
+          "durationBeats": 0.9260000416250416,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "arrcii",
+          "note": 40,
+          "velocity": 119,
+          "beat": 639.354958322927,
+          "durationBeats": 4.144958426989677,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "xjqkde",
+          "note": 41,
+          "velocity": 108,
+          "beat": 643.3996251144689,
+          "durationBeats": 0.5854582917082917,
+          "channel": 0,
+          "releaseVelocity": 46
+        },
+        {
+          "id": "nydkvr",
+          "note": 38,
+          "velocity": 95,
+          "beat": 643.9034582604895,
+          "durationBeats": 4.08758351023976,
+          "channel": 0,
+          "releaseVelocity": 53
+        },
+        {
+          "id": "lyaivk",
+          "note": 45,
+          "velocity": 103,
+          "beat": 647.8672499375624,
+          "durationBeats": 3.9915834165834165,
+          "channel": 0,
+          "releaseVelocity": 86
+        },
+        {
+          "id": "fhqjsb",
+          "note": 41,
+          "velocity": 108,
+          "beat": 651.7776666042291,
+          "durationBeats": 2.8322084165834167,
+          "channel": 0,
+          "releaseVelocity": 86
+        },
+        {
+          "id": "amjrds",
+          "note": 40,
+          "velocity": 111,
+          "beat": 654.5469166250416,
+          "durationBeats": 0.7469582500832501,
+          "channel": 0,
+          "releaseVelocity": 70
+        },
+        {
+          "id": "urrytz",
+          "note": 41,
+          "velocity": 116,
+          "beat": 655.1987499479687,
+          "durationBeats": 0.7692500208125208,
+          "channel": 0,
+          "releaseVelocity": 83
+        },
+        {
+          "id": "nkdgzp",
+          "note": 40,
+          "velocity": 95,
+          "beat": 655.8477917915418,
+          "durationBeats": 3.7902914793539795,
+          "channel": 0,
+          "releaseVelocity": 81
+        },
+        {
+          "id": "syoemo",
+          "note": 36,
+          "velocity": 36,
+          "beat": 659.562333239677,
+          "durationBeats": 0.5833752185314686,
+          "channel": 0,
+          "releaseVelocity": 51
+        },
+        {
+          "id": "rggrtz",
+          "note": 38,
+          "velocity": 95,
+          "beat": 659.9975834061771,
+          "durationBeats": 12.091541531385282,
+          "channel": 0,
+          "releaseVelocity": 36
+        },
+        {
+          "id": "qssirz",
+          "note": 45,
+          "velocity": 103,
+          "beat": 671.9,
+          "durationBeats": 4.088708426989677,
+          "channel": 0,
+          "releaseVelocity": 80
+        },
+        {
+          "id": "lwzaqa",
+          "note": 41,
+          "velocity": 119,
+          "beat": 675.9181667291042,
+          "durationBeats": 4.026541687479187,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "nzxzdj",
+          "note": 40,
+          "velocity": 95,
+          "beat": 679.8619999791874,
+          "durationBeats": 3.5042082917082915,
+          "channel": 0,
+          "releaseVelocity": 63
+        },
+        {
+          "id": "kwogwd",
+          "note": 41,
+          "velocity": 97,
+          "beat": 683.2475417811355,
+          "durationBeats": 0.655708093989344,
+          "channel": 0,
+          "releaseVelocity": 37
+        },
+        {
+          "id": "aubyle",
+          "note": 38,
+          "velocity": 83,
+          "beat": 683.8340833645522,
+          "durationBeats": 4.2419999271561775,
+          "channel": 0,
+          "releaseVelocity": 76
+        },
+        {
+          "id": "filrev",
+          "note": 45,
+          "velocity": 108,
+          "beat": 687.9543334269897,
+          "durationBeats": 7.919999791874792,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "kfgwlt",
+          "note": 41,
+          "velocity": 100,
+          "beat": 695.8232915521978,
+          "durationBeats": 8.08133351023976,
+          "channel": 0,
+          "releaseVelocity": 49
+        },
+        {
+          "id": "zletki",
+          "note": 38,
+          "velocity": 95,
+          "beat": 703.8963333541459,
+          "durationBeats": 16.197375020812522,
+          "channel": 0,
+          "releaseVelocity": 48
+        },
+        {
+          "id": "xlseil",
+          "note": 45,
+          "velocity": 100,
+          "beat": 719.9417499167499,
+          "durationBeats": 7.9887916770729275,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "mgfalo",
+          "note": 41,
+          "velocity": 119,
+          "beat": 727.8990832084583,
+          "durationBeats": 4.052000083250083,
+          "channel": 0,
+          "releaseVelocity": 75
+        },
+        {
+          "id": "eoehnh",
+          "note": 40,
+          "velocity": 117,
+          "beat": 731.8736666978855,
+          "durationBeats": 4.114041687479188,
+          "channel": 0,
+          "releaseVelocity": 71
+        },
+        {
+          "id": "gzjiwj",
+          "note": 38,
+          "velocity": 90,
+          "beat": 735.9001248751249,
+          "durationBeats": 32.0998751248751,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zasd": {
+    "id": "zasd",
+    "trackId": "tav",
     "name": "Nord Wave 2",
-    "startBeat": 64.0,
+    "startBeat": 0.0,
     "lengthBeats": 32.0,
     "offsetBeats": 0.0,
     "source": {
@@ -2155,431 +5047,13 @@
       "mode": "eighth"
     }
   },
-  "zapm": {
-    "id": "zapm",
-    "trackId": "tat",
-    "name": "polybrute -m 2",
-    "startBeat": 160.0,
-    "lengthBeats": 152.0,
-    "offsetBeats": 0.0,
-    "source": {
-      "type": "Midi",
-      "notes": [
-        {
-          "id": "guxutw",
-          "note": 65,
-          "velocity": 32,
-          "beat": 11.057291666666666,
-          "durationBeats": 0.601874947968698,
-          "channel": 0,
-          "releaseVelocity": 34
-        },
-        {
-          "id": "yzoawx",
-          "note": 65,
-          "velocity": 32,
-          "beat": 11.870583322927073,
-          "durationBeats": 2.628583395770896,
-          "channel": 0,
-          "releaseVelocity": 13
-        },
-        {
-          "id": "iicygp",
-          "note": 65,
-          "velocity": 29,
-          "beat": 17.663124895937397,
-          "durationBeats": 1.063666801948052,
-          "channel": 0,
-          "releaseVelocity": 35
-        },
-        {
-          "id": "vxauvo",
-          "note": 69,
-          "velocity": 59,
-          "beat": 18.547999916749916,
-          "durationBeats": 1.038041645854146,
-          "channel": 0,
-          "releaseVelocity": 24
-        },
-        {
-          "id": "rifwty",
-          "note": 65,
-          "velocity": 38,
-          "beat": 19.4267084478022,
-          "durationBeats": 1.2519998230935732,
-          "channel": 0,
-          "releaseVelocity": 30
-        },
-        {
-          "id": "vainqn",
-          "note": 67,
-          "velocity": 10,
-          "beat": 20.957583302114553,
-          "durationBeats": 1.982583302114552,
-          "channel": 0,
-          "releaseVelocity": 3
-        },
-        {
-          "id": "lzfroa",
-          "note": 69,
-          "velocity": 10,
-          "beat": 22.76099993756244,
-          "durationBeats": 0.971833374958375,
-          "channel": 0,
-          "releaseVelocity": 12
-        },
-        {
-          "id": "mgtnja",
-          "note": 67,
-          "velocity": 5,
-          "beat": 24.100124875124877,
-          "durationBeats": 3.4694584061771563,
-          "channel": 0,
-          "releaseVelocity": 10
-        },
-        {
-          "id": "kvcvqh",
-          "note": 67,
-          "velocity": 8,
-          "beat": 30.640250114468863,
-          "durationBeats": 2.127583093989344,
-          "channel": 0,
-          "releaseVelocity": 7
-        },
-        {
-          "id": "wfoevd",
-          "note": 67,
-          "velocity": 4,
-          "beat": 33.48108323967699,
-          "durationBeats": 1.7107501873126874,
-          "channel": 0,
-          "releaseVelocity": 33
-        },
-        {
-          "id": "ndyucz",
-          "note": 69,
-          "velocity": 32,
-          "beat": 35.364500083250086,
-          "durationBeats": 0.9505832708957709,
-          "channel": 0,
-          "releaseVelocity": 24
-        },
-        {
-          "id": "wzcszu",
-          "note": 70,
-          "velocity": 24,
-          "beat": 36.47333343739594,
-          "durationBeats": 1.006291625041625,
-          "channel": 0,
-          "releaseVelocity": 30
-        },
-        {
-          "id": "emzxgt",
-          "note": 69,
-          "velocity": 10,
-          "beat": 37.683374958374955,
-          "durationBeats": 0.48337495837495836,
-          "channel": 0,
-          "releaseVelocity": 31
-        },
-        {
-          "id": "khuuib",
-          "note": 67,
-          "velocity": 29,
-          "beat": 39.31550012487512,
-          "durationBeats": 0.6711665938228438,
-          "channel": 0,
-          "releaseVelocity": 8
-        },
-        {
-          "id": "pnyitk",
-          "note": 67,
-          "velocity": 24,
-          "beat": 40.25662488553114,
-          "durationBeats": 0.4800418331668332,
-          "channel": 0,
-          "releaseVelocity": 32
-        },
-        {
-          "id": "llwfgl",
-          "note": 69,
-          "velocity": 19,
-          "beat": 41.056458385364635,
-          "durationBeats": 0.5877500104062604,
-          "channel": 0,
-          "releaseVelocity": 26
-        },
-        {
-          "id": "gpxjsp",
-          "note": 71,
-          "velocity": 36,
-          "beat": 41.68729161463536,
-          "durationBeats": 0.7252500104062604,
-          "channel": 0,
-          "releaseVelocity": 35
-        },
-        {
-          "id": "hqhetg",
-          "note": 71,
-          "velocity": 23,
-          "beat": 44.001666562604065,
-          "durationBeats": 0.49854182276057274,
-          "channel": 0,
-          "releaseVelocity": 32
-        },
-        {
-          "id": "scpwbc",
-          "note": 69,
-          "velocity": 16,
-          "beat": 44.617041552197804,
-          "durationBeats": 0.4483334373959374,
-          "channel": 0,
-          "releaseVelocity": 12
-        },
-        {
-          "id": "zahdlx",
-          "note": 71,
-          "velocity": 20,
-          "beat": 45.113500041625045,
-          "durationBeats": 0.9934583645521146,
-          "channel": 0,
-          "releaseVelocity": 22
-        },
-        {
-          "id": "lwxvkk",
-          "note": 65,
-          "velocity": 3,
-          "beat": 90.63708322927073,
-          "durationBeats": 1.9385416666666666,
-          "channel": 0,
-          "releaseVelocity": 20
-        },
-        {
-          "id": "xdeypw",
-          "note": 70,
-          "velocity": 24,
-          "beat": 92.56070830211455,
-          "durationBeats": 0.8887500520313021,
-          "channel": 0,
-          "releaseVelocity": 114
-        },
-        {
-          "id": "vhitfd",
-          "note": 69,
-          "velocity": 23,
-          "beat": 93.60999989593739,
-          "durationBeats": 2.582333551864802,
-          "channel": 0,
-          "releaseVelocity": 31
-        },
-        {
-          "id": "abxdkz",
-          "note": 67,
-          "velocity": 34,
-          "beat": 96.0893749479687,
-          "durationBeats": 0.6956668331668332,
-          "channel": 0,
-          "releaseVelocity": 38
-        },
-        {
-          "id": "qwfqgo",
-          "note": 69,
-          "velocity": 21,
-          "beat": 96.79329160422911,
-          "durationBeats": 1.163750052031302,
-          "channel": 0,
-          "releaseVelocity": 31
-        },
-        {
-          "id": "qzaihm",
-          "note": 67,
-          "velocity": 31,
-          "beat": 97.7518749479687,
-          "durationBeats": 1.2103334165834165,
-          "channel": 0,
-          "releaseVelocity": 33
-        },
-        {
-          "id": "nlypth",
-          "note": 65,
-          "velocity": 35,
-          "beat": 98.80462506243757,
-          "durationBeats": 1.9148333437395937,
-          "channel": 0,
-          "releaseVelocity": 10
-        },
-        {
-          "id": "crdmrh",
-          "note": 62,
-          "velocity": 28,
-          "beat": 123.09741664585414,
-          "durationBeats": 1.6374583749583749,
-          "channel": 0,
-          "releaseVelocity": 16
-        },
-        {
-          "id": "zsrnby",
-          "note": 69,
-          "velocity": 10,
-          "beat": 124.90341663544788,
-          "durationBeats": 0.6314167603230103,
-          "channel": 0,
-          "releaseVelocity": 21
-        },
-        {
-          "id": "mbuxss",
-          "note": 67,
-          "velocity": 46,
-          "beat": 125.42966668747918,
-          "durationBeats": 0.5804999687812188,
-          "channel": 0,
-          "releaseVelocity": 35
-        },
-        {
-          "id": "zbuqhy",
-          "note": 65,
-          "velocity": 31,
-          "beat": 126.0010832917083,
-          "durationBeats": 0.8273749687812187,
-          "channel": 0,
-          "releaseVelocity": 23
-        },
-        {
-          "id": "imdusx",
-          "note": 62,
-          "velocity": 36,
-          "beat": 126.82345831252081,
-          "durationBeats": 0.514958479020979,
-          "channel": 0,
-          "releaseVelocity": 19
-        },
-        {
-          "id": "yhlvlv",
-          "note": 65,
-          "velocity": 21,
-          "beat": 127.34887508325008,
-          "durationBeats": 0.690666625041625,
-          "channel": 0,
-          "releaseVelocity": 12
-        },
-        {
-          "id": "vhzryf",
-          "note": 62,
-          "velocity": 35,
-          "beat": 128.19912509365633,
-          "durationBeats": 1.0910415105727607,
-          "channel": 0,
-          "releaseVelocity": 18
-        },
-        {
-          "id": "qzrwew",
-          "note": 59,
-          "velocity": 8,
-          "beat": 130.5651666042291,
-          "durationBeats": 1.1220833853646353,
-          "channel": 0,
-          "releaseVelocity": 28
-        },
-        {
-          "id": "zxhjai",
-          "note": 57,
-          "velocity": 65,
-          "beat": 131.9650001040626,
-          "durationBeats": 0.8087082188644689,
-          "channel": 0,
-          "releaseVelocity": 31
-        },
-        {
-          "id": "dzykjq",
-          "note": 57,
-          "velocity": 33,
-          "beat": 133.91383330211454,
-          "durationBeats": 0.6146665834165834,
-          "channel": 0,
-          "releaseVelocity": 25
-        },
-        {
-          "id": "vdjghu",
-          "note": 57,
-          "velocity": 10,
-          "beat": 135.1115832084582,
-          "durationBeats": 2.180666729104229,
-          "channel": 0,
-          "releaseVelocity": 31
-        },
-        {
-          "id": "cipilx",
-          "note": 53,
-          "velocity": 63,
-          "beat": 137.26791671869796,
-          "durationBeats": 0.5784582604895104,
-          "channel": 0,
-          "releaseVelocity": 37
-        },
-        {
-          "id": "gydizr",
-          "note": 57,
-          "velocity": 68,
-          "beat": 137.840458239677,
-          "durationBeats": 2.136875104062604,
-          "channel": 0,
-          "releaseVelocity": 31
-        },
-        {
-          "id": "lbfmfs",
-          "note": 57,
-          "velocity": 28,
-          "beat": 140.19262508325008,
-          "durationBeats": 8.44737502081252,
-          "channel": 0,
-          "releaseVelocity": 27
-        }
-      ]
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 1.0,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": false,
-    "reversed": false,
-    "swing": {
-      "amount": 0.0,
-      "mode": "eighth"
-    }
-  },
-  "zaqn": {
-    "id": "zaqn",
-    "trackId": "tav",
-    "name": "Nord Wave",
-    "startBeat": 832.0,
-    "lengthBeats": 22.634666635447843,
-    "offsetBeats": 0.0,
-    "source": {
-      "type": "Midi",
-      "notes": []
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 1.0,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": false,
-    "reversed": false,
-    "swing": {
-      "amount": 0.0,
-      "mode": "eighth"
-    }
-  },
-  "zarc": {
-    "id": "zarc",
+  "zast": {
+    "id": "zast",
     "trackId": "taw",
     "name": "Kaiser Permanente San Francisco Medical Center",
-    "startBeat": 512.0,
-    "lengthBeats": 24.0,
-    "offsetBeats": 32.0,
+    "startBeat": 1024.0,
+    "lengthBeats": 32.0,
+    "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
       "path": "/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav",
@@ -3238,674 +5712,9 @@
       "mode": "eighth"
     }
   },
-  "zars": {
-    "id": "zars",
-    "trackId": "tax",
-    "name": "Kaiser Permanente San Francisco Medical Center",
-    "startBeat": 384.0,
-    "lengthBeats": 64.0,
-    "offsetBeats": 32.0,
-    "source": {
-      "type": "Audio",
-      "path": "/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav",
-      "sampleRate": 48000.0,
-      "channels": 1,
-      "lengthSamples": 1519552,
-      "timeStretchMode": "Beats",
-      "sourceBpm": 121.31112367455816,
-      "sourceBpmOrigin": "User",
-      "beatGrid": {
-        "points": [
-          {
-            "beat": 0.0,
-            "secs": 0.0
-          },
-          {
-            "beat": 0.00591231684981685,
-            "secs": 0.028791666666666667
-          },
-          {
-            "beat": 0.5031174554612055,
-            "secs": 0.26247916666666665
-          },
-          {
-            "beat": 0.7616898726273726,
-            "secs": 0.427875
-          },
-          {
-            "beat": 1.4911705482017983,
-            "secs": 0.6988958333333334
-          },
-          {
-            "beat": 1.7546370296370297,
-            "secs": 0.888125
-          },
-          {
-            "beat": 1.9947284486346986,
-            "secs": 0.9635208333333334
-          },
-          {
-            "beat": 2.252398382867133,
-            "secs": 1.1245208333333334
-          },
-          {
-            "beat": 2.5123012404262406,
-            "secs": 1.2963958333333334
-          },
-          {
-            "beat": 3.239206626706627,
-            "secs": 1.554875
-          },
-          {
-            "beat": 3.502686115967366,
-            "secs": 1.7441666666666666
-          },
-          {
-            "beat": 4.001645229770229,
-            "secs": 1.9863958333333334
-          },
-          {
-            "beat": 4.491043071511822,
-            "secs": 2.1820625
-          },
-          {
-            "beat": 4.988496139277389,
-            "secs": 2.4169583333333335
-          },
-          {
-            "beat": 5.24930173992674,
-            "secs": 2.5932291666666667
-          },
-          {
-            "beat": 5.750404283216783,
-            "secs": 2.8458958333333335
-          },
-          {
-            "beat": 6.239968885281385,
-            "secs": 3.042375
-          },
-          {
-            "beat": 6.73749921953047,
-            "secs": 3.277645833333333
-          },
-          {
-            "beat": 7.000674845987346,
-            "secs": 3.4654583333333333
-          },
-          {
-            "beat": 7.499458614302364,
-            "secs": 3.7068333333333334
-          },
-          {
-            "beat": 7.987337662337662,
-            "secs": 3.8951041666666666
-          },
-          {
-            "beat": 8.239193618881119,
-            "secs": 4.027791666666666
-          },
-          {
-            "beat": 8.261511925574425,
-            "secs": 4.136479166666667
-          },
-          {
-            "beat": 8.74999869921745,
-            "secs": 4.327708333333334
-          },
-          {
-            "beat": 9.248393013236763,
-            "secs": 4.5671875
-          },
-          {
-            "beat": 9.508834915084915,
-            "secs": 4.7416875
-          },
-          {
-            "beat": 10.010510583166834,
-            "secs": 4.997145833333334
-          },
-          {
-            "beat": 10.496113782051282,
-            "secs": 5.174333333333333
-          },
-          {
-            "beat": 10.998542343073593,
-            "secs": 5.433458333333333
-          },
-          {
-            "beat": 11.261927655677656,
-            "secs": 5.6222916666666665
-          },
-          {
-            "beat": 11.761006701631702,
-            "secs": 5.865104166666667
-          },
-          {
-            "beat": 12.248419549200799,
-            "secs": 6.051104166666667
-          },
-          {
-            "beat": 12.747361492673992,
-            "secs": 6.29325
-          },
-          {
-            "beat": 13.01103766025641,
-            "secs": 6.4835
-          },
-          {
-            "beat": 13.262422993672994,
-            "secs": 6.613895833333333
-          },
-          {
-            "beat": 13.510163534382285,
-            "secs": 6.726541666666667
-          },
-          {
-            "beat": 13.999685470779221,
-            "secs": 6.9228125
-          },
-          {
-            "beat": 14.24995004995005,
-            "secs": 7.04775
-          },
-          {
-            "beat": 14.497836018148519,
-            "secs": 7.161104166666667
-          },
-          {
-            "beat": 14.759462932900433,
-            "secs": 7.341375
-          },
-          {
-            "beat": 15.259863834082584,
-            "secs": 7.590625
-          },
-          {
-            "beat": 15.744662889194139,
-            "secs": 7.763895833333334
-          },
-          {
-            "beat": 16.004099286130536,
-            "secs": 7.9335
-          },
-          {
-            "beat": 16.247964015151513,
-            "secs": 8.027270833333333
-          },
-          {
-            "beat": 17.237304882617384,
-            "secs": 8.469958333333333
-          },
-          {
-            "beat": 17.500767201548452,
-            "secs": 8.659166666666666
-          },
-          {
-            "beat": 17.998827994921744,
-            "secs": 8.897020833333332
-          },
-          {
-            "beat": 18.489693119380618,
-            "secs": 9.099833333333333
-          },
-          {
-            "beat": 18.74640905969031,
-            "secs": 9.2561875
-          },
-          {
-            "beat": 18.987492975774227,
-            "secs": 9.336416666666667
-          },
-          {
-            "beat": 19.250621513902765,
-            "secs": 9.524
-          },
-          {
-            "beat": 19.75065013111888,
-            "secs": 9.7714375
-          },
-          {
-            "beat": 20.002878371628373,
-            "secs": 9.9059375
-          },
-          {
-            "beat": 20.495373376623377,
-            "secs": 10.1166875
-          },
-          {
-            "beat": 20.738070263070263,
-            "secs": 10.204770833333333
-          },
-          {
-            "beat": 21.002503486097236,
-            "secs": 10.398708333333333
-          },
-          {
-            "beat": 21.50237392815518,
-            "secs": 10.645375
-          },
-          {
-            "beat": 21.988657176157176,
-            "secs": 10.825875
-          },
-          {
-            "beat": 22.49100899100899,
-            "secs": 11.084625
-          },
-          {
-            "beat": 23.256809856809856,
-            "secs": 11.532520833333333
-          },
-          {
-            "beat": 23.744937094155844,
-            "secs": 11.722
-          },
-          {
-            "beat": 23.99182198010323,
-            "secs": 11.830479166666667
-          },
-          {
-            "beat": 24.248430996087247,
-            "secs": 11.9863125
-          },
-          {
-            "beat": 25.010963515651017,
-            "secs": 12.418291666666667
-          },
-          {
-            "beat": 25.49770463911089,
-            "secs": 12.601020833333333
-          },
-          {
-            "beat": 25.743464608308358,
-            "secs": 12.704020833333333
-          },
-          {
-            "beat": 25.999483069014317,
-            "secs": 12.856979166666667
-          },
-          {
-            "beat": 26.989003704628704,
-            "secs": 13.300541666666666
-          },
-          {
-            "beat": 27.251250832500833,
-            "secs": 13.483833333333333
-          },
-          {
-            "beat": 27.753320117382618,
-            "secs": 13.741208333333333
-          },
-          {
-            "beat": 28.741617236929738,
-            "secs": 14.1788125
-          },
-          {
-            "beat": 29.005164887196138,
-            "secs": 14.3684375
-          },
-          {
-            "beat": 29.507952984515484,
-            "secs": 14.6293125
-          },
-          {
-            "beat": 29.99223432817183,
-            "secs": 14.8000625
-          },
-          {
-            "beat": 30.250451631701633,
-            "secs": 14.963729166666667
-          },
-          {
-            "beat": 30.492181516400265,
-            "secs": 15.047104166666667
-          },
-          {
-            "beat": 30.75287603021978,
-            "secs": 15.222833333333334
-          },
-          {
-            "beat": 31.25573671120546,
-            "secs": 15.4840625
-          },
-          {
-            "beat": 31.744432910839162,
-            "secs": 15.6763125
-          },
-          {
-            "beat": 32.24321225649351,
-            "secs": 15.917666666666667
-          },
-          {
-            "beat": 32.50906177156177,
-            "secs": 16.1185
-          },
-          {
-            "beat": 33.00655776515151,
-            "secs": 16.353604166666667
-          },
-          {
-            "beat": 33.994161827755576,
-            "secs": 16.78783333333333
-          },
-          {
-            "beat": 34.258090347152844,
-            "secs": 16.9793125
-          },
-          {
-            "beat": 34.75765250374625,
-            "secs": 17.224479166666665
-          },
-          {
-            "beat": 35.24693925865801,
-            "secs": 17.419604166666666
-          },
-          {
-            "beat": 35.74591554279054,
-            "secs": 17.661916666666666
-          },
-          {
-            "beat": 36.0101049991675,
-            "secs": 17.854666666666667
-          },
-          {
-            "beat": 36.26090003746254,
-            "secs": 17.9821875
-          },
-          {
-            "beat": 36.5087475024975,
-            "secs": 18.095354166666667
-          },
-          {
-            "beat": 36.99812401140526,
-            "secs": 18.290916666666668
-          },
-          {
-            "beat": 37.49639865342991,
-            "secs": 18.5298125
-          },
-          {
-            "beat": 37.759736617549116,
-            "secs": 18.718416666666666
-          },
-          {
-            "beat": 38.25994084040959,
-            "secs": 18.966708333333333
-          },
-          {
-            "beat": 38.746720467032965,
-            "secs": 19.149625
-          },
-          {
-            "beat": 39.247882846320344,
-            "secs": 19.402583333333332
-          },
-          {
-            "beat": 39.744835372960374,
-            "secs": 19.635041666666666
-          },
-          {
-            "beat": 40.010278523559776,
-            "secs": 19.833895833333333
-          },
-          {
-            "beat": 40.496005817099565,
-            "secs": 20.0116875
-          },
-          {
-            "beat": 40.75000078046953,
-            "secs": 20.154791666666668
-          },
-          {
-            "beat": 40.99887482309357,
-            "secs": 20.27295833333333
-          },
-          {
-            "beat": 41.2622002997003,
-            "secs": 20.4615
-          },
-          {
-            "beat": 41.741762924575426,
-            "secs": 20.609270833333333
-          },
-          {
-            "beat": 41.76241727022977,
-            "secs": 20.709854166666666
-          },
-          {
-            "beat": 42.24893595987346,
-            "secs": 20.8915
-          },
-          {
-            "beat": 42.75109499875125,
-            "secs": 21.1493125
-          },
-          {
-            "beat": 43.01208453005328,
-            "secs": 21.326479166666665
-          },
-          {
-            "beat": 43.5126051032301,
-            "secs": 21.5763125
-          },
-          {
-            "beat": 44.00123288170163,
-            "secs": 21.768229166666668
-          },
-          {
-            "beat": 44.50134709040959,
-            "secs": 22.016083333333334
-          },
-          {
-            "beat": 44.98965409590409,
-            "secs": 22.2064375
-          },
-          {
-            "beat": 45.488506285381284,
-            "secs": 22.448145833333335
-          },
-          {
-            "beat": 46.251903044871796,
-            "secs": 22.884333333333334
-          },
-          {
-            "beat": 46.73918321262071,
-            "secs": 23.0696875
-          },
-          {
-            "beat": 47.24048243423243,
-            "secs": 23.3233125
-          },
-          {
-            "beat": 47.5035425511988,
-            "secs": 23.5105625
-          },
-          {
-            "beat": 48.00318613677989,
-            "secs": 23.756125
-          },
-          {
-            "beat": 48.491244952963704,
-            "secs": 23.945270833333332
-          },
-          {
-            "beat": 48.990404907592406,
-            "secs": 24.188479166666667
-          },
-          {
-            "beat": 49.25421375499501,
-            "secs": 24.379375
-          },
-          {
-            "beat": 49.75289059898435,
-            "secs": 24.620229166666668
-          },
-          {
-            "beat": 50.23934502997003,
-            "secs": 24.8015625
-          },
-          {
-            "beat": 50.496698353729606,
-            "secs": 24.961020833333333
-          },
-          {
-            "beat": 50.74046890609391,
-            "secs": 25.054333333333332
-          },
-          {
-            "beat": 51.00349910506161,
-            "secs": 25.2414375
-          },
-          {
-            "beat": 51.50436620670995,
-            "secs": 25.492958333333334
-          },
-          {
-            "beat": 51.99435434357309,
-            "secs": 25.6915
-          },
-          {
-            "beat": 52.493476055194805,
-            "secs": 25.934520833333334
-          },
-          {
-            "beat": 52.75435007700633,
-            "secs": 26.111125
-          },
-          {
-            "beat": 53.256851481851484,
-            "secs": 26.370604166666666
-          },
-          {
-            "beat": 53.74433691308691,
-            "secs": 26.556958333333334
-          },
-          {
-            "beat": 53.989934284465534,
-            "secs": 26.659166666666668
-          },
-          {
-            "beat": 54.24469072594073,
-            "secs": 26.805979166666667
-          },
-          {
-            "beat": 54.50719905094905,
-            "secs": 26.990541666666665
-          },
-          {
-            "beat": 55.00885338619714,
-            "secs": 27.245895833333332
-          },
-          {
-            "beat": 55.49624464077589,
-            "secs": 27.431791666666665
-          },
-          {
-            "beat": 55.99722308941059,
-            "secs": 27.683854166666666
-          },
-          {
-            "beat": 56.260698156010655,
-            "secs": 27.873125
-          },
-          {
-            "beat": 56.760444503413254,
-            "secs": 28.1191875
-          },
-          {
-            "beat": 57.248101117632366,
-            "secs": 28.306375
-          },
-          {
-            "beat": 57.74963135822511,
-            "secs": 28.561125
-          },
-          {
-            "beat": 58.01114692599067,
-            "secs": 28.740854166666665
-          },
-          {
-            "beat": 58.73839467823843,
-            "secs": 29.001
-          },
-          {
-            "beat": 58.999987252331,
-            "secs": 29.181104166666668
-          },
-          {
-            "beat": 59.25500046828172,
-            "secs": 29.329166666666666
-          },
-          {
-            "beat": 59.50219363969364,
-            "secs": 29.439145833333335
-          },
-          {
-            "beat": 59.98784366674992,
-            "secs": 29.6165625
-          },
-          {
-            "beat": 60.48929690101565,
-            "secs": 29.8709375
-          },
-          {
-            "beat": 60.7467698967699,
-            "secs": 30.03097916666667
-          },
-          {
-            "beat": 61.250041364885114,
-            "secs": 30.294208333333334
-          },
-          {
-            "beat": 61.73860488469863,
-            "secs": 30.4858125
-          },
-          {
-            "beat": 62.237624094655345,
-            "secs": 30.72833333333333
-          },
-          {
-            "beat": 62.49831418581419,
-            "secs": 30.904041666666668
-          },
-          {
-            "beat": 63.00041338869464,
-            "secs": 31.1615625
-          },
-          {
-            "beat": 63.26008106476856,
-            "secs": 31.332291666666666
-          },
-          {
-            "beat": 64.0,
-            "secs": 31.654145833333335
-          },
-          {
-            "beat": 64.03125,
-            "secs": 31.669601959228515
-          }
-        ]
-      },
-      "beatGridUserEdited": true,
-      "gridAnchorBeat": null,
-      "gridDownbeatBeat": 0.0
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 1.0,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": false,
-    "reversed": false,
-    "swing": {
-      "amount": 0.0,
-      "mode": "eighth"
-    }
-  },
-  "zasd": {
-    "id": "zasd",
-    "trackId": "tax",
+  "zata": {
+    "id": "zata",
+    "trackId": "taw",
     "name": "Kaiser Permanente San Francisco Medical Center",
     "startBeat": 4064.0,
     "lengthBeats": 5008.0,
@@ -4572,12 +6381,730 @@
       "mode": "eighth"
     }
   },
-  "zast": {
-    "id": "zast",
+  "zatq": {
+    "id": "zatq",
+    "trackId": "tax",
+    "name": "Kaiser Permanente San Francisco Medical Center",
+    "startBeat": 1312.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 32.0,
+    "source": {
+      "type": "Audio",
+      "path": "/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav",
+      "sampleRate": 48000.0,
+      "channels": 1,
+      "lengthSamples": 1519552,
+      "timeStretchMode": "Beats",
+      "sourceBpm": 121.31112367455816,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.00591231684981685,
+            "secs": 0.028791666666666667
+          },
+          {
+            "beat": 0.5031174554612055,
+            "secs": 0.26247916666666665
+          },
+          {
+            "beat": 0.7616898726273726,
+            "secs": 0.427875
+          },
+          {
+            "beat": 1.4911705482017983,
+            "secs": 0.6988958333333334
+          },
+          {
+            "beat": 1.7546370296370297,
+            "secs": 0.888125
+          },
+          {
+            "beat": 1.9947284486346986,
+            "secs": 0.9635208333333334
+          },
+          {
+            "beat": 2.252398382867133,
+            "secs": 1.1245208333333334
+          },
+          {
+            "beat": 2.5123012404262406,
+            "secs": 1.2963958333333334
+          },
+          {
+            "beat": 3.239206626706627,
+            "secs": 1.554875
+          },
+          {
+            "beat": 3.502686115967366,
+            "secs": 1.7441666666666666
+          },
+          {
+            "beat": 4.001645229770229,
+            "secs": 1.9863958333333334
+          },
+          {
+            "beat": 4.491043071511822,
+            "secs": 2.1820625
+          },
+          {
+            "beat": 4.988496139277389,
+            "secs": 2.4169583333333335
+          },
+          {
+            "beat": 5.24930173992674,
+            "secs": 2.5932291666666667
+          },
+          {
+            "beat": 5.750404283216783,
+            "secs": 2.8458958333333335
+          },
+          {
+            "beat": 6.239968885281385,
+            "secs": 3.042375
+          },
+          {
+            "beat": 6.73749921953047,
+            "secs": 3.277645833333333
+          },
+          {
+            "beat": 7.000674845987346,
+            "secs": 3.4654583333333333
+          },
+          {
+            "beat": 7.499458614302364,
+            "secs": 3.7068333333333334
+          },
+          {
+            "beat": 7.987337662337662,
+            "secs": 3.8951041666666666
+          },
+          {
+            "beat": 8.239193618881119,
+            "secs": 4.027791666666666
+          },
+          {
+            "beat": 8.261511925574425,
+            "secs": 4.136479166666667
+          },
+          {
+            "beat": 8.74999869921745,
+            "secs": 4.327708333333334
+          },
+          {
+            "beat": 9.248393013236763,
+            "secs": 4.5671875
+          },
+          {
+            "beat": 9.508834915084915,
+            "secs": 4.7416875
+          },
+          {
+            "beat": 10.010510583166834,
+            "secs": 4.997145833333334
+          },
+          {
+            "beat": 10.496113782051282,
+            "secs": 5.174333333333333
+          },
+          {
+            "beat": 10.998542343073593,
+            "secs": 5.433458333333333
+          },
+          {
+            "beat": 11.261927655677656,
+            "secs": 5.6222916666666665
+          },
+          {
+            "beat": 11.761006701631702,
+            "secs": 5.865104166666667
+          },
+          {
+            "beat": 12.248419549200799,
+            "secs": 6.051104166666667
+          },
+          {
+            "beat": 12.747361492673992,
+            "secs": 6.29325
+          },
+          {
+            "beat": 13.01103766025641,
+            "secs": 6.4835
+          },
+          {
+            "beat": 13.262422993672994,
+            "secs": 6.613895833333333
+          },
+          {
+            "beat": 13.510163534382285,
+            "secs": 6.726541666666667
+          },
+          {
+            "beat": 13.999685470779221,
+            "secs": 6.9228125
+          },
+          {
+            "beat": 14.24995004995005,
+            "secs": 7.04775
+          },
+          {
+            "beat": 14.497836018148519,
+            "secs": 7.161104166666667
+          },
+          {
+            "beat": 14.759462932900433,
+            "secs": 7.341375
+          },
+          {
+            "beat": 15.259863834082584,
+            "secs": 7.590625
+          },
+          {
+            "beat": 15.744662889194139,
+            "secs": 7.763895833333334
+          },
+          {
+            "beat": 16.004099286130536,
+            "secs": 7.9335
+          },
+          {
+            "beat": 16.247964015151513,
+            "secs": 8.027270833333333
+          },
+          {
+            "beat": 17.237304882617384,
+            "secs": 8.469958333333333
+          },
+          {
+            "beat": 17.500767201548452,
+            "secs": 8.659166666666666
+          },
+          {
+            "beat": 17.998827994921744,
+            "secs": 8.897020833333332
+          },
+          {
+            "beat": 18.489693119380618,
+            "secs": 9.099833333333333
+          },
+          {
+            "beat": 18.74640905969031,
+            "secs": 9.2561875
+          },
+          {
+            "beat": 18.987492975774227,
+            "secs": 9.336416666666667
+          },
+          {
+            "beat": 19.250621513902765,
+            "secs": 9.524
+          },
+          {
+            "beat": 19.75065013111888,
+            "secs": 9.7714375
+          },
+          {
+            "beat": 20.002878371628373,
+            "secs": 9.9059375
+          },
+          {
+            "beat": 20.495373376623377,
+            "secs": 10.1166875
+          },
+          {
+            "beat": 20.738070263070263,
+            "secs": 10.204770833333333
+          },
+          {
+            "beat": 21.002503486097236,
+            "secs": 10.398708333333333
+          },
+          {
+            "beat": 21.50237392815518,
+            "secs": 10.645375
+          },
+          {
+            "beat": 21.988657176157176,
+            "secs": 10.825875
+          },
+          {
+            "beat": 22.49100899100899,
+            "secs": 11.084625
+          },
+          {
+            "beat": 23.256809856809856,
+            "secs": 11.532520833333333
+          },
+          {
+            "beat": 23.744937094155844,
+            "secs": 11.722
+          },
+          {
+            "beat": 23.99182198010323,
+            "secs": 11.830479166666667
+          },
+          {
+            "beat": 24.248430996087247,
+            "secs": 11.9863125
+          },
+          {
+            "beat": 25.010963515651017,
+            "secs": 12.418291666666667
+          },
+          {
+            "beat": 25.49770463911089,
+            "secs": 12.601020833333333
+          },
+          {
+            "beat": 25.743464608308358,
+            "secs": 12.704020833333333
+          },
+          {
+            "beat": 25.999483069014317,
+            "secs": 12.856979166666667
+          },
+          {
+            "beat": 26.989003704628704,
+            "secs": 13.300541666666666
+          },
+          {
+            "beat": 27.251250832500833,
+            "secs": 13.483833333333333
+          },
+          {
+            "beat": 27.753320117382618,
+            "secs": 13.741208333333333
+          },
+          {
+            "beat": 28.741617236929738,
+            "secs": 14.1788125
+          },
+          {
+            "beat": 29.005164887196138,
+            "secs": 14.3684375
+          },
+          {
+            "beat": 29.507952984515484,
+            "secs": 14.6293125
+          },
+          {
+            "beat": 29.99223432817183,
+            "secs": 14.8000625
+          },
+          {
+            "beat": 30.250451631701633,
+            "secs": 14.963729166666667
+          },
+          {
+            "beat": 30.492181516400265,
+            "secs": 15.047104166666667
+          },
+          {
+            "beat": 30.75287603021978,
+            "secs": 15.222833333333334
+          },
+          {
+            "beat": 31.25573671120546,
+            "secs": 15.4840625
+          },
+          {
+            "beat": 31.744432910839162,
+            "secs": 15.6763125
+          },
+          {
+            "beat": 32.24321225649351,
+            "secs": 15.917666666666667
+          },
+          {
+            "beat": 32.50906177156177,
+            "secs": 16.1185
+          },
+          {
+            "beat": 33.00655776515151,
+            "secs": 16.353604166666667
+          },
+          {
+            "beat": 33.994161827755576,
+            "secs": 16.78783333333333
+          },
+          {
+            "beat": 34.258090347152844,
+            "secs": 16.9793125
+          },
+          {
+            "beat": 34.75765250374625,
+            "secs": 17.224479166666665
+          },
+          {
+            "beat": 35.24693925865801,
+            "secs": 17.419604166666666
+          },
+          {
+            "beat": 35.74591554279054,
+            "secs": 17.661916666666666
+          },
+          {
+            "beat": 36.0101049991675,
+            "secs": 17.854666666666667
+          },
+          {
+            "beat": 36.26090003746254,
+            "secs": 17.9821875
+          },
+          {
+            "beat": 36.5087475024975,
+            "secs": 18.095354166666667
+          },
+          {
+            "beat": 36.99812401140526,
+            "secs": 18.290916666666668
+          },
+          {
+            "beat": 37.49639865342991,
+            "secs": 18.5298125
+          },
+          {
+            "beat": 37.759736617549116,
+            "secs": 18.718416666666666
+          },
+          {
+            "beat": 38.25994084040959,
+            "secs": 18.966708333333333
+          },
+          {
+            "beat": 38.746720467032965,
+            "secs": 19.149625
+          },
+          {
+            "beat": 39.247882846320344,
+            "secs": 19.402583333333332
+          },
+          {
+            "beat": 39.744835372960374,
+            "secs": 19.635041666666666
+          },
+          {
+            "beat": 40.010278523559776,
+            "secs": 19.833895833333333
+          },
+          {
+            "beat": 40.496005817099565,
+            "secs": 20.0116875
+          },
+          {
+            "beat": 40.75000078046953,
+            "secs": 20.154791666666668
+          },
+          {
+            "beat": 40.99887482309357,
+            "secs": 20.27295833333333
+          },
+          {
+            "beat": 41.2622002997003,
+            "secs": 20.4615
+          },
+          {
+            "beat": 41.741762924575426,
+            "secs": 20.609270833333333
+          },
+          {
+            "beat": 41.76241727022977,
+            "secs": 20.709854166666666
+          },
+          {
+            "beat": 42.24893595987346,
+            "secs": 20.8915
+          },
+          {
+            "beat": 42.75109499875125,
+            "secs": 21.1493125
+          },
+          {
+            "beat": 43.01208453005328,
+            "secs": 21.326479166666665
+          },
+          {
+            "beat": 43.5126051032301,
+            "secs": 21.5763125
+          },
+          {
+            "beat": 44.00123288170163,
+            "secs": 21.768229166666668
+          },
+          {
+            "beat": 44.50134709040959,
+            "secs": 22.016083333333334
+          },
+          {
+            "beat": 44.98965409590409,
+            "secs": 22.2064375
+          },
+          {
+            "beat": 45.488506285381284,
+            "secs": 22.448145833333335
+          },
+          {
+            "beat": 46.251903044871796,
+            "secs": 22.884333333333334
+          },
+          {
+            "beat": 46.73918321262071,
+            "secs": 23.0696875
+          },
+          {
+            "beat": 47.24048243423243,
+            "secs": 23.3233125
+          },
+          {
+            "beat": 47.5035425511988,
+            "secs": 23.5105625
+          },
+          {
+            "beat": 48.00318613677989,
+            "secs": 23.756125
+          },
+          {
+            "beat": 48.491244952963704,
+            "secs": 23.945270833333332
+          },
+          {
+            "beat": 48.990404907592406,
+            "secs": 24.188479166666667
+          },
+          {
+            "beat": 49.25421375499501,
+            "secs": 24.379375
+          },
+          {
+            "beat": 49.75289059898435,
+            "secs": 24.620229166666668
+          },
+          {
+            "beat": 50.23934502997003,
+            "secs": 24.8015625
+          },
+          {
+            "beat": 50.496698353729606,
+            "secs": 24.961020833333333
+          },
+          {
+            "beat": 50.74046890609391,
+            "secs": 25.054333333333332
+          },
+          {
+            "beat": 51.00349910506161,
+            "secs": 25.2414375
+          },
+          {
+            "beat": 51.50436620670995,
+            "secs": 25.492958333333334
+          },
+          {
+            "beat": 51.99435434357309,
+            "secs": 25.6915
+          },
+          {
+            "beat": 52.493476055194805,
+            "secs": 25.934520833333334
+          },
+          {
+            "beat": 52.75435007700633,
+            "secs": 26.111125
+          },
+          {
+            "beat": 53.256851481851484,
+            "secs": 26.370604166666666
+          },
+          {
+            "beat": 53.74433691308691,
+            "secs": 26.556958333333334
+          },
+          {
+            "beat": 53.989934284465534,
+            "secs": 26.659166666666668
+          },
+          {
+            "beat": 54.24469072594073,
+            "secs": 26.805979166666667
+          },
+          {
+            "beat": 54.50719905094905,
+            "secs": 26.990541666666665
+          },
+          {
+            "beat": 55.00885338619714,
+            "secs": 27.245895833333332
+          },
+          {
+            "beat": 55.49624464077589,
+            "secs": 27.431791666666665
+          },
+          {
+            "beat": 55.99722308941059,
+            "secs": 27.683854166666666
+          },
+          {
+            "beat": 56.260698156010655,
+            "secs": 27.873125
+          },
+          {
+            "beat": 56.760444503413254,
+            "secs": 28.1191875
+          },
+          {
+            "beat": 57.248101117632366,
+            "secs": 28.306375
+          },
+          {
+            "beat": 57.74963135822511,
+            "secs": 28.561125
+          },
+          {
+            "beat": 58.01114692599067,
+            "secs": 28.740854166666665
+          },
+          {
+            "beat": 58.73839467823843,
+            "secs": 29.001
+          },
+          {
+            "beat": 58.999987252331,
+            "secs": 29.181104166666668
+          },
+          {
+            "beat": 59.25500046828172,
+            "secs": 29.329166666666666
+          },
+          {
+            "beat": 59.50219363969364,
+            "secs": 29.439145833333335
+          },
+          {
+            "beat": 59.98784366674992,
+            "secs": 29.6165625
+          },
+          {
+            "beat": 60.48929690101565,
+            "secs": 29.8709375
+          },
+          {
+            "beat": 60.7467698967699,
+            "secs": 30.03097916666667
+          },
+          {
+            "beat": 61.250041364885114,
+            "secs": 30.294208333333334
+          },
+          {
+            "beat": 61.73860488469863,
+            "secs": 30.4858125
+          },
+          {
+            "beat": 62.237624094655345,
+            "secs": 30.72833333333333
+          },
+          {
+            "beat": 62.49831418581419,
+            "secs": 30.904041666666668
+          },
+          {
+            "beat": 63.00041338869464,
+            "secs": 31.1615625
+          },
+          {
+            "beat": 63.26008106476856,
+            "secs": 31.332291666666666
+          },
+          {
+            "beat": 64.0,
+            "secs": 31.654145833333335
+          },
+          {
+            "beat": 64.03125,
+            "secs": 31.669601959228515
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaub": {
+    "id": "zaub",
+    "trackId": "tay",
+    "name": "29-Skaka - clip",
+    "startBeat": 1248.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Midi",
+      "notes": [
+        {
+          "id": "ejltst",
+          "note": 60,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "spfcmp",
+          "note": 65,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        },
+        {
+          "id": "gkdynf",
+          "note": 71,
+          "velocity": 100,
+          "beat": 0.0,
+          "durationBeats": 4.0,
+          "channel": 0
+        }
+      ]
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 4.0
+    },
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zaur": {
+    "id": "zaur",
     "trackId": "taz",
     "name": "Am - Tisnat_Moonrock [2023-04-26 202623]",
-    "startBeat": 512.0,
-    "lengthBeats": 24.0,
+    "startBeat": 1568.0,
+    "lengthBeats": 60.0,
     "offsetBeats": 96.0,
     "source": {
       "type": "Audio",
@@ -4617,19 +7144,19 @@
       "mode": "eighth"
     }
   },
-  "zata": {
-    "id": "zata",
-    "trackId": "taz",
-    "name": "Am - Tisnat_Moonrock [2023-04-26 202623]",
-    "startBeat": 1632.0,
-    "lengthBeats": 96.0,
-    "offsetBeats": 160.0,
+  "zavg": {
+    "id": "zavg",
+    "trackId": "tba",
+    "name": "Cm - Fire Inside [2023-04-26 202046]",
+    "startBeat": 1376.0,
+    "lengthBeats": 24.0,
+    "offsetBeats": 32.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav",
+      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif",
       "sampleRate": 48000.0,
       "channels": 2,
-      "lengthSamples": 4608000,
+      "lengthSamples": 3072000,
       "timeStretchMode": "Signalsmith",
       "sourceBpm": 120.0,
       "sourceBpmOrigin": "User",
@@ -4653,7 +7180,7 @@
     "araBypassed": false,
     "gain": 1.0,
     "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.008000072843822844,
+    "fadeOutBeats": 0.0,
     "fadeCurve": 1.0,
     "loopEnabled": false,
     "reversed": false,
@@ -4662,13 +7189,13 @@
       "mode": "eighth"
     }
   },
-  "zatq": {
-    "id": "zatq",
+  "zavw": {
+    "id": "zavw",
     "trackId": "tbb",
     "name": "Cm - Jazz Speaks [2023-04-26 202013]",
-    "startBeat": 448.0,
-    "lengthBeats": 64.0,
-    "offsetBeats": 224.0,
+    "startBeat": 4064.0,
+    "lengthBeats": 5008.0,
+    "offsetBeats": 160.0,
     "source": {
       "type": "Audio",
       "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif",
@@ -4700,19 +7227,23 @@
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
     "fadeCurve": 1.0,
-    "loopEnabled": false,
+    "loopEnabled": true,
+    "loopRegion": {
+      "startBeats": 0.0,
+      "endBeats": 644.3288573405761
+    },
     "reversed": false,
     "swing": {
       "amount": 0.0,
       "mode": "eighth"
     }
   },
-  "zaub": {
-    "id": "zaub",
+  "zawh": {
+    "id": "zawh",
     "trackId": "tbc",
     "name": "Cm - Jazz Speaks [2023-04-26 202017]",
-    "startBeat": 384.0,
-    "lengthBeats": 64.0,
+    "startBeat": 1568.0,
+    "lengthBeats": 60.0,
     "offsetBeats": 32.0,
     "source": {
       "type": "Audio",
@@ -4756,11 +7287,11 @@
       "mode": "eighth"
     }
   },
-  "zaur": {
-    "id": "zaur",
+  "zawx": {
+    "id": "zawx",
     "trackId": "tbe",
     "name": "matriarch 6",
-    "startBeat": 384.0,
+    "startBeat": 1248.0,
     "lengthBeats": 64.0,
     "offsetBeats": 224.0,
     "source": {
@@ -4801,19 +7332,19 @@
       "mode": "eighth"
     }
   },
-  "zavg": {
-    "id": "zavg",
+  "zaxe": {
+    "id": "zaxe",
     "trackId": "tbe",
-    "name": "Matriarch 2",
-    "startBeat": 32.0,
-    "lengthBeats": 32.0,
+    "name": "matriarch 5",
+    "startBeat": 10004.0,
+    "lengthBeats": 16.0,
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif",
+      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0005 [2023-05-16 205222].aif",
       "sampleRate": 48000.0,
       "channels": 2,
-      "lengthSamples": 1013248,
+      "lengthSamples": 384000,
       "timeStretchMode": "Signalsmith",
       "sourceBpm": 120.0,
       "sourceBpmOrigin": "User",
@@ -4835,7 +7366,6 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "laneIndex": 1,
     "gain": 1.0,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
@@ -4847,13 +7377,13 @@
       "mode": "eighth"
     }
   },
-  "zavw": {
-    "id": "zavw",
+  "zaxu": {
+    "id": "zaxu",
     "trackId": "tbf",
     "name": "sub37 3",
-    "startBeat": 1088.0,
-    "lengthBeats": 160.0,
-    "offsetBeats": 864.0,
+    "startBeat": 512.0,
+    "lengthBeats": 22.0,
+    "offsetBeats": 1120.0,
     "source": {
       "type": "Audio",
       "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif",
@@ -4892,25 +7422,86 @@
       "mode": "eighth"
     }
   },
-  "zawh": {
-    "id": "zawh",
-    "trackId": "tbg",
-    "name": "38-Surge - clip",
-    "startBeat": 736.0,
-    "lengthBeats": 192.0,
+  "zayf": {
+    "id": "zayf",
+    "trackId": "tbf",
+    "name": "sub37 1",
+    "startBeat": 9412.0,
+    "lengthBeats": 592.0,
     "offsetBeats": 0.0,
     "source": {
-      "type": "Midi",
-      "notes": [
-        {
-          "id": "yslfhl",
-          "note": 45,
-          "velocity": 100,
-          "beat": 0.0,
-          "durationBeats": 32.0,
-          "channel": 0
-        }
-      ]
+      "type": "Audio",
+      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0001 [2023-05-16 205216].aif",
+      "sampleRate": 48000.0,
+      "channels": 1,
+      "lengthSamples": 14208000,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 120.0,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 0.03125,
+            "secs": 0.015625
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
+    },
+    "araEnabled": false,
+    "araBypassed": false,
+    "gain": 1.0,
+    "fadeInBeats": 0.0,
+    "fadeOutBeats": 0.0,
+    "fadeCurve": 1.0,
+    "loopEnabled": false,
+    "reversed": false,
+    "swing": {
+      "amount": 0.0,
+      "mode": "eighth"
+    }
+  },
+  "zayv": {
+    "id": "zayv",
+    "trackId": "tbh",
+    "name": "Am - Rabbits [2023-04-26 201509]",
+    "startBeat": 448.0,
+    "lengthBeats": 64.0,
+    "offsetBeats": 0.0,
+    "source": {
+      "type": "Audio",
+      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif",
+      "sampleRate": 48000.0,
+      "channels": 2,
+      "lengthSamples": 886154,
+      "timeStretchMode": "Signalsmith",
+      "sourceBpm": 103.99998194444758,
+      "sourceBpmOrigin": "User",
+      "beatGrid": {
+        "points": [
+          {
+            "beat": 0.0,
+            "secs": 0.0
+          },
+          {
+            "beat": 32.0,
+            "secs": 18.461541666666665
+          },
+          {
+            "beat": 32.03125,
+            "secs": 18.47957051595052
+          }
+        ]
+      },
+      "beatGridUserEdited": true,
+      "gridAnchorBeat": null,
+      "gridDownbeatBeat": 0.0
     },
     "araEnabled": false,
     "araBypassed": false,
@@ -4929,82 +7520,13 @@
       "mode": "eighth"
     }
   },
-  "zawx": {
-    "id": "zawx",
-    "trackId": "tbi",
-    "name": "Am - Drone Driving [2023-04-26 200909]",
-    "startBeat": 768.0,
-    "lengthBeats": 96.0,
-    "offsetBeats": 0.0,
-    "source": {
-      "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif",
-      "sampleRate": 48000.0,
-      "channels": 2,
-      "lengthSamples": 768000,
-      "timeStretchMode": "Signalsmith",
-      "sourceBpm": 120.0,
-      "sourceBpmOrigin": "User",
-      "beatGrid": {
-        "points": [
-          {
-            "beat": 0.0,
-            "secs": 0.0
-          },
-          {
-            "beat": 3.0046250624375626,
-            "secs": 1.5023125312187813
-          },
-          {
-            "beat": 5.5,
-            "secs": 2.750708276098901
-          },
-          {
-            "beat": 6.256291625041625,
-            "secs": 3.1281458125208124
-          },
-          {
-            "beat": 7.0,
-            "secs": 3.378125
-          },
-          {
-            "beat": 32.0,
-            "secs": 16.0
-          },
-          {
-            "beat": 32.03125,
-            "secs": 16.015625
-          }
-        ]
-      },
-      "beatGridUserEdited": true,
-      "gridAnchorBeat": null,
-      "gridDownbeatBeat": 0.0
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 3.11780596,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": true,
-    "loopRegion": {
-      "startBeats": 0.0,
-      "endBeats": 8.0
-    },
-    "reversed": false,
-    "swing": {
-      "amount": 0.0,
-      "mode": "eighth"
-    }
-  },
-  "zaxe": {
-    "id": "zaxe",
+  "zazk": {
+    "id": "zazk",
     "trackId": "tbj",
     "name": "Bm - Berlin Breaks [2023-04-26 200908]",
-    "startBeat": 736.0,
-    "lengthBeats": 32.0,
-    "offsetBeats": 0.0,
+    "startBeat": 384.0,
+    "lengthBeats": 63.5,
+    "offsetBeats": 32.0,
     "source": {
       "type": "Audio",
       "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif",
@@ -5036,7 +7558,7 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "gain": 0.1618673354,
+    "gain": 0.1621810049,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
     "fadeCurve": 1.0,

@@ -4,12 +4,12 @@ sig
   scale C chromatic
 
 arr
-  song 2268 |oza
+  song 5224 |ead
 
 tracks
-  1 Atmosphere |fqr
+  1 Atmosphere |nyq
     type midi
-  2 2-Group |aph
+  2 2-Group |jnz
     type midi
   3 Audio |taa
     type audio
@@ -29,7 +29,7 @@ tracks
     type audio
   11 11-Kaiser Permanente San Francisco Medical Center |tai
     type midi
-  12 12-Group |nxg
+  12 12-Group |erm
     type midi
   13 sidechain |taj
     type midi
@@ -45,7 +45,7 @@ tracks
     type audio
   19 snare |tap
     type audio
-  20 midi |fnp
+  20 midi |aek
     type midi
   21 matriarch -m |taq
     type midi
@@ -65,7 +65,7 @@ tracks
     type audio
   29 29-Skaka |tay
     type midi
-  30 30-Group |xpo
+  30 30-Group |vgr
     type midi
   31 Audio |taz
     type audio
@@ -448,703 +448,789 @@ sec song
       lp 288:0 320:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 304:0 12s
-  trk 9 Pad |tag
-    c 0:0 8:0 |zaeu
+    c 2353:0 148:0 |zaeu
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
+    c 2501:0 4:0 |zaev
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
+    c 2505:0 561:0 |zaew
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 8:0 8:0 |zaev
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 16:0 8:0 |zaew
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 24:0 8:0 |zaex
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 32:0 24:0 |zaey
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 56:0 24:0 |zaez
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 80:0 16:0 |zafa
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 96:0 16:0 |zafb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 112:0 16:0 |zafc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 128:0 8:0 |zafd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 408:0 7s
-    c 136:0 24:0 |zafe
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 160:0 24:0 |zaff
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 184:0 8:0 |zafg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 192:0 16:0 |zafh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 400:0 7s
-    c 208:0 24:0 |zafi
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 256:0 8:0 |zafj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 264:0 8:0 |zafk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 272:0 24:0 |zafl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 296:0 16:0 |zafm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 312:0 16:0 |zafn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 328:0 16:0 |zafo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 344:0 8:0 |zafp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 408:0 7s
-    c 352:0 24:0 |zafq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 376:0 24:0 |zafr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 400:0 8:0 |zafs
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 408:0 16:0 |zaft
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 400:0 7s
-    c 424:0 24:0 |zafu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 784:0 64:0 |zafv
+    c 3509:0 561:0 |zaex
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0 12s
-    c 1016:0 1252:0 |zafw
+    c 4070:0 561:0 |zaey
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
+    c 4663:0 561:0 |zaez
+      lp 288:0 320:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+  trk 9 Pad |tag
+    c 0:0 8:0 |zafa
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 8:0 8:0 |zafb
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 16:0 8:0 |zafc
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 24:0 8:0 |zafd
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 32:0 24:0 |zafe
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 56:0 24:0 |zaff
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 80:0 16:0 |zafg
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 96:0 16:0 |zafh
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 112:0 16:0 |zafi
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 128:0 8:0 |zafj
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 408:0 7s
+    c 136:0 24:0 |zafk
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 160:0 24:0 |zafl
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 184:0 8:0 |zafm
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 192:0 16:0 |zafn
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 400:0 7s
+    c 208:0 24:0 |zafo
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 256:0 8:0 |zafp
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 264:0 8:0 |zafq
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 272:0 24:0 |zafr
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 296:0 16:0 |zafs
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 312:0 16:0 |zaft
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 328:0 16:0 |zafu
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 344:0 8:0 |zafv
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 408:0 7s
+    c 352:0 24:0 |zafw
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 376:0 24:0 |zafx
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 400:0 8:0 |zafy
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 408:0 16:0 |zafz
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 400:0 7s
+    c 424:0 24:0 |zaga
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 784:0 64:0 |zagb
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0 12s
+    c 1016:0 1252:0 |zagc
       lp 384:0 416:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 400:0 7s
+    c 2353:0 148:0 |zagd
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
+    c 2501:0 4:0 |zage
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
+    c 2505:0 561:0 |zagf
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+    c 3509:0 561:0 |zagg
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0 12s
+    c 4070:0 561:0 |zagh
+      lp 192:0 208:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0 7s
+    c 4663:0 561:0 |zagi
+      lp 192:0 208:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0 7s
   trk 10 Pad |tah
-    c 0:0 8:0 |zafx
+    c 0:0 8:0 |zagj
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 8:0 8:0 |zafy
+    c 8:0 8:0 |zagk
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 16:0 8:0 |zafz
+    c 16:0 8:0 |zagl
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 24:0 8:0 |zaga
+    c 24:0 8:0 |zagm
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 32:0 24:0 |zagb
+    c 32:0 24:0 |zagn
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 56:0 24:0 |zagc
+    c 56:0 24:0 |zago
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 80:0 16:0 |zagd
+    c 80:0 16:0 |zagp
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 96:0 16:0 |zage
+    c 96:0 16:0 |zagq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 112:0 16:0 |zagf
+    c 112:0 16:0 |zagr
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 128:0 8:0 |zagg
+    c 128:0 8:0 |zags
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 216:0
-    c 136:0 24:0 |zagh
+    c 136:0 24:0 |zagt
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 160:0 24:0 |zagi
+    c 160:0 24:0 |zagu
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 184:0 8:0 |zagj
+    c 184:0 8:0 |zagv
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 192:0 16:0 |zagk
+    c 192:0 16:0 |zagw
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 208:0 24:0 |zagl
+    c 208:0 24:0 |zagx
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 256:0 8:0 |zagm
+    c 256:0 8:0 |zagy
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 264:0 8:0 |zagn
+    c 264:0 8:0 |zagz
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 272:0 24:0 |zago
+    c 272:0 24:0 |zaha
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 296:0 16:0 |zagp
+    c 296:0 16:0 |zahb
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 312:0 16:0 |zagq
+    c 312:0 16:0 |zahc
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 328:0 16:0 |zagr
+    c 328:0 16:0 |zahd
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 344:0 8:0 |zags
+    c 344:0 8:0 |zahe
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 216:0
-    c 352:0 24:0 |zagt
+    c 352:0 24:0 |zahf
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 376:0 24:0 |zagu
+    c 376:0 24:0 |zahg
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 400:0 8:0 |zagv
+    c 400:0 8:0 |zahh
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 408:0 16:0 |zagw
+    c 408:0 16:0 |zahi
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 424:0 24:0 |zagx
+    c 424:0 24:0 |zahj
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 784:0 64:0 |zagy
+    c 784:0 64:0 |zahk
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 1016:0 1252:0 |zagz
+    c 1016:0 1252:0 |zahl
       lp 0:0 561:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
+    c 2353:0 148:0 |zahm
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
+    c 2501:0 4:0 |zahn
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
+    c 2505:0 561:0 |zaho
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+    c 3509:0 561:0 |zahp
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
+    c 4070:0 561:0 |zahq
+      lp 288:0 320:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+    c 4663:0 561:0 |zahr
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
   trk 11 11-Kaiser Permanente San Francisco Medical Center |tai
-    c 0:0 8:0 |zaha
+    c 0:0 8:0 |zahs
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 8:0 8:0 |zahb
+    c 8:0 8:0 |zaht
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 16:0 8:0 |zahc
+    c 16:0 8:0 |zahu
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 24:0 8:0 |zahd
+    c 24:0 8:0 |zahv
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 32:0 24:0 |zahe
+    c 32:0 24:0 |zahw
       lp 0:0 2:0
       p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 56:0 24:0 |zahf
+    c 56:0 24:0 |zahx
       lp 0:0 2:0
       p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 80:0 16:0 |zahg
+    c 80:0 16:0 |zahy
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 96:0 16:0 |zahh
+    c 96:0 16:0 |zahz
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 112:0 16:0 |zahi
+    c 112:0 16:0 |zaia
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 128:0 8:0 |zahj
+    c 128:0 8:0 |zaib
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 136:0 24:0 |zahk
+    c 136:0 24:0 |zaic
       lp 0:0 2:0
       p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 160:0 32:0 |zahl
+    c 160:0 32:0 |zaid
       lp 0:0 2:0
       p _hd _x q _w30 _hd _xxd
         v 92
         n C5
-    c 192:0 16:0 |zahm
+    c 192:0 16:0 |zaie
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 208:0 24:0 |zahn
+    c 208:0 24:0 |zaif
       lp 0:0 2:0
       p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 256:0 8:0 |zaho
+    c 256:0 8:0 |zaig
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 264:0 8:0 |zahp
+    c 264:0 8:0 |zaih
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 272:0 24:0 |zahq
+    c 272:0 24:0 |zaii
       lp 0:0 2:0
       p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 296:0 16:0 |zahr
+    c 296:0 16:0 |zaij
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 312:0 16:0 |zahs
+    c 312:0 16:0 |zaik
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 328:0 16:0 |zaht
+    c 328:0 16:0 |zail
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 344:0 8:0 |zahu
+    c 344:0 8:0 |zaim
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 352:0 24:0 |zahv
+    c 352:0 24:0 |zain
       lp 0:0 2:0
       p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 376:0 32:0 |zahw
+    c 376:0 32:0 |zaio
       lp 0:0 2:0
       p _hd _x q _w30 _hd _xxd
         v 92
         n C5
-    c 408:0 16:0 |zahx
+    c 408:0 16:0 |zaip
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 424:0 24:0 |zahy
+    c 424:0 24:0 |zaiq
       lp 0:0 2:0
       p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 1016:0 1252:0 |zahz
+    c 1016:0 1252:0 |zair
       lp 0:0 2:0
       p _hd _x q _w1250 _hd _xxd
         v 92
         n C5
   trk 13 sidechain |taj
-    c 0:0 96:0 |zaia
+    c 0:0 96:0 |zais
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w95 _xxd
         v 100
         n C4
-    c 96:0 16:0 |zaib
+    c 96:0 16:0 |zait
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w15 _xxd
         v 100
         n C4
-    c 112:0 16:0 |zaic
+    c 112:0 16:0 |zaiu
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w15 _xxd
         v 100
         n C4
-    c 128:0 104:0 |zaid
+    c 128:0 104:0 |zaiv
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w103 _xxd
         v 100
         n C4
-    c 256:0 8:0 |zaie
+    c 256:0 8:0 |zaiw
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w7 _xxd
         v 100
         n C4
-    c 264:0 8:0 |zaif
+    c 264:0 8:0 |zaix
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w7 _xxd
         v 100
         n C4
-    c 272:0 40:0 |zaig
+    c 272:0 40:0 |zaiy
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w39 _xxd
         v 100
         n C4
-    c 312:0 16:0 |zaih
+    c 312:0 16:0 |zaiz
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w15 _xxd
         v 100
         n C4
-    c 328:0 16:0 |zaii
+    c 328:0 16:0 |zaja
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w15 _xxd
         v 100
         n C4
-    c 344:0 120:0 |zaij
+    c 344:0 120:0 |zajb
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w119 _xxd
         v 100
         n C4
-    c 1016:0 1252:0 |zaik
+    c 1016:0 1252:0 |zajc
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w1251 _xxd
         v 100
         n C4
+    c 2505:0 561:0 |zajd
+      lp 0:0 1:0
+      p x _xxd x _xxd x _xxd x _w560 _xxd
+        v 100
+        n C4
   trk 14 kick |tak
-    c 0:0 8:0 |zail
+    c 0:0 8:0 |zaje
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 8:0 8:0 |zaim
+    c 8:0 8:0 |zajf
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 16:0 8:0 |zain
+    c 16:0 8:0 |zajg
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 24:0 8:0 |zaio
+    c 24:0 8:0 |zajh
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 32:0 64:0 |zaip
+    c 32:0 64:0 |zaji
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w63 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 96:0 16:0 |zaiq
+    c 96:0 16:0 |zajj
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 112:0 16:0 |zair
+    c 112:0 16:0 |zajk
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 128:0 5:192 |zais
+    c 128:0 5:192 |zajl
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w4 _h _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 192:0 24:0 |zait
+    c 192:0 24:0 |zajm
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w23 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 216:0 16:0 |zaiu
+    c 216:0 16:0 |zajn
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 256:0 7:192 |zaiv
+    c 256:0 7:192 |zajo
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w6 _h _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 264:0 7:0 |zaiw
+    c 264:0 7:0 |zajp
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w6 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 272:0 40:0 |zaix
+    c 272:0 40:0 |zajq
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w39 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 312:0 16:0 |zaiy
+    c 312:0 16:0 |zajr
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 328:0 16:0 |zaiz
+    c 328:0 16:0 |zajs
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 344:0 5:192 |zaja
+    c 344:0 5:192 |zajt
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w4 _h _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 408:0 24:0 |zajb
+    c 408:0 24:0 |zaju
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w23 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 432:0 32:0 |zajc
+    c 432:0 32:0 |zajv
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w31 _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 728:0 72:0 |zajd
+    c 728:0 72:0 |zajw
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w71 _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 1016:0 1252:0 |zaje
+    c 1016:0 1252:0 |zajx
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w1251 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
+    c 2505:0 561:0 |zajy
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w560 _xxd
+        v 100 100 41 100 25 100
+        n E4
+        t . . 0:1 . . .
+    c 3066:0 443:0 |zajz
+      lp 0:0 1:0
+      sw xx 0.0664
+    c 4070:0 561:0 |zaka
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _xxd x _xxd x _w560 _xxd
+        v 87
+        n E4
   trk 15 kick |tal
-    c 0:0 8:0 |zajf
+    c 0:0 8:0 |zakb
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 8:0 8:0 |zajg
+    c 8:0 8:0 |zakc
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 16:0 8:0 |zajh
+    c 16:0 8:0 |zakd
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 24:0 8:0 |zaji
+    c 24:0 8:0 |zake
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 32:0 64:0 |zajj
+    c 32:0 64:0 |zakf
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w63 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 96:0 16:0 |zajk
+    c 96:0 16:0 |zakg
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 112:0 16:0 |zajl
+    c 112:0 16:0 |zakh
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 128:0 5:192 |zajm
+    c 128:0 5:192 |zaki
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w4 _h _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 192:0 24:0 |zajn
+    c 192:0 24:0 |zakj
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w23 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 216:0 16:0 |zajo
+    c 216:0 16:0 |zakk
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 256:0 1:0 |zajp
+    c 256:0 1:0 |zakl
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 257:0 1:0 |zajq
+    c 257:0 1:0 |zakm
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 258:0 1:0 |zajr
+    c 258:0 1:0 |zakn
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 259:0 1:0 |zajs
+    c 259:0 1:0 |zako
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 260:0 1:0 |zajt
+    c 260:0 1:0 |zakp
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 261:0 1:0 |zaju
+    c 261:0 1:0 |zakq
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 262:0 1:0 |zajv
+    c 262:0 1:0 |zakr
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 263:0 0:192 |zajw
+    c 263:0 0:192 |zaks
       sw xx 0.0664
       p x _xxd x _x s _x _s
         v 100 100 41
         n E4
         t . . 0:1
-    c 264:0 1:0 |zajx
+    c 264:0 1:0 |zakt
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 265:0 1:0 |zajy
+    c 265:0 1:0 |zaku
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 266:0 1:0 |zajz
+    c 266:0 1:0 |zakv
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 267:0 1:0 |zaka
+    c 267:0 1:0 |zakw
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 268:0 1:0 |zakb
+    c 268:0 1:0 |zakx
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 269:0 1:0 |zakc
+    c 269:0 1:0 |zaky
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 270:0 1:0 |zakd
+    c 270:0 1:0 |zakz
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 272:0 77:192 |zake
+    c 272:0 77:192 |zala
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w76 _h _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 408:0 56:0 |zakf
+    c 408:0 56:0 |zalb
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w55 _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 728:0 72:0 |zakg
+    c 728:0 72:0 |zalc
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w71 _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 1016:0 1252:0 |zakh
+    c 1016:0 1252:0 |zald
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w1251 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
+    c 2505:0 561:0 |zale
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w560 _xxd
+        v 100 100 41 100 25 100
+        n E4
+        t . . 0:1 . . .
+    c 3066:0 443:0 |zalf
+      lp 0:0 1:0
+      sw xx 0.0664
+    c 4070:0 561:0 |zalg
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _xxd x _xxd x _w560 _xxd
+        v 87
+        n E4
   trk 16 16-KORG MS-20 V |tam
-    c 216:0 14:161 |zaki
+    c 216:0 14:161 |zalh
       p _w _h _s xx~s xx~s _w _h _xx _s xx _s _s xx _s _s h~x _w _x _s x~s _x _s xx _s _s qd~s _w8 _xx _s _s
         v 92 71 66 56 47 73 66 73
         n F2 E2 A2 F2 E2 C2 B1 C2
@@ -1153,7 +1239,7 @@ sec song
         v 71
         n F2
         t -1:2
-    c 230:161 25:223 |zakj
+    c 230:161 25:223 |zali
       p _w _h _x _s _s s _h _x q _hd _s xxd _w _hd _s _s xxd _xxd _s qd~x~s _w _s xx _s xx~s _s _s xxd~s _w _qd _s xx _x _s x~s _x _s _s q~s _w _q _x xx _s _s xx~s _s _s q _w _qd _s x~s _x xx _x _s xxd _w _qd _x x~s _x _s _s xx _s _s qd _w _q _s _s x~s _s _s xx _s q _xxd xxd _w _s _s xx _s _s x~s _x q _s _s xxd~s _w _xx _s _s xx _s x~s _x xx _xx _s _s qd _hd _xxd _s _s xx~s _xxd _s h~xx _w _xxd xxd _s x~s _s
         v 30 76 . 63 73 90 66 75 97 98 97 74 85 90 100 83 88 97 83 71 103 81 58 75 95 71 73 88 102 88 97 76 88 92 85 88
         n F2 C2 E2 A2 E2 C2 B1 C2 C2 E2 F2 F2 E2 F2 A2 F2 E2 C2 B1 C2 C2 B1 A1 F2 F2 A2 E2 F2 F2 G2 A2 A2 A2 C3 E2 F2
@@ -1162,13 +1248,13 @@ sec song
         v 76 85 . . 87
         n F2 F2 F2 B2 A2
         t -2:5 0:1 -3:5 2:13 0:11
-    c 256:0 8:0 |zakk
-    c 264:0 7:96 |zakl
+    c 256:0 8:0 |zalj
+    c 264:0 7:96 |zalk
       p _s w7~xxd~s
         v 90
         n D2
         t -3:0
-    c 272:0 48:0 |zakm
+    c 272:0 48:0 |zall
       p ww~s _w _s w _w3 _hd _xxd _s w _w _s ww _w3 _hd _xxd _s _s w _ww _s w _w4 w _w w~s _hd _xxd _s w~s _hd _xxd _s ww _w7 _hd _xxd _s w~h~x _qd _x _s w4~s _w _hd _xxd _s
         v 103 124 107 113 97 99 97 93 95 116 95 88
         n A2 E2
@@ -1177,7 +1263,7 @@ sec song
         v 125 113 119 99 95 99 108 . 116 93 90 85
         n F2 D2
         t -2:3 2:6 -1:-1 1:11 1:11 0:4 -2:9 -2:0 2:6 1:11 -2:1 -3:6
-    c 320:0 52:0 |zakn
+    c 320:0 52:0 |zalm
       p _s w _w _s w~hd~xxd _s w~x _h _x _s _s xxd _x _s _s hd _xx _s xx _w _s _s hd~xxd w~x _h _xx xxd _w _xxd _s w _hd _x _s xx~s _w6 w _h _xx _s xxd _w _xx _s w3~s _xxd h _w _hd _s _s w _w w~hd _w19 _h _xxd _s
         v 119 93 113 103 105 85 114 127 100 111 88 100 113 98 105 111 97
         n A2 D2 A2 A2 E2 E2 A2 F2 F2 E2 E2 A2 E2 D2 F2 F2 D2
@@ -1186,12 +1272,12 @@ sec song
         v 127 124 111 98 88 122 92 85 97 121 100 98 66 116
         n F2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2
         t -3:8 -2:9 -2:8 1:1 -2:5 0:7 2:11 -2:7 2:7 1:8 0:6 1:6 -1:5 -3:-3
-    c 372:96 3:288 |zako
+    c 372:96 3:288 |zaln
       p w3~h~xxd~s _s
         v 90
         n E2
         t 5:12
-    c 376:0 2:144 |zakp
+    c 376:0 2:144 |zalo
       p w~q _w _s x _s
         v 111 105
         n A2 E2
@@ -1200,17 +1286,17 @@ sec song
         v 107
         n F2
         t 2:10
-    c 378:144 1:120 |zakq
+    c 378:144 1:120 |zalp
       p _hd _xx _s qd~s _s
         v 82
         n D2
         t 1:6
-    c 380:102 1:378 |zakr
+    c 380:102 1:378 |zalq
       p w~hd~xxd~s _s
         v 82
         n D2
         t 0:6
-    c 382:96 25:288 |zaks
+    c 382:96 25:288 |zalr
       p _s w~s _w w~hd~xxd~s _hd _xxd _s _s w _w _s _s hd~xxd~s _w h~xxd~s _xx _s xx _w4 ww~s _hd _xxd _s _s hd~xxd~s _ww _s w _hd w~s _hd _xxd _s ww
         v 95 93 105 97 127 105 100 100 116 99 119
         n A2 D2 F2 D2 F2 F2 A2 E2 F2 A2 E2
@@ -1219,7 +1305,7 @@ sec song
         v 100 85 113 100 105 99 113 98 119 103
         n F2 A2 E2 A2 E2 D2 F2 A2 E2 F2
         t 0:5 1:5 0:9 0:4 . -3:0 0:1 2:10 -2:1 1:10
-    c 408:0 24:0 |zakt
+    c 408:0 24:0 |zals
       p _s w _w w _w hd~xxd~s _hd _x _s _s xx~s _ww ww _hd _xx s _x _s _s hd~xxd~s _w4 _s w~s _hd _xx ww~x~s _w _xx _s _s hd _x _s w~hd~xxd~s
         v 103 116 103 100 105 68 116 99 93 116 90
         n A2 E2 A2 E2 A2 E2 E2 A2 E2 F2 D2
@@ -1228,7 +1314,7 @@ sec song
         v 121 111 121 95 119 108 121 97 97
         n F2 D2 F2 D2 F2 D2 F2 A2 E2
         t 1:10 -1:0 -3:2 -2:-2 0:5 1:8 -3:1 -3:4 -1:-1
-    c 432:0 16:0 |zaku
+    c 432:0 16:0 |zalt
       p _s w4~s _w _hd _xxd _s _s w _w w7~hd~xxd~s
         v 95 119 90
         n D2 F2 D2
@@ -1237,22 +1323,22 @@ sec song
         v 100 117
         n A2 E2
         t 1:12 0:11
-    c 448:0 8:0 |zakv
+    c 448:0 8:0 |zalu
       p _s w7~hd~xxd~s
         v 90
         n D2
         t -3:0
-    c 456:0 8:0 |zakw
+    c 456:0 8:0 |zalv
       p _s w7~hd~xxd~s
         v 90
         n D2
         t -3:0
-    c 296:145 15:239 |zakx
+    c 296:145 15:239 |zalw
       p _hd _xx _s xx _w _q _x _s _s x _s _s s _s _s s _x s _s _s s _x _s s _w8 _s x _x _s _s s _x _s s _q _s _s x _x _s _s x _q _s x _x _s _s xx _x xx _x _s _s xx~s _xx xx _xx x~s _xx _s _s x _xx _s _s x~s _xx _s xx _xx xx _xx _s xx _x _s _s xx _xx xx _xx xx _xx x~s _xx _s
         v 105 111 113 108 111 103 107 103 111 103 99 37 90 102 103 90 81 68 38 44 92 95 88 92 88 88 92
         n G2 G2 G2 G2 A2 B2 C3 G2 G2 G2 F2 F2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2
         t -2:6 1:2 -1:5 -2:3 -2:0 1:6 -3:1 -1:10 -1:7 -1:7 -1:0 -1:7 -3:1 -3:-1 1:4 2:10 -2:1 0:1 -3:-2 . -1:4 2:11 -3:6 -1:6 -1:6 -2:1 -3:3
-    c 272:0 40:0 |zaky
+    c 272:0 40:0 |zalx
       p xx _xx xx~s _x _s _s xx _xx xx _x _s _s xx~s _x _s _s xx _x _s _s xx~s _x _s _s xx _xx xx _xx xx _xx xx _xx xx _x _s _s xx _xx xx _xx xx _x _s _s xx _xx xx _xx xx _xx x~s _xx _s xx _qd _s _s x~s _x _s xx _xx xx _xx _s x~s _h _xx _s _s x _xx _s _s x~s _xx _s xx _xx xx _x _s _s x~s _xx _s xx _xx _s xx _xx x~s _xx _s _s xx _xx x~s _xx _s _s x _w6 _h _xxd _s s _h _s _s q _hd _s _s xxd _w _hd _s _s xxd _xxd _s qd~x _w _s _s xx _s xx~s _s xxd~s _w _qd _s _s xx _x x~s _x _s _s q~s _w _q _x _s xx _s _s xx~s _s _s q _w _qd _s x~s _x xx _x xxd _w _qd _x _s x~s _x _s xx _s _s qd _w _q _x x~s _s _s xx _s q _xxd xxd _w _s _s xx _s _s x~s _x q _s _s xxd~s _w _xx _s _s xx _s x~s _x _s xx _xx _s _s qd _hd _xxd _s _s xx~s _xxd _s h~xx _w _xxd xxd _s x~s _s
         v 90 93 85 58 90 85 76 81 85 85 . 86 85 90 73 87 95 92 88 76 75 90 88 85 85 87 81 82 85 44 88 70 69 58 66 30 76 . 63 73 90 66 75 97 98 97 74 85 90 100 83 88 97 83 71 103 81 58 75 95 71 73 88 102 88 97 76 88 92 85 88
         n F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 F2 F2 F2 F2 F2 F2 F2 C2 E2 A2 E2 C2 B1 C2 C2 E2 F2 F2 E2 F2 A2 F2 E2 C2 B1 C2 C2 B1 A1 F2 F2 A2 E2 F2 F2 G2 A2 A2 A2 C3 E2 F2
@@ -1261,7 +1347,7 @@ sec song
         v 76 85 . . 87
         n F2 F2 F2 B2 A2
         t -3:4 -1:0 2:9 1:12 -1:10
-    c 272:0 14:161 |zakz
+    c 272:0 14:161 |zaly
       p _w _h _s xx~s xx~s _w _h _xx _s xx _s _s xx _s _s h~x _w _x _s x~s _x _s xx _s _s qd~s _w8 _xx _s _s
         v 92 71 66 56 47 73 66 73
         n F2 E2 A2 F2 E2 C2 B1 C2
@@ -1270,7 +1356,7 @@ sec song
         v 71
         n F2
         t -1:2
-    c 256:0 192:0 |zala
+    c 256:0 192:0 |zalz
       p _w8 _s _s w4 _hd _xxd _s _s w _w4 _s w _hd _xxd _s _s w4 _hd _xxd _s _s w~s _w _hd _xxd _s _s w4 _hd _xxd _s _s ww _w _s w4~s _hd _xxd _s w _w w~s _hd _xxd _s w _w _hd _xxd _s _s w7~hd~xxd~s _w _h _s h _w4 ww _w _s w _w _qd _s h~x~s _w4 w _w ww _w4 _s w _hd _xxd _s w~xx~s _q _x _s h~s _w _hd _xxd _s ww _w8 _h _s xxd _x _s x _xx _s x _w _x x _x _s s _x _s x _xx _s _s q _w _qd _s w8 _w _s h~xxd _q _x ww~xx~s _hd _xxd _s _s hd~x _w _h xxd~s _w _xxd _s ww~x~s _hd _xxd _s _s ww _ww w~qd~x~s _xxd q~x~s _hd _xx _s h~x~s _q _x _s _s x~s _hd _x _s _s xxd _xxd xxd _x _s xxd _xx _s ww~xxd _w _s w _ww _s hd~xxd~s _w w4~s _w _hd _xxd _s w~h~s _qd _x _s w~h _ww _q w4~s _hd _xxd _s w~s _w _hd _xxd _s _s w~h~xx~s _xxd _s w~s _x _s _s w _hd _xxd _s h~xxd _xx _s xxd _hd _xx _s xx _ww _hd _xxd _s w _hd _xxd _s _s hd~xx _x _s _s w~x _w _hd _xxd ww _w4 _s w~hd~xxd~s _w _s w _w7 _hd _xxd _s _s
         v 100 113 125 113 119 99 95 99 108 . 116 93 90 85 119 111 100 100 98 98 113 95 19 30 32 34 17 52 70 33 108 88 103 108 108 97 82 103 100 88 97 105 90 99 98 100 93 111 99 95 113 113 119 95 108 116 36 103 95 83 100 100 117
         n A2 E2 F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 A2 E2 A2 E2 E2 A2 A2 A2 A2 A2 A2 A2 A2 A2 E2 D2 F2 F2 F2 D2 D2 F2 F2 F2 F2 F2 D2 D2 F2 F2 D2 F2 A2 A2 E2 A2 E2 D2 F2 F2 C2 A2 E2 D2 F2 A2 E2
@@ -1279,7 +1365,7 @@ sec song
         v 108 103 124 107 113 97 99 97 93 95 116 95 88 100 108 95 105 95 108 105 105 111 92 98 94 92 111 90 99 86 95 88 95 105 95 103 100 113 105 97 108 116 99 108 108 103 111 95 95 119 97 108 95 119 90
         n F2 A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 D2 F2 D2 F2 F2 D2 F2 F2 A2 E2 A2 E2 E2 E2 A2 A2 E2 E2 E2 E2 E2 A2 E2 A2 E2 F2 F2 D2 F2 F2 A2 E2 E2 D2 F2 F2 A2 D2 F2 D2
         t 2:11 0:4 -2:4 2:5 0:8 2:13 -3:1 2:9 -2:-2 -3:8 0:3 -1:3 -3:3 2:6 -1:1 1:8 -1:8 2:12 2:8 0:7 -2:3 0:3 -3:2 -1:4 1:9 -1:10 1:7 -1:2 -1:10 0:11 -3:8 -3:7 -2:8 -2:-1 2:11 2:12 1:4 2:13 0:1 0:11 1:10 -2:-2 0:5 -3:2 -3:5 0:11 -1:-1 -2:2 0:9 -1:1 0:3 2:6 2:9 -3:2 -3:0
-    c 256:0 192:0 |zalb
+    c 256:0 192:0 |zama
       p _w8 _s w _hd _xx _s xx _ww hd~xx~s _hd _xxd _s _s w~xx _hd _xxd _s _s w _ww w _ww hd~x~s _w _xx _s ww~s _w _hd _xxd _s _s hd~xxd~s _h h~s _w _x _s xx _xx _s xx _xx _s xx~s _w4 _xxd _s hd~xxd _s w~s _w _hd _xxd _s _s w6~s _hd _xxd _s _s w~x _w _hd _xxd w _w ww _ww _s hd~xxd _s w _ww hd~xxd~s _w _x hd~xxd _s w~s _w hd~xxd~s _s w~hd~xxd _s w~x _h _x _s _s xxd _x _s _s hd _xx _s xx _w _s _s hd~xxd w~x _h _xx xxd _w _xxd _s w _hd _x _s xx~s _w6 w _h _xx _s xxd _w _xx _s w3~s _xxd h _w _hd _s _s w _w w~hd _w22 _s ww~hd~xxd _w _s w~s _ww _hd _xxd _s w~s _w w~hd~xxd~s _hd _xxd _s _s w _w _s _s hd~xxd~s _w h~xxd~s _xx _s xx _w4 ww~s _hd _xxd _s _s hd~xxd~s _ww _s w _hd w~s _hd _xxd _s ww~x _hd _xxd _s w _w w~s _hd _xxd hd~xx _xx _s ww~s _w _hd _xxd _s w~s _hd _xxd _s w4~s _hd _xxd _s _s hd~xxd _ww _x w~xxd _h _xxd _s xx _w5 _hd _xxd _s w~hd~xx _w _xx w _w7 _hd _xxd _s _s
         v 116 111 100 107 108 113 102 111 105 121 108 100 108 108 124 108 121 111 124 100 113 113 121 119 127 93 113 103 105 85 114 127 100 111 88 100 113 98 105 111 97 111 105 95 93 105 97 127 105 100 100 116 99 119 121 111 121 95 119 108 121 97 97 97 113
         n A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 E2 E2 E2 A2 F2 D2 F2 A2 D2 F2 E2 A2 E2 D2 F2 D2 A2 A2 E2 E2 A2 F2 F2 E2 E2 A2 E2 D2 F2 F2 D2 A2 E2 A2 D2 F2 D2 F2 F2 A2 E2 F2 A2 E2 F2 D2 F2 D2 F2 D2 F2 A2 E2 A2 E2
@@ -1288,320 +1374,356 @@ sec song
         v 113 97 119 105 122 98 117 92 121 105 100 111 76 127 100 111 121 113 105 119 119 124 111 98 88 122 92 85 97 121 100 98 66 116 107 82 100 85 113 100 105 99 113 98 119 103 103 116 103 100 105 68 116 99 93 116 90 100 88
         n F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 D2 E2 A2 E2 F2 A2 D2 F2 A2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2 F2 D2 F2 A2 E2 A2 E2 D2 F2 A2 E2 F2 A2 E2 A2 E2 A2 E2 E2 A2 E2 F2 D2 F2 D2
         t 1:2 -1:0 1:7 1:9 1:7 -2:4 -2:9 -1:4 1:6 1:5 -2:4 2:5 -3:1 1:2 2:12 2:7 2:8 -1:1 -2:1 -2:3 2:8 -2:9 -2:8 1:1 -2:5 0:7 2:11 -2:7 2:7 1:8 0:6 1:6 -1:5 -3:-3 2:10 1:1 0:5 1:5 0:9 0:4 . -3:0 0:1 2:10 -2:1 1:10 1:7 2:9 -2:5 -2:7 0:6 1:0 -2:3 -3:-2 0:2 0:5 -2:7 0:1 -2:6
-    c 256:0 1:230 |zalc
+    c 256:0 1:230 |zamb
   trk 17 piano |tan
-    c 31:0 1:0 |zald
+    c 31:0 1:0 |zamc
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:12
-    c 32:0 40:0 |zale
+    c 32:0 40:0 |zamd
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 95:0 1:0 |zalf
+    c 95:0 1:0 |zame
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:12
-    c 96:0 33:192 |zalg
+    c 96:0 33:192 |zamf
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 129:192 59:0 |zalh
+    c 129:192 59:0 |zamg
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 127:204
-    c 188:192 0:96 |zali
+    c 188:192 0:96 |zamh
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 188:288 0:96 |zalj
+    c 188:288 0:96 |zami
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:0 0:96 |zalk
+    c 189:0 0:96 |zamj
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:96 0:96 |zall
+    c 189:96 0:96 |zamk
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:192 0:96 |zalm
+    c 189:192 0:96 |zaml
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:288 0:96 |zaln
+    c 189:288 0:96 |zamm
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 190:0 0:96 |zalo
+    c 190:0 0:96 |zamn
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 190:96 0:96 |zalp
+    c 190:96 0:96 |zamo
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 190:192 0:96 |zalq
+    c 190:192 0:96 |zamp
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 190:288 0:96 |zalr
+    c 190:288 0:96 |zamq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 191:0 0:96 |zals
+    c 191:0 0:96 |zamr
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 191:96 0:288 |zalt
+    c 191:96 0:288 |zams
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:108
-    c 192:0 40:0 |zalu
+    c 192:0 40:0 |zamt
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 271:0 1:0 |zalv
+    c 271:0 1:0 |zamu
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:12
-    c 272:0 40:0 |zalw
+    c 272:0 40:0 |zamv
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 312:0 33:192 |zalx
+    c 312:0 33:192 |zamw
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 345:192 59:0 |zaly
+    c 345:192 59:0 |zamx
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 127:204
-    c 404:192 0:96 |zalz
+    c 404:192 0:96 |zamy
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 404:288 0:96 |zama
+    c 404:288 0:96 |zamz
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 405:0 0:96 |zamb
+    c 405:0 0:96 |zana
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 405:96 0:96 |zamc
+    c 405:96 0:96 |zanb
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 405:192 0:96 |zamd
+    c 405:192 0:96 |zanc
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 405:288 0:96 |zame
+    c 405:288 0:96 |zand
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:0 0:96 |zamf
+    c 406:0 0:96 |zane
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:96 0:96 |zamg
+    c 406:96 0:96 |zanf
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:192 0:96 |zamh
+    c 406:192 0:96 |zang
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:288 0:96 |zami
+    c 406:288 0:96 |zanh
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 407:0 0:96 |zamj
+    c 407:0 0:96 |zani
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 407:96 0:288 |zamk
+    c 407:96 0:288 |zanj
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:108
-    c 408:0 40:0 |zaml
+    c 408:0 40:0 |zank
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 760:0 63:0 |zamm
+    c 760:0 63:0 |zanl
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 190:12
-    c 1208:0 64:0 |zamn
+    c 1208:0 64:0 |zanm
       lp 61:0 93:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 1465:372 561:0 |zamo
+    c 1465:372 561:0 |zann
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+    c 2353:0 148:0 |zano
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0001 [2023-05-16 205215].aif'
+    c 2501:0 4:0 |zanp
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0002 [2023-05-16 205222].aif'
+    c 2505:0 561:0 |zanq
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+    c 3066:0 443:0 |zanr
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0005 [2023-05-16 213636].aif'
+    c 4070:0 561:0 |zans
+      lp 0:0 500:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0007 [2023-05-16 220138].aif'
+    c 4631:0 32:0 |zant
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
   trk 18 bass |tao
-    c 31:0 1:0 |zamp
+    c 31:0 1:0 |zanu
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:12
-    c 32:0 40:0 |zamq
+    c 32:0 40:0 |zanv
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 95:0 1:0 |zamr
+    c 95:0 1:0 |zanw
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:12
-    c 96:0 33:192 |zams
+    c 96:0 33:192 |zanx
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 129:192 59:0 |zamt
+    c 129:192 59:0 |zany
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 127:204
-    c 188:192 0:96 |zamu
+    c 188:192 0:96 |zanz
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 188:288 0:96 |zamv
+    c 188:288 0:96 |zaoa
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:0 0:96 |zamw
+    c 189:0 0:96 |zaob
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:96 0:96 |zamx
+    c 189:96 0:96 |zaoc
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:192 0:96 |zamy
+    c 189:192 0:96 |zaod
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:288 0:96 |zamz
+    c 189:288 0:96 |zaoe
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 190:0 0:96 |zana
+    c 190:0 0:96 |zaof
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 190:96 0:96 |zanb
+    c 190:96 0:96 |zaog
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 190:192 0:96 |zanc
+    c 190:192 0:96 |zaoh
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 190:288 0:96 |zand
+    c 190:288 0:96 |zaoi
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 191:0 0:96 |zane
+    c 191:0 0:96 |zaoj
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 191:96 0:288 |zanf
+    c 191:96 0:288 |zaok
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:108
-    c 192:0 40:0 |zang
+    c 192:0 40:0 |zaol
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 271:0 1:288 |zanh
+    c 271:0 1:288 |zaom
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:12
-    c 272:288 39:96 |zani
+    c 272:288 39:96 |zaon
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:300
-    c 312:0 33:192 |zanj
+    c 312:0 33:192 |zaoo
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 345:192 59:0 |zank
+    c 345:192 59:0 |zaop
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 127:204
-    c 404:192 0:96 |zanl
+    c 404:192 0:96 |zaoq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 404:288 0:96 |zanm
+    c 404:288 0:96 |zaor
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 405:0 0:96 |zann
+    c 405:0 0:96 |zaos
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 405:96 0:96 |zano
+    c 405:96 0:96 |zaot
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 405:192 0:96 |zanp
+    c 405:192 0:96 |zaou
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 405:288 0:96 |zanq
+    c 405:288 0:96 |zaov
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:0 0:96 |zanr
+    c 406:0 0:96 |zaow
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:96 0:96 |zans
+    c 406:96 0:96 |zaox
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:192 0:96 |zant
+    c 406:192 0:96 |zaoy
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:288 0:96 |zanu
+    c 406:288 0:96 |zaoz
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 407:0 0:96 |zanv
+    c 407:0 0:96 |zapa
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 407:96 0:288 |zanw
+    c 407:96 0:288 |zapb
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:108
-    c 408:0 40:0 |zanx
+    c 408:0 40:0 |zapc
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 760:0 63:0 |zany
+    c 760:0 63:0 |zapd
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 190:12
-    c 1208:0 64:0 |zanz
+    c 1208:0 64:0 |zape
       lp 61:0 93:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 1465:372 561:0 |zaoa
+    c 1465:372 561:0 |zapf
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+    c 2353:0 148:0 |zapg
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0001 [2023-05-16 205215].aif'
+    c 2501:0 4:0 |zaph
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0002 [2023-05-16 205222].aif'
+    c 2505:0 561:0 |zapi
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+    c 3066:0 443:0 |zapj
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0005 [2023-05-16 213636].aif'
+    c 4070:0 561:0 |zapk
+      lp 0:0 500:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0007 [2023-05-16 220138].aif'
+    c 4631:0 32:0 |zapl
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
   trk 19 snare |tap
-    c 64:0 32:0 |zaob
+    c 64:0 32:0 |zapm
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 96:0 16:0 |zaoc
+    c 96:0 16:0 |zapn
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 112:0 16:0 |zaod
+    c 112:0 16:0 |zapo
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 128:0 5:0 |zaoe
+    c 128:0 5:0 |zapp
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 192:0 32:0 |zaof
+    c 192:0 32:0 |zapq
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 304:0 8:0 |zaog
+    c 304:0 8:0 |zapr
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 312:0 16:0 |zaoh
+    c 312:0 16:0 |zaps
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 328:0 16:0 |zaoi
+    c 328:0 16:0 |zapt
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 344:0 5:0 |zaoj
+    c 344:0 5:0 |zapu
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 408:0 32:0 |zaok
+    c 408:0 32:0 |zapv
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-    c 1016:0 1252:0 |zaol
+    c 1016:0 1252:0 |zapw
       lp 0:0 54:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
       o 40:0
+    c 2505:0 561:0 |zapx
+      lp 0:0 54:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
   trk 21 matriarch -m |taq
-    c 208:0 5:253 |zaom
-    c 0:0 8:0 |zaon
-    c 8:0 8:0 |zaoo
-    c 16:0 8:0 |zaop
-    c 24:0 8:0 |zaoq
-    c 32:0 2:213 |zaor
-    c 160:0 0:203 |zaos
+    c 208:0 5:253 |zapy
+    c 0:0 8:0 |zapz
+    c 8:0 8:0 |zaqa
+    c 16:0 8:0 |zaqb
+    c 24:0 8:0 |zaqc
+    c 32:0 2:213 |zaqd
+    c 160:0 0:203 |zaqe
   trk 22 juno -m |tar
-    c 208:0 5:253 |zaot
-    c 0:0 8:0 |zaou
-    c 8:0 8:0 |zaov
-    c 16:0 8:0 |zaow
-    c 24:0 8:0 |zaox
-    c 32:0 2:213 |zaoy
-    c 160:0 0:203 |zaoz
+    c 208:0 5:253 |zaqf
+    c 0:0 8:0 |zaqg
+    c 8:0 8:0 |zaqh
+    c 16:0 8:0 |zaqi
+    c 24:0 8:0 |zaqj
+    c 32:0 2:213 |zaqk
+    c 160:0 0:203 |zaql
   trk 23 sub37 -m |tas
-    c 40:0 38:0 |zapa
+    c 40:0 38:0 |zaqm
       lp 0:0 1:0
       p x x x x x x x x x x x x x x x x _w37
         v 100
         n A3
-    c 128:0 72:0 |zapb
+    c 128:0 72:0 |zaqn
       lp 0:0 1:0
       p x x x x x x x x x x x x x x x x _w71
         v 100
         n A3
-    c 280:0 32:0 |zapc
+    c 280:0 32:0 |zaqo
       lp 0:0 1:0
       p x x x x x x x x x x x x x x x x _w31
         v 100
         n A3
-    c 344:0 72:0 |zapd
+    c 344:0 72:0 |zaqp
       lp 0:0 1:0
       p x x x x x x x x x x x x x x x x _w71
         v 100
         n A3
-    c 1016:0 16:0 |zape
+    c 1016:0 16:0 |zaqq
       lp 0:0 1:0
       p x x x x x x x x x x x x x x x x _w15
         v 100
         n A3
-    c 208:0 5:253 |zapf
-    c 0:0 8:0 |zapg
-    c 8:0 8:0 |zaph
-    c 16:0 8:0 |zapi
-    c 24:0 8:0 |zapj
-    c 32:0 2:213 |zapk
-    c 160:0 0:203 |zapl
+    c 2505:0 561:0 |zaqr
+      lp 0:0 1:0
+      p x x x x x x x x x x x x x x x x _w560
+        v 100
+        n A3
+    c 208:0 5:253 |zaqs
+    c 0:0 8:0 |zaqt
+    c 8:0 8:0 |zaqu
+    c 16:0 8:0 |zaqv
+    c 24:0 8:0 |zaqw
+    c 32:0 2:213 |zaqx
+    c 160:0 0:203 |zaqy
   trk 24 polybrute -m |tat
-    c 40:0 38:0 |zapm
+    c 40:0 38:0 |zaqz
       p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w11 _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _hd _x _s _s
         v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28
         n F4 F4 F4 F4 G4 G4 G4 G4 A4 A#4 A4 G4 G4 A4 B4 B4 A4 B4 F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3
@@ -1610,7 +1732,7 @@ sec song
         v 59 10 24 34 31 46 36 63
         n A4 A4 A#4 G4 G4 G4 D4 F3
         t -1:2 1:10 0:1 -3:3 0:8 -1:7 1:2 2:9
-    c 128:0 104:0 |zapn
+    c 128:0 104:0 |zara
       p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w11 _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _w54 _hd _x _s w _w7 _h _x q~x~s _hd _xxd _s ww~xx _s
         v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28 9 38 59
         n F4 F4 F4 F4 G4 G4 G4 G4 A4 A#4 A4 G4 G4 A4 B4 B4 A4 B4 F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3 F4 F4 A3
@@ -1619,8 +1741,8 @@ sec song
         v 59 10 24 34 31 46 36 63 17
         n A4 A4 A#4 G4 G4 G4 D4 F3 F5
         t -1:2 1:10 0:1 -3:3 0:8 -1:7 1:2 2:9 1:6
-    c 256:0 2:182 |zapo
-    c 258:182 189:202 |zapp
+    c 256:0 2:182 |zarb
+    c 258:182 189:202 |zarc
       p _w5 _h w _hd _xx _s xx _ww hd~xx~s _hd _xxd _s _s w~xx _hd _xxd _s _s w _ww w _ww hd~x~s _w _xx _s ww~s _w _hd _xxd _s hd~xxd~s _h h~s _w _x _s _s xx~s _x _s _s xx _xx xx~s _w4 _xxd _s hd~xxd _s _s w~s _w _hd _xxd _s _s w6~s _hd _xxd _s w~x _w _hd _xxd _s w _w ww _ww _s hd~xxd _s w _ww hd~xxd~s _w _s _s hd~xxd _s w~s _w hd~xxd~s _s _s w~hd~xxd _s w~x _h _x _s _s xxd _x _s _s hd _xx xx _w _s _s hd~xxd w~x _h _xx _s xxd _w _xxd w _hd _x _s xx~s _w6 w _h _xx _s xxd _w _xx _s _s w3~s _xxd h _w _hd _s w _w w~hd _w22 _s _s ww~hd~xxd _w _s w~s _ww _hd _xxd _s w~s _w w~hd~xxd~s _w w _w _s hd~xxd~s _w h~xxd~s _xx _s xx _w4 ww~s _hd _xxd _s _s hd~xxd~s _ww w _hd w~s _hd _xxd _s ww~x _hd _xxd _s w _w w~s _hd _xx _s _s hd~xx _xx _s ww~s _w _hd _xxd _s _s w~s _hd _xxd _s w4~s _hd _xxd _s hd~xxd _ww _x w~xxd _h _xxd _s _s xx _w5 _hd _xxd _s w~hd~xx _w _x _s _s w _w8 _s _s
         v 116 111 100 107 108 113 102 111 105 121 108 100 108 108 124 108 121 111 124 100 113 113 121 119 127 93 113 103 105 85 114 127 100 111 88 100 113 98 105 111 97 111 105 95 93 105 97 127 105 100 100 116 99 119 121 111 121 95 119 108 121 97 97 97 113
         n A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 E2 E2 E2 A2 F2 D2 F2 A2 D2 F2 E2 A2 E2 D2 F2 D2 A2 A2 E2 E2 A2 F2 F2 E2 E2 A2 E2 D2 F2 F2 D2 A2 E2 A2 D2 F2 D2 F2 F2 A2 E2 F2 A2 E2 F2 D2 F2 D2 F2 D2 F2 A2 E2 A2 E2
@@ -1629,7 +1751,7 @@ sec song
         v 113 97 119 105 122 98 117 92 121 105 100 111 76 127 100 111 121 113 105 119 119 124 111 98 88 122 92 85 97 121 100 98 66 116 107 82 100 85 113 100 105 99 113 98 119 103 103 116 103 100 105 68 116 99 93 116 90 100 88
         n F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 D2 E2 A2 E2 F2 A2 D2 F2 A2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2 F2 D2 F2 A2 E2 A2 E2 D2 F2 A2 E2 F2 A2 E2 A2 E2 A2 E2 E2 A2 E2 F2 D2 F2 D2
         t -1:0 -3:-2 -1:5 -1:7 -1:5 2:8 2:2 -3:2 0:4 -1:3 2:8 1:4 1:5 -1:0 0:10 0:5 0:6 -2:-1 2:5 2:7 0:6 2:13 2:12 -1:-1 2:9 -2:5 0:10 2:11 0:5 0:6 -1:5 -1:4 -3:3 1:1 0:8 -1:0 -2:3 -1:3 -2:7 -2:2 -2:-2 2:4 -2:0 0:8 2:5 -1:9 -1:5 0:7 -3:3 2:11 -2:4 -1:-2 -3:2 1:2 -2:0 -2:3 2:12 -1:0 2:4
-    c 728:0 288:0 |zapq
+    c 728:0 288:0 |zard
       p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w11 _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _w54 _hd _x _s w _w7 _h _x q~x~s _hd _xxd _s w8~h~xx~s _w177 _h
         v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28 9 38 59
         n F4 F4 F4 F4 G4 G4 G4 G4 A4 A#4 A4 G4 G4 A4 B4 B4 A4 B4 F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3 F4 F4 A3
@@ -1638,7 +1760,7 @@ sec song
         v 59 10 24 34 31 46 36 63 17 51
         n A4 A4 A#4 G4 G4 G4 D4 F3 F5 A4
         t -1:2 1:10 0:1 -3:3 0:8 -1:7 1:2 2:9 1:6 2:4
-    c 1016:0 16:0 |zapr
+    c 1016:0 16:0 |zare
       p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w4 _h
         v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20
         n F4 F4 F4 F4 G4 G4 G4 G4 A4 A#4 A4 G4 G4 A4 B4 B4 A4 B4
@@ -1647,7 +1769,7 @@ sec song
         v 59 10
         n A4
         t 5:8 1:10
-    c 1032:0 57:0 |zaps
+    c 1032:0 57:0 |zarf
       p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w11 _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _w19 _hd _x _s _s
         v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28
         n F4 F4 F4 F4 G4 G4 G4 G4 A4 A#4 A4 G4 G4 A4 B4 B4 A4 B4 F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3
@@ -1656,19 +1778,30 @@ sec song
         v 59 10 24 34 31 46 36 63
         n A4 A4 A#4 G4 G4 G4 D4 F3
         t -1:2 1:10 0:1 -3:3 0:8 -1:7 1:2 2:9
-    c 208:0 5:253 |zapt
-    c 296:145 15:239 |zapu
+    c 2353:0 148:0 |zarg
+      lp 0:0 8:0
+    c 2505:0 561:0 |zarh
+      p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w11 _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _w54 _hd _x _s w _w7 _h _x q~x~s _hd _xxd _s w8~h~xx~s _w450 _h
+        v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28 9 38 59
+        n F4 F4 F4 F4 G4 G4 G4 G4 A4 A#4 A4 G4 G4 A4 B4 B4 A4 B4 F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3 F4 F4 A3
+        t 0:9 . -2:4 -1:-1 2:12 -2:7 1:2 -2:6 -1:6 -3:-2 0:10 0:5 1:11 -1:8 0:10 . -1:6 -1:10 1:7 -1:6 -2:2 -1:3 -3:-1 -3:-3 0:8 -3:4 1:10 . -3:2 -2:9 -1:4 -3:-2 0:7 0:2 -3:3 2:12
+      p _w4 _h _xx _s q _hd _s _s xxd~s _w17 _xxd _s _s xxd~s _h _xx _s _s xx~s _q q~s _w6 _h _xx _s xx _xxd _s xx _ww _qd _x _s _s xx _w66 _q _x _s qd~s _w3 _h _xx _s q~x~s _w455 _hd _x _s
+        v 59 10 24 34 31 46 36 63 17 51
+        n A4 A4 A#4 G4 G4 G4 D4 F3 F5 A4
+        t -1:2 1:10 0:1 -3:3 0:8 -1:7 1:2 2:9 1:6 2:4
+    c 208:0 5:253 |zari
+    c 296:145 15:239 |zarj
       p _hd _x _s _s xx _w _qd x _s s _s _s s _x s _x s _x s _w8 _s x _x _s _s s _x _s s _q _s _s x _x _s _s x _q _s x _x _s _s xx _x _s xx _x _s _s xx~s _x _s _s xx _xx _s x~s _xx _s x _xxd x~s _xx xx _xx _s xx _xx _s xx _x _s _s xx _xx xx _xx xx _xx x~s _xx _s _s
         v 105 111 113 108 111 103 107 103 111 103 99 37 90 102 103 90 81 68 38 44 92 95 88 92 88 88 92
         n G2 G2 G2 G2 A2 B2 C3 G2 G2 G2 F2 F2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2
         t 1:9 -2:-1 2:8 1:6 1:3 -2:3 0:4 2:13 1:10 2:10 2:3 1:10 0:4 0:2 -3:1 -2:6 1:4 -3:-3 0:1 -3:-3 2:7 -1:8 -1:8 2:9 2:9 0:4 -1:6
-    c 0:0 8:0 |zapv
-    c 8:0 8:0 |zapw
-    c 16:0 8:0 |zapx
-    c 24:0 8:0 |zapy
-    c 32:0 2:213 |zapz
-    c 160:0 0:203 |zaqa
-    c 272:0 40:0 |zaqb
+    c 0:0 8:0 |zark
+    c 8:0 8:0 |zarl
+    c 16:0 8:0 |zarm
+    c 24:0 8:0 |zarn
+    c 32:0 2:213 |zaro
+    c 160:0 0:203 |zarp
+    c 272:0 40:0 |zarq
       p _xxd _s xx~s _x _s _s xx _xx _s xx _x _s xx~s _x _s _s xx _xx xx~s _x _s xx _xx xx _xx xx _xx xx~s _x _s xx _xx xx _xx xx _xx xx _x _s _s xx _x _s _s xx _xx _s xx _x _s _s x~s _xx _s xx _qd _s _s x~s _x _s _s xx _xx xx _xx _s x~s _h _xxd x _xx _s _s x~s _xx _s xx _xx xx _x _s _s x~s _xx _s xx _xx _s xx _x _s _s x~s _xx _s _s xx _xx _s x~s _xx _s x _w6 _h _xxd _s s _h _s _s q _hd _s xxd _w _hd _s _s xxd _xxd _s qd~x _w _s _s xx _s xx~s _s xxd~s _w _qd _s _s xx _x x~s _x _s _s q~s _w _q _x _s xx _s xx~s _s _s q _w _qd _s x~s _x _s xx _x xxd _w _qd _x x~s _x _s _s xx _s _s qd _w _q _s _s x~s _s _s xx _s q _xxd xxd _w _s _s xx _s _s x~s _x q _s _s xxd~s _w _xx _s _s xx _s x~s _x xx _xx _s _s qd _hd _xxd _s _s xx~s _xxd _s h~xx _w _xxd xxd _s xx _s
         v 93 85 58 90 85 76 81 85 85 . 86 85 90 73 87 95 92 88 76 75 90 88 85 85 87 81 82 85 44 88 70 69 58 66 30 76 . 63 73 90 66 75 97 98 97 74 85 90 100 83 88 97 83 71 103 81 58 75 95 71 73 88 102 88 97 76 88 92 85 88
         n F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 F2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 F2 F2 F2 F2 F2 F2 F2 C2 E2 A2 E2 C2 B1 C2 C2 E2 F2 F2 E2 F2 A2 F2 E2 C2 B1 C2 C2 B1 A1 F2 F2 A2 E2 F2 F2 G2 A2 A2 A2 C3 E2 F2
@@ -1677,7 +1810,7 @@ sec song
         v 76 85 . . 87
         n F2 F2 F2 B2 A2
         t -1:6 2:2 -1:6 3:14 2:13
-    c 272:0 14:161 |zaqc
+    c 272:0 14:161 |zarr
       p _w _qd _x _s _s xx~s _s xx~s _w _h _xx _s xx _x xx _s h~x _w _x _s _s x~s _x xx _x qd~s _w8 _xxd _s
         v 92 71 66 56 47 73 66 73
         n F2 E2 A2 F2 E2 C2 B1 C2
@@ -1686,7 +1819,7 @@ sec song
         v 71
         n F2
         t 2:4
-    c 256:0 192:0 |zaqd
+    c 256:0 192:0 |zars
       p _w8 w4 _hd _xxd _s _s w _w4 _s w _hd _xxd _s _s w4 _hd _xxd _s _s w~s _w _hd _xxd _s _s w4 _hd _xxd _s _s ww _w _s w4~s _hd _xxd _s w~s _hd _xxd _s w~s _hd _xxd _s w _w _hd _xxd _s _s w7~hd~xxd~s _w _h _s h _w4 ww _w _s w _w _qd _s h~x~s _w4 w _w ww _w4 _s hd~xxd~s _w w~xx~s _q _x _s h~s _w _hd _xxd _s ww _w8 _h _s xxd _x _s x _xx _s x _w _x x _x _s s _x _s x _xx _s _s q _w _qd _s w8 _w _s h~xxd _q _x ww~xx~s _hd _xxd _s _s hd~x _w _h xxd~s _w _xxd _s ww~x~s _hd _xxd _s _s ww _ww w~qd~x~s _xxd q~x~s _hd _xx _s h~x~s _q _x _s _s x~s _hd _x _s _s xxd _xxd xxd _x _s xxd _xx _s ww~xxd _w _s w _ww _s w _hd _xxd _s w4~s _w _hd _xxd _s w~h~s _qd _x _s w~h _ww _q w4 _w w~s _w _hd _xxd _s _s w~h~xx~s _xxd _s w~s _x _s _s w _hd _xxd _s h~xxd _xx _s xxd _hd _xx _s xx _ww _hd _xxd _s w _w hd~xx _x _s _s w~s _w _hd _xxd _s ww _w4 _s w~hd~xxd~s _w _s w _w8 _s
         v 100 113 125 113 119 99 95 99 108 . 116 93 90 85 119 111 100 100 98 98 113 95 19 30 32 34 17 52 70 33 108 88 103 108 108 97 82 103 100 88 97 105 90 99 98 100 93 111 99 95 113 113 119 95 108 116 36 103 95 83 100 100 117
         n A2 E2 F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 A2 E2 A2 E2 E2 A2 A2 A2 A2 A2 A2 A2 A2 A2 E2 D2 F2 F2 F2 D2 D2 F2 F2 F2 F2 F2 D2 D2 F2 F2 D2 F2 A2 A2 E2 A2 E2 D2 F2 F2 C2 A2 E2 D2 F2 A2 E2
@@ -1695,7 +1828,7 @@ sec song
         v 108 103 124 107 113 97 99 97 93 95 116 95 88 100 108 95 105 95 108 105 105 111 92 98 94 92 111 90 99 86 95 88 95 105 95 103 100 113 105 97 108 116 99 108 108 103 111 95 95 119 97 108 95 119 90
         n F2 A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 D2 F2 D2 F2 F2 D2 F2 F2 A2 E2 A2 E2 E2 E2 A2 A2 E2 E2 E2 E2 E2 A2 E2 A2 E2 F2 F2 D2 F2 F2 A2 E2 E2 D2 F2 F2 A2 D2 F2 D2
         t 2:11 0:3 -3:4 2:5 0:8 2:13 -3:1 2:8 -2:-2 2:2 0:3 -2:2 -3:3 1:6 -2:0 1:7 -2:8 1:11 1:7 0:7 -3:3 0:2 -3:2 -1:4 1:9 -1:10 0:6 -1:1 -1:10 0:11 -3:8 -3:7 -2:8 -2:-2 2:10 1:12 1:4 1:1 0:1 0:10 0:9 -2:9 0:5 -3:2 2:11 -1:10 -1:10 -3:1 0:9 -2:1 0:3 2:6 2:9 2:7 2:12
-    c 256:0 192:0 |zaqe
+    c 256:0 192:0 |zart
       p _w7 _hd _xxd _s w _hd _xx _s xx _ww hd~xx~s _hd _xxd _s _s w~xx _hd _xxd _s _s w _ww w _ww hd~x~s _w _xx _s ww~s _w _hd _xxd _s _s w _qd _x _s h~s _w _x _s xx _xx _s xx _xx _s xx~s _w4 _xxd _s hd~xxd _s w~s _w _hd _xxd _s _s w6~s _hd _xxd _s w~x _w _hd _xxd _s w _w ww _ww _s hd~xxd _s w _ww hd~xxd~s _w _x hd~xxd _s w~s _w hd~xxd~s _s _s w~hd~xxd _s w~x _h _x _s _s xxd _x _s _s hd _xx _s xx _w _s _s hd~xxd w~x _h _xx xxd _w _xxd _s w _hd _x _s xx~s _w5 _hd _xxd _s _s w _h _xx _s xxd _w _xx _s w3~s _xxd h _w _hd _s _s w _w w~hd _w22 _s ww~hd~xxd _w _s w~s _ww _hd _xxd _s w~s _w _s w~hd~xxd~s _hd _xxd _s _s w _w _s _s hd~xxd~s _w h~xxd~s _xx _s xx _w4 ww~s _hd _xxd _s _s hd~xxd~s _ww _s w _hd w~s _hd _xxd _s ww~x _hd _xxd _s w _w w~s _hd _xx _s _s hd~xx _xx _s ww~s _w _hd _xxd _s w~s _hd _xxd _s w4~s _hd _xxd _s _s hd~xxd _ww _s _s w~xxd _h _xxd _s _s xx _w5 _hd _xxd _s w~hd~xx _w _xx w _w8 _s
         v 116 111 100 107 108 113 102 111 105 121 108 100 108 108 124 108 121 111 124 100 113 113 121 119 127 93 113 103 105 85 114 127 100 111 88 100 113 98 105 111 97 111 105 95 93 105 97 127 105 100 100 116 99 119 121 111 121 95 119 108 121 97 97 97 113
         n A2 E2 A2 E2 A2 E2 A2 E2 A2 E2 E2 E2 E2 A2 F2 D2 F2 A2 D2 F2 E2 A2 E2 D2 F2 D2 A2 A2 E2 E2 A2 F2 F2 E2 E2 A2 E2 D2 F2 F2 D2 A2 E2 A2 D2 F2 D2 F2 F2 A2 E2 F2 A2 E2 F2 D2 F2 D2 F2 D2 F2 A2 E2 A2 E2
@@ -1704,129 +1837,135 @@ sec song
         v 113 97 119 105 122 98 117 92 121 105 100 111 76 127 100 111 121 113 105 119 119 124 111 98 88 122 92 85 97 121 100 98 66 116 107 82 100 85 113 100 105 99 113 98 119 103 103 116 103 100 105 68 116 99 93 116 90 100 88
         n F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 D2 E2 A2 E2 F2 A2 D2 F2 A2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2 F2 D2 F2 A2 E2 A2 E2 D2 F2 A2 E2 F2 A2 E2 A2 E2 A2 E2 E2 A2 E2 F2 D2 F2 D2
         t 0:2 -2:-1 1:6 0:9 0:6 -3:4 -2:9 -2:4 1:6 1:5 -3:4 2:5 -3:1 1:2 2:12 2:6 1:7 -1:1 -3:1 -3:2 1:7 -3:-3 -2:8 0:1 -2:5 -1:7 2:11 -2:6 1:7 1:8 0:6 1:6 -2:4 -3:-3 2:9 1:1 -1:5 1:4 0:9 0:4 -1:0 -3:-1 -1:1 1:9 -2:1 1:10 0:6 2:8 -2:4 -2:6 0:5 1:-1 -2:3 -3:-3 -1:1 0:5 -2:7 0:1 -2:0
-    c 256:0 2:182 |zaqf
+    c 256:0 2:182 |zaru
   trk 25 piano -m |tau
-    c 208:0 5:253 |zaqg
-    c 0:0 8:0 |zaqh
-    c 8:0 8:0 |zaqi
-    c 16:0 8:0 |zaqj
-    c 24:0 8:0 |zaqk
-    c 32:0 2:213 |zaql
-    c 160:0 0:203 |zaqm
+    c 208:0 5:253 |zarv
+    c 0:0 8:0 |zarw
+    c 8:0 8:0 |zarx
+    c 16:0 8:0 |zary
+    c 24:0 8:0 |zarz
+    c 32:0 2:213 |zasa
+    c 160:0 0:203 |zasb
   trk 26 juno -e |tav
-    c 208:0 5:253 |zaqn
-    c 0:0 8:0 |zaqo
-    c 8:0 8:0 |zaqp
-    c 16:0 8:0 |zaqq
-    c 24:0 8:0 |zaqr
-    c 32:0 2:213 |zaqs
-    c 160:0 0:203 |zaqt
+    c 208:0 5:253 |zasc
+    c 0:0 8:0 |zasd
+    c 8:0 8:0 |zase
+    c 16:0 8:0 |zasf
+    c 24:0 8:0 |zasg
+    c 32:0 2:213 |zash
+    c 160:0 0:203 |zasi
   trk 27 heartbeat |taw
-    c 0:0 8:0 |zaqu
+    c 0:0 8:0 |zasj
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 8:0 8:0 |zaqv
+    c 8:0 8:0 |zask
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 16:0 8:0 |zaqw
+    c 16:0 8:0 |zasl
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 24:0 8:0 |zaqx
+    c 24:0 8:0 |zasm
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 32:0 40:0 |zaqy
+    c 32:0 40:0 |zasn
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 72:0 24:0 |zaqz
+    c 72:0 24:0 |zaso
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 96:0 16:0 |zara
+    c 96:0 16:0 |zasp
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 112:0 16:0 |zarb
+    c 112:0 16:0 |zasq
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 128:0 6:0 |zarc
+    c 128:0 6:0 |zasr
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 184:0 32:0 |zard
+    c 184:0 32:0 |zass
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 256:0 8:0 |zare
+    c 256:0 8:0 |zast
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 264:0 8:0 |zarf
+    c 264:0 8:0 |zasu
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 272:0 40:0 |zarg
-      lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 312:0 16:0 |zarh
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 328:0 16:0 |zari
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 344:0 6:0 |zarj
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 400:0 32:0 |zark
-      lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 1016:0 1252:0 |zarl
+    c 272:0 40:0 |zasv
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
+    c 312:0 16:0 |zasw
+      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 328:0 16:0 |zasx
+      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 344:0 6:0 |zasy
+      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 400:0 32:0 |zasz
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 1016:0 1252:0 |zata
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 2505:0 561:0 |zatb
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
   trk 28 heartbeat |tax
-    c 0:0 8:0 |zarm
+    c 0:0 8:0 |zatc
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 8:0 8:0 |zarn
+    c 8:0 8:0 |zatd
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 16:0 8:0 |zaro
+    c 16:0 8:0 |zate
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 24:0 8:0 |zarp
+    c 24:0 8:0 |zatf
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 32:0 40:0 |zarq
+    c 32:0 40:0 |zatg
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 72:0 24:0 |zarr
+    c 72:0 24:0 |zath
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 96:0 16:0 |zars
+    c 96:0 16:0 |zati
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 112:0 16:0 |zart
+    c 112:0 16:0 |zatj
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 128:0 6:0 |zaru
+    c 128:0 6:0 |zatk
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 184:0 32:0 |zarv
+    c 184:0 32:0 |zatl
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 256:0 8:0 |zarw
+    c 256:0 8:0 |zatm
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 264:0 8:0 |zarx
+    c 264:0 8:0 |zatn
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 272:0 40:0 |zary
+    c 272:0 40:0 |zato
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0 1s
-    c 312:0 16:0 |zarz
+    c 312:0 16:0 |zatp
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 328:0 16:0 |zasa
+    c 328:0 16:0 |zatq
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 344:0 6:0 |zasb
+    c 344:0 6:0 |zatr
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 400:0 32:0 |zasc
+    c 400:0 32:0 |zats
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 1016:0 1252:0 |zasd
+    c 1016:0 1252:0 |zatt
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
+    c 2505:0 561:0 |zatu
+      lp 0:0 16:0
+      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
   trk 29 29-Skaka |tay
-    c 32:0 64:0 |zase
+    c 32:0 64:0 |zatv
       lp 0:0 1:0
       p w _w63
         v 100
@@ -1837,7 +1976,7 @@ sec song
         .
         v 100
         n B4
-    c 96:0 16:0 |zasf
+    c 96:0 16:0 |zatw
       lp 0:0 1:0
       p w _w15
         v 100
@@ -1848,7 +1987,7 @@ sec song
         .
         v 100
         n B4
-    c 112:0 16:0 |zasg
+    c 112:0 16:0 |zatx
       lp 0:0 1:0
       p w _w15
         v 100
@@ -1859,7 +1998,7 @@ sec song
         .
         v 100
         n B4
-    c 128:0 6:0 |zash
+    c 128:0 6:0 |zaty
       lp 0:0 1:0
       p w _w5
         v 100
@@ -1870,7 +2009,7 @@ sec song
         .
         v 100
         n B4
-    c 176:0 40:0 |zasi
+    c 176:0 40:0 |zatz
       lp 0:0 1:0
       p w _w39
         v 100
@@ -1881,7 +2020,7 @@ sec song
         .
         v 100
         n B4
-    c 272:0 40:0 |zasj
+    c 272:0 40:0 |zaua
       lp 0:0 1:0
       p w _w39
         v 100
@@ -1892,7 +2031,7 @@ sec song
         .
         v 100
         n B4
-    c 312:0 16:0 |zask
+    c 312:0 16:0 |zaub
       lp 0:0 1:0
       p w _w15
         v 100
@@ -1903,7 +2042,7 @@ sec song
         .
         v 100
         n B4
-    c 328:0 16:0 |zasl
+    c 328:0 16:0 |zauc
       lp 0:0 1:0
       p w _w15
         v 100
@@ -1914,7 +2053,7 @@ sec song
         .
         v 100
         n B4
-    c 344:0 6:0 |zasm
+    c 344:0 6:0 |zaud
       lp 0:0 1:0
       p w _w5
         v 100
@@ -1925,7 +2064,7 @@ sec song
         .
         v 100
         n B4
-    c 400:0 7:96 |zasn
+    c 400:0 7:96 |zaue
       lp 0:0 1:0
       p w _w6 _q
         v 100
@@ -1936,7 +2075,7 @@ sec song
         .
         v 100
         n B4
-    c 408:0 24:0 |zaso
+    c 408:0 24:0 |zauf
       lp 0:0 1:0
       p w _w23
         v 100
@@ -1947,7 +2086,7 @@ sec song
         .
         v 100
         n B4
-    c 1016:0 1252:0 |zasp
+    c 1016:0 1252:0 |zaug
       lp 0:0 1:0
       p w _w1251
         v 100
@@ -1958,441 +2097,494 @@ sec song
         .
         v 100
         n B4
+    c 2505:0 561:0 |zauh
+      lp 0:0 1:0
+      p w _w560
+        v 100
+        n C4
+        .
+        v 100
+        n F4
+        .
+        v 100
+        n B4
   trk 31 Audio |taz
-    c 40:0 56:0 |zasq
+    c 40:0 56:0 |zaui
       lp 0:0 48:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 16:0
-    c 96:0 16:0 |zasr
+    c 96:0 16:0 |zauj
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 8:0
-    c 112:0 16:0 |zass
+    c 112:0 16:0 |zauk
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 8:0
-    c 128:0 6:0 |zast
+    c 128:0 6:0 |zaul
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 24:0
-    c 176:0 40:0 |zasu
+    c 176:0 40:0 |zaum
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 24:0
-    c 280:0 32:0 |zasv
+    c 280:0 32:0 |zaun
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 16:0
-    c 312:0 16:0 |zasw
+    c 312:0 16:0 |zauo
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 8:0
-    c 328:0 16:0 |zasx
+    c 328:0 16:0 |zaup
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 8:0
-    c 344:0 6:0 |zasy
+    c 344:0 6:0 |zauq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 24:0
-    c 392:0 15:0 |zasz
+    c 392:0 15:0 |zaur
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 24:0
-    c 408:0 24:0 |zata
+    c 408:0 24:0 |zaus
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 40:0
-    c 1016:0 1252:0 |zatb
+    c 1016:0 1252:0 |zaut
       lp 0:0 48:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 40:0
+    c 2272:0 8:0 |zauu
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 202632].aif'
+    c 2280:0 48:0 |zauv
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Moonrock [2023-04-26 202700].wav'
+    c 2328:0 24:0 |zauw
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Riff Remade [2023-04-26 202659].wav'
+    c 2505:0 561:0 |zaux
+      lp 0:0 48:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
   trk 32 Audio |tba
-    c 32:0 64:0 |zatc
+    c 32:0 64:0 |zauy
       lp 0:0 32:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
-    c 96:0 16:0 |zatd
+    c 96:0 16:0 |zauz
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
-    c 112:0 16:0 |zate
+    c 112:0 16:0 |zava
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
-    c 128:0 6:0 |zatf
+    c 128:0 6:0 |zavb
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
-    c 176:0 40:0 |zatg
+    c 176:0 40:0 |zavc
       lp 0:0 32:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
-    c 272:0 40:0 |zath
+    c 272:0 40:0 |zavd
       lp 0:0 32:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
-    c 312:0 16:0 |zati
+    c 312:0 16:0 |zave
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
-    c 328:0 16:0 |zatj
+    c 328:0 16:0 |zavf
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
-    c 344:0 6:0 |zatk
+    c 344:0 6:0 |zavg
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
-    c 392:0 15:0 |zatl
+    c 392:0 15:0 |zavh
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
-    c 408:0 24:0 |zatm
+    c 408:0 24:0 |zavi
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
-    c 1016:0 1252:0 |zatn
+    c 1016:0 1252:0 |zavj
       lp 0:0 32:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
+    c 2505:0 561:0 |zavk
+      lp 0:0 32:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
   trk 33 Audio |tbb
-    c 40:0 56:0 |zato
+    c 40:0 56:0 |zavl
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 16:0
-    c 96:0 16:0 |zatp
+    c 96:0 16:0 |zavm
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
-    c 112:0 16:0 |zatq
+    c 112:0 16:0 |zavn
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
-    c 128:0 6:0 |zatr
+    c 128:0 6:0 |zavo
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 72:0
-    c 176:0 40:0 |zats
+    c 176:0 40:0 |zavp
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 120:0
-    c 280:0 32:0 |zatt
+    c 280:0 32:0 |zavq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 16:0
-    c 312:0 16:0 |zatu
+    c 312:0 16:0 |zavr
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
-    c 328:0 16:0 |zatv
+    c 328:0 16:0 |zavs
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
-    c 344:0 6:0 |zatw
+    c 344:0 6:0 |zavt
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 72:0
-    c 392:0 15:0 |zatx
+    c 392:0 15:0 |zavu
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 120:0
-    c 408:0 24:0 |zaty
+    c 408:0 24:0 |zavv
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 136:0
-    c 1016:0 1252:0 |zatz
+    c 1016:0 1252:0 |zavw
       lp 0:0 161:32
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 40:0
+    c 2505:0 561:0 |zavx
+      lp 0:0 161:32
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
   trk 34 Audio |tbc
-    c 32:0 64:0 |zaua
+    c 32:0 64:0 |zavy
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 96:0 16:0 |zaub
+    c 96:0 16:0 |zavz
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 112:0 16:0 |zauc
+    c 112:0 16:0 |zawa
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 128:0 6:0 |zaud
+    c 128:0 6:0 |zawb
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 176:0 40:0 |zaue
+    c 176:0 40:0 |zawc
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 272:0 40:0 |zauf
+    c 272:0 40:0 |zawd
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 312:0 16:0 |zaug
+    c 312:0 16:0 |zawe
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 328:0 16:0 |zauh
+    c 328:0 16:0 |zawf
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 344:0 6:0 |zaui
+    c 344:0 6:0 |zawg
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 392:0 15:0 |zauj
+    c 392:0 15:0 |zawh
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 408:0 24:0 |zauk
+    c 408:0 24:0 |zawi
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 1016:0 1252:0 |zaul
+    c 1016:0 1252:0 |zawj
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
+    c 2505:0 561:0 |zawk
+      lp 0:0 16:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
   trk 36 matriarch |tbe
-    c 0:0 8:0 |zaum
+    c 0:0 8:0 |zawl
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-    c 8:0 8:0 |zaun
+    c 8:0 8:0 |zawm
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-    c 16:0 8:0 |zauo
+    c 16:0 8:0 |zawn
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-    c 24:0 8:0 |zaup
+    c 24:0 8:0 |zawo
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-    c 32:0 64:0 |zauq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-      o 8:0
-    c 96:0 16:0 |zaur
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-      o 56:0
-    c 112:0 16:0 |zaus
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-      o 56:0
-    c 128:0 5:192 |zaut
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-      o 72:0
-    c 192:0 40:0 |zauu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-      o 136:0
-    c 256:0 8:0 |zauv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-    c 264:0 8:0 |zauw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
-    c 272:0 40:0 |zaux
+    c 32:0 64:0 |zawp
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       o 8:0
-    c 312:0 16:0 |zauy
+    c 96:0 16:0 |zawq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
-    c 328:0 16:0 |zauz
+    c 112:0 16:0 |zawr
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
-    c 344:0 5:192 |zava
+    c 128:0 5:192 |zaws
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       o 72:0
-    c 408:0 40:0 |zavb
+    c 192:0 40:0 |zawt
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       o 136:0
-    c 728:0 224:0 |zavc
+    c 256:0 8:0 |zawu
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+    c 264:0 8:0 |zawv
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+    c 272:0 40:0 |zaww
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      o 8:0
+    c 312:0 16:0 |zawx
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      o 56:0
+    c 328:0 16:0 |zawy
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      o 56:0
+    c 344:0 5:192 |zawz
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      o 72:0
+    c 408:0 40:0 |zaxa
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      o 136:0
+    c 728:0 224:0 |zaxb
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       o 200:0
-    c 1016:0 1252:0 |zavd
+    c 1016:0 1252:0 |zaxc
       lp 0:0 561:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       o 40:0
+    c 2353:0 148:0 |zaxd
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0004 [2023-05-16 205216].aif'
+    c 2501:0 4:0 |zaxe
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0005 [2023-05-16 205222].aif'
+    c 2505:0 561:0 |zaxf
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       lane 0
-        c 208:0 5:253 |zave
+        c 208:0 5:253 |zaxg
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 005750].aif'
       lane 1
-        c 0:0 8:0 |zavf
+        c 0:0 8:0 |zaxh
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
-        c 8:0 8:0 |zavg
+        c 8:0 8:0 |zaxi
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
-        c 16:0 8:0 |zavh
+        c 16:0 8:0 |zaxj
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
-        c 24:0 8:0 |zavi
+        c 24:0 8:0 |zaxk
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
-        c 32:0 2:213 |zavj
+        c 32:0 2:213 |zaxl
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
           o 8:0
-        c 160:0 0:203 |zavk
+        c 160:0 0:203 |zaxm
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0002 [2021-09-18 010314].aif'
   trk 37 sub37 |tbf
-    c 0:0 8:0 |zavl
+    c 0:0 8:0 |zaxn
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 8:0 8:0 |zavm
+    c 8:0 8:0 |zaxo
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 16:0 8:0 |zavn
+    c 16:0 8:0 |zaxp
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 24:0 8:0 |zavo
+    c 24:0 8:0 |zaxq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 32:0 64:0 |zavp
+    c 32:0 64:0 |zaxr
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 216:0
-    c 96:0 16:0 |zavq
+    c 96:0 16:0 |zaxs
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
-    c 112:0 16:0 |zavr
+    c 112:0 16:0 |zaxt
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
-    c 128:0 5:192 |zavs
+    c 128:0 5:192 |zaxu
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 280:0
-    c 192:0 40:0 |zavt
+    c 192:0 40:0 |zaxv
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 344:0
-    c 256:0 8:0 |zavu
+    c 256:0 8:0 |zaxw
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 264:0 8:0 |zavv
+    c 264:0 8:0 |zaxx
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 272:0 40:0 |zavw
+    c 272:0 40:0 |zaxy
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 216:0
-    c 312:0 16:0 |zavx
+    c 312:0 16:0 |zaxz
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
-    c 328:0 16:0 |zavy
+    c 328:0 16:0 |zaya
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
-    c 344:0 5:192 |zavz
+    c 344:0 5:192 |zayb
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 280:0
-    c 408:0 40:0 |zawa
+    c 408:0 40:0 |zayc
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 344:0
-    c 728:0 153:0 |zawb
+    c 728:0 153:0 |zayd
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 408:0
-    c 1016:0 1252:0 |zawc
+    c 1016:0 1252:0 |zaye
       lp 208:0 561:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 248:0
+    c 2353:0 148:0 |zayf
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0001 [2023-05-16 205216].aif'
+    c 2501:0 4:0 |zayg
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0002 [2023-05-16 205222].aif'
+    c 2505:0 561:0 |zayh
+      lp 208:0 561:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      o 208:0
   trk 38 38-Surge |tbg
-    c 32:0 64:0 |zawd
+    c 32:0 64:0 |zayi
       lp 0:0 8:0
       p w8 _w56
         v 100
         n A2
-    c 96:0 16:0 |zawe
+    c 96:0 16:0 |zayj
       lp 0:0 8:0
       p w8 _w8
         v 100
         n A2
-    c 112:0 16:0 |zawf
+    c 112:0 16:0 |zayk
       lp 0:0 8:0
       p w8 _w8
         v 100
         n A2
-    c 128:0 8:0 |zawg
+    c 128:0 8:0 |zayl
       p w8
         v 100
         n A2
-    c 184:0 48:0 |zawh
+    c 184:0 48:0 |zaym
       lp 0:0 8:0
       p w8 _w40
         v 100
         n A2
-    c 272:0 40:0 |zawi
+    c 272:0 40:0 |zayn
       lp 0:0 8:0
       p w _w w _w37
         v 100
         n A2
-    c 312:0 16:0 |zawj
+    c 312:0 16:0 |zayo
       lp 0:0 8:0
       p w8 _w8
         v 100
         n A2
-    c 328:0 16:0 |zawk
+    c 328:0 16:0 |zayp
       lp 0:0 8:0
       p w8 _w8
         v 100
         n A2
-    c 344:0 8:0 |zawl
+    c 344:0 8:0 |zayq
       p w8
         v 100
         n A2
-    c 400:0 48:0 |zawm
+    c 400:0 48:0 |zayr
       lp 0:0 8:0
       p w8 _w40
         v 100
         n A2
+    c 2352:0 1:0 |zays
+      p w
+        v 100
+        n A2
   trk 39 Audio |tbh
-    c 64:0 32:0 |zawn
+    c 64:0 32:0 |zayt
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
-    c 96:0 16:0 |zawo
+    c 96:0 16:0 |zayu
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
-    c 112:0 16:0 |zawp
+    c 112:0 16:0 |zayv
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
-    c 304:0 8:0 |zawq
+    c 304:0 8:0 |zayw
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
-    c 312:0 16:0 |zawr
+    c 312:0 16:0 |zayx
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
-    c 328:0 16:0 |zaws
+    c 328:0 16:0 |zayy
       lp 0:0 8:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
+    c 2272:0 8:0 |zayz
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
   trk 40 Audio |tbi
-    c 48:0 24:0 |zawt
+    c 48:0 24:0 |zaza
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 72:0 20:0 |zawu
+    c 72:0 20:0 |zazb
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 96:0 12:0 |zawv
+    c 96:0 12:0 |zazc
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 112:0 12:0 |zaww
+    c 112:0 12:0 |zazd
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 192:0 24:0 |zawx
+    c 192:0 24:0 |zaze
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 300:0 32:0 |zawy
+    c 300:0 32:0 |zazf
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 332:0 8:0 |zawz
+    c 332:0 8:0 |zazg
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 408:0 24:0 |zaxa
+    c 408:0 24:0 |zazh
+      lp 0:0 2:0
+      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      g 3.12
+    c 2272:0 8:0 |zazi
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
   trk 41 Audio |tbj
-    c 68:0 27:336 |zaxb
+    c 68:0 27:336 |zazj
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 12:0
       g 0.16
-    c 96:0 15:336 |zaxc
+    c 96:0 15:336 |zazk
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
-    c 112:0 8:0 |zaxd
+    c 112:0 8:0 |zazl
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
-    c 184:0 8:0 |zaxe
+    c 184:0 8:0 |zazm
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       g 0.16
-    c 308:0 4:0 |zaxf
+    c 308:0 4:0 |zazn
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 12:0
       g 0.16
-    c 312:0 15:336 |zaxg
+    c 312:0 15:336 |zazo
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
-    c 328:0 8:0 |zaxh
+    c 328:0 8:0 |zazp
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
-    c 400:0 8:0 |zaxi
+    c 400:0 8:0 |zazq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       g 0.16
   trk 42 Audio |tbk
-    c 0:0 96:0 |zaxj
+    c 0:0 96:0 |zazr
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 96:0 16:0 |zaxk
+    c 96:0 16:0 |zazs
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 112:0 16:0 |zaxl
+    c 112:0 16:0 |zazt
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 184:0 48:0 |zaxm
+    c 184:0 48:0 |zazu
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
       o 8:0
-    c 256:0 56:0 |zaxn
+    c 256:0 56:0 |zazv
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 312:0 16:0 |zaxo
+    c 312:0 16:0 |zazw
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 328:0 16:0 |zaxp
+    c 328:0 16:0 |zazx
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 400:0 48:0 |zaxq
+    c 400:0 48:0 |zazy
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
       o 8:0
