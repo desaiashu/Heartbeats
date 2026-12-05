@@ -417,8 +417,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "dsq": {
-      "id": "dsq",
+    "utj": {
+      "id": "utj",
       "name": "2-Group",
       "trackType": "group",
       "auditionLane": null,
@@ -427,8 +427,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "wge": {
-      "id": "wge",
+    "tfs": {
+      "id": "tfs",
       "name": "midi",
       "trackType": "group",
       "auditionLane": null,
@@ -437,8 +437,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "xso": {
-      "id": "xso",
+    "lgb": {
+      "id": "lgb",
       "name": "30-Group",
       "trackType": "group",
       "auditionLane": null,
@@ -447,8 +447,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "lfj": {
-      "id": "lfj",
+    "xxy": {
+      "id": "xxy",
       "name": "Atmosphere",
       "trackType": "group",
       "auditionLane": null,
@@ -457,8 +457,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "uwi": {
-      "id": "uwi",
+    "syz": {
+      "id": "syz",
       "name": "12-Group",
       "trackType": "group",
       "auditionLane": null,
@@ -467,8 +467,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "ayt": {
-      "id": "ayt",
+    "zsr": {
+      "id": "zsr",
       "name": "Pad (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -478,8 +478,8 @@
       "audioTakeLaneCount": 0,
       "delayMs": -30.0
     },
-    "wca": {
-      "id": "wca",
+    "nsr": {
+      "id": "nsr",
       "name": "Pad (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -489,8 +489,8 @@
       "audioTakeLaneCount": 0,
       "delayMs": -87.0
     },
-    "dfy": {
-      "id": "dfy",
+    "qwv": {
+      "id": "qwv",
       "name": "Pad (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -500,8 +500,8 @@
       "audioTakeLaneCount": 0,
       "delayMs": 100.0
     },
-    "juc": {
-      "id": "juc",
+    "vaq": {
+      "id": "vaq",
       "name": "sidechain (Perform)",
       "trackType": "midi",
       "auditionLane": null,
@@ -510,8 +510,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "qxk": {
-      "id": "qxk",
+    "uxe": {
+      "id": "uxe",
       "name": "kick (Perform)",
       "trackType": "midi",
       "auditionLane": null,
@@ -520,8 +520,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "krk": {
-      "id": "krk",
+    "qmc": {
+      "id": "qmc",
       "name": "kick (Perform)",
       "trackType": "midi",
       "auditionLane": null,
@@ -530,8 +530,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "wvb": {
-      "id": "wvb",
+    "yjd": {
+      "id": "yjd",
       "name": "piano (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -540,8 +540,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "urh": {
-      "id": "urh",
+    "iwl": {
+      "id": "iwl",
       "name": "bass (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -550,8 +550,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "scn": {
-      "id": "scn",
+    "awm": {
+      "id": "awm",
       "name": "snare (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -561,8 +561,8 @@
       "audioTakeLaneCount": 0,
       "delayMs": -20.0
     },
-    "dhn": {
-      "id": "dhn",
+    "bkw": {
+      "id": "bkw",
       "name": "sub37 -m (Perform)",
       "trackType": "midi",
       "auditionLane": null,
@@ -571,8 +571,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "bef": {
-      "id": "bef",
+    "jmi": {
+      "id": "jmi",
       "name": "polybrute -m (Perform)",
       "trackType": "midi",
       "auditionLane": null,
@@ -581,8 +581,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "eca": {
-      "id": "eca",
+    "zpg": {
+      "id": "zpg",
       "name": "heartbeat (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -591,8 +591,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "cfc": {
-      "id": "cfc",
+    "xnf": {
+      "id": "xnf",
       "name": "heartbeat (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -601,8 +601,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "vvn": {
-      "id": "vvn",
+    "nll": {
+      "id": "nll",
       "name": "29-Skaka (Perform)",
       "trackType": "midi",
       "auditionLane": null,
@@ -611,8 +611,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "spk": {
-      "id": "spk",
+    "stp": {
+      "id": "stp",
       "name": "Audio (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -621,8 +621,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "tyv": {
-      "id": "tyv",
+    "ado": {
+      "id": "ado",
       "name": "Audio (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -631,8 +631,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "cxx": {
-      "id": "cxx",
+    "soq": {
+      "id": "soq",
       "name": "Audio (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -641,8 +641,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "giw": {
-      "id": "giw",
+    "dnx": {
+      "id": "dnx",
       "name": "Audio (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -651,8 +651,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "cih": {
-      "id": "cih",
+    "nrb": {
+      "id": "nrb",
       "name": "matriarch (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -662,8 +662,8 @@
       "audioTakeLaneCount": 0,
       "delayMs": -5.920000076293945
     },
-    "qkb": {
-      "id": "qkb",
+    "ukp": {
+      "id": "ukp",
       "name": "sub37 (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -673,8 +673,8 @@
       "audioTakeLaneCount": 0,
       "delayMs": -5.920000076293945
     },
-    "gdr": {
-      "id": "gdr",
+    "cpj": {
+      "id": "cpj",
       "name": "38-Surge (Perform)",
       "trackType": "midi",
       "auditionLane": null,
@@ -683,8 +683,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "qdc": {
-      "id": "qdc",
+    "tnw": {
+      "id": "tnw",
       "name": "Audio (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -693,8 +693,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "gfx": {
-      "id": "gfx",
+    "sjt": {
+      "id": "sjt",
       "name": "Audio (Perform)",
       "trackType": "audio",
       "auditionLane": null,
@@ -705,69 +705,69 @@
     }
   },
   "trackOrder": [
-    "lfj",
-    "dsq",
+    "xxy",
+    "utj",
     "taa",
     "tab",
     "tac",
     "tad",
     "tae",
     "taf",
-    "ayt",
+    "zsr",
     "tag",
-    "wca",
+    "nsr",
     "tah",
-    "dfy",
+    "qwv",
     "tai",
-    "uwi",
+    "syz",
     "taj",
-    "juc",
+    "vaq",
     "tak",
-    "qxk",
+    "uxe",
     "tal",
-    "krk",
+    "qmc",
     "tam",
     "tan",
-    "wvb",
+    "yjd",
     "tao",
-    "urh",
+    "iwl",
     "tap",
-    "scn",
-    "wge",
+    "awm",
+    "tfs",
     "taq",
     "tar",
     "tas",
-    "dhn",
+    "bkw",
     "tat",
-    "bef",
+    "jmi",
     "tau",
     "tav",
     "taw",
-    "eca",
+    "zpg",
     "tax",
-    "cfc",
+    "xnf",
     "tay",
-    "vvn",
-    "xso",
+    "nll",
+    "lgb",
     "taz",
-    "spk",
+    "stp",
     "tba",
-    "tyv",
+    "ado",
     "tbb",
-    "cxx",
+    "soq",
     "tbc",
-    "giw",
+    "dnx",
     "tbd",
     "tbe",
-    "cih",
+    "nrb",
     "tbf",
-    "qkb",
+    "ukp",
     "tbg",
-    "gdr",
+    "cpj",
     "tbh",
-    "qdc",
+    "tnw",
     "tbi",
-    "gfx",
+    "sjt",
     "tbj",
     "tbk",
     "raa",
@@ -775,8 +775,8 @@
     "rac"
   ],
   "groups": {
-    "dsq": {
-      "id": "dsq",
+    "utj": {
+      "id": "utj",
       "members": [
         "taa",
         "tab",
@@ -785,75 +785,75 @@
         "tae"
       ]
     },
-    "wge": {
-      "id": "wge",
+    "tfs": {
+      "id": "tfs",
       "members": [
         "taq",
         "tar",
         "tas",
-        "dhn",
+        "bkw",
         "tat",
-        "bef",
+        "jmi",
         "tau",
         "tav"
       ]
     },
-    "xso": {
-      "id": "xso",
+    "lgb": {
+      "id": "lgb",
       "members": [
         "taz",
-        "spk",
+        "stp",
         "tba",
-        "tyv",
+        "ado",
         "tbb",
-        "cxx",
+        "soq",
         "tbc",
-        "giw"
+        "dnx"
       ]
     },
-    "lfj": {
-      "id": "lfj",
+    "xxy": {
+      "id": "xxy",
       "members": [
-        "dsq",
+        "utj",
         "taf",
-        "ayt",
+        "zsr",
         "tag",
-        "wca",
+        "nsr",
         "tah",
-        "dfy",
+        "qwv",
         "tai"
       ]
     },
-    "uwi": {
-      "id": "uwi",
+    "syz": {
+      "id": "syz",
       "members": [
         "taj",
-        "juc",
+        "vaq",
         "tak",
-        "qxk",
+        "uxe",
         "tal",
-        "krk",
+        "qmc",
         "tam",
         "tan",
-        "wvb",
+        "yjd",
         "tao",
-        "urh",
+        "iwl",
         "tap",
-        "scn",
-        "wge",
+        "awm",
+        "tfs",
         "taw",
-        "eca",
+        "zpg",
         "tax",
-        "cfc",
+        "xnf",
         "tay",
-        "vvn",
-        "xso"
+        "nll",
+        "lgb"
       ]
     }
   },
   "sections": {
-    "hgf": {
-      "id": "hgf",
+    "fey": {
+      "id": "fey",
       "name": "song",
       "startBeat": 0.0,
       "lengthBeats": 9072.0,

@@ -4,12 +4,12 @@ sig
   scale C chromatic
 
 arr
-  song 2268 |hgf
+  song 2268 |fey
 
 tracks
-  1 Atmosphere |lfj
+  1 Atmosphere |xxy
     type midi
-  2 2-Group |dsq
+  2 2-Group |utj
     type midi
   3 Audio |taa
     type audio
@@ -23,47 +23,47 @@ tracks
     type audio
   8 Pad |taf
     type audio
-  9 Pad (Perform) |ayt
+  9 Pad (Perform) |zsr
     type audio
   10 Pad |tag
     type audio
-  11 Pad (Perform) |wca
+  11 Pad (Perform) |nsr
     type audio
   12 Pad |tah
     type audio
-  13 Pad (Perform) |dfy
+  13 Pad (Perform) |qwv
     type audio
   14 11-Kaiser Permanente San Francisco Medical Center |tai
     type midi
-  15 12-Group |uwi
+  15 12-Group |syz
     type midi
   16 sidechain |taj
     type midi
-  17 sidechain (Perform) |juc
+  17 sidechain (Perform) |vaq
     type midi
   18 kick |tak
     type midi
-  19 kick (Perform) |qxk
+  19 kick (Perform) |uxe
     type midi
   20 kick |tal
     type midi
-  21 kick (Perform) |krk
+  21 kick (Perform) |qmc
     type midi
   22 16-KORG MS-20 V |tam
     type midi
   23 piano |tan
     type audio
-  24 piano (Perform) |wvb
+  24 piano (Perform) |yjd
     type audio
   25 bass |tao
     type audio
-  26 bass (Perform) |urh
+  26 bass (Perform) |iwl
     type audio
   27 snare |tap
     type audio
-  28 snare (Perform) |scn
+  28 snare (Perform) |awm
     type audio
-  29 midi |wge
+  29 midi |tfs
     type midi
   30 matriarch -m |taq
     type midi
@@ -71,11 +71,11 @@ tracks
     type midi
   32 sub37 -m |tas
     type midi
-  33 sub37 -m (Perform) |dhn
+  33 sub37 -m (Perform) |bkw
     type midi
   34 polybrute -m |tat
     type midi
-  35 polybrute -m (Perform) |bef
+  35 polybrute -m (Perform) |jmi
     type midi
   36 piano -m |tau
     type midi
@@ -83,55 +83,55 @@ tracks
     type midi
   38 heartbeat |taw
     type audio
-  39 heartbeat (Perform) |eca
+  39 heartbeat (Perform) |zpg
     type audio
   40 heartbeat |tax
     type audio
-  41 heartbeat (Perform) |cfc
+  41 heartbeat (Perform) |xnf
     type audio
   42 29-Skaka |tay
     type midi
-  43 29-Skaka (Perform) |vvn
+  43 29-Skaka (Perform) |nll
     type midi
-  44 30-Group |xso
+  44 30-Group |lgb
     type midi
   45 Audio |taz
     type audio
-  46 Audio (Perform) |spk
+  46 Audio (Perform) |stp
     type audio
   47 Audio |tba
     type audio
-  48 Audio (Perform) |tyv
+  48 Audio (Perform) |ado
     type audio
   49 Audio |tbb
     type audio
-  50 Audio (Perform) |cxx
+  50 Audio (Perform) |soq
     type audio
   51 Audio |tbc
     type audio
-  52 Audio (Perform) |giw
+  52 Audio (Perform) |dnx
     type audio
   53 Audio |tbd
     type audio
   54 matriarch |tbe
     type audio
-  55 matriarch (Perform) |cih
+  55 matriarch (Perform) |nrb
     type audio
   56 sub37 |tbf
     type audio
-  57 sub37 (Perform) |qkb
+  57 sub37 (Perform) |ukp
     type audio
   58 38-Surge |tbg
     type midi
-  59 38-Surge (Perform) |gdr
+  59 38-Surge (Perform) |cpj
     type midi
   60 Audio |tbh
     type audio
-  61 Audio (Perform) |qdc
+  61 Audio (Perform) |tnw
     type audio
   62 Audio |tbi
     type audio
-  63 Audio (Perform) |gfx
+  63 Audio (Perform) |sjt
     type audio
   64 Audio |tbj
     type audio
@@ -494,7 +494,7 @@ sec song
       lp 288:0 320:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 304:0 12s
-  trk 9 Pad (Perform) |ayt
+  trk 9 Pad (Perform) |zsr
       lane 4
         c 0:0 148:0 |zaeu
           lp 0:0 148:0
@@ -611,7 +611,7 @@ sec song
       lp 384:0 416:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 400:0 7s
-  trk 11 Pad (Perform) |wca
+  trk 11 Pad (Perform) |nsr
       lane 4
         c 0:0 148:0 |zagd
           lp 0:0 148:0
@@ -728,7 +728,7 @@ sec song
       lp 0:0 561:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
-  trk 13 Pad (Perform) |dfy
+  trk 13 Pad (Perform) |qwv
       lane 4
         c 0:0 148:0 |zahm
           lp 0:0 148:0
@@ -943,7 +943,7 @@ sec song
       p x _xxd x _xxd x _xxd x _w1251 _xxd
         v 100
         n C4
-  trk 17 sidechain (Perform) |juc
+  trk 17 sidechain (Perform) |vaq
       lane 6
         c 0:0 1:0 |zajd
           lp 0:0 1:0
@@ -1091,7 +1091,7 @@ sec song
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-  trk 19 kick (Perform) |qxk
+  trk 19 kick (Perform) |uxe
       lane 6
         c 0:0 1:0 |zajy
           lp 0:0 1:0
@@ -1300,7 +1300,7 @@ sec song
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-  trk 21 kick (Perform) |krk
+  trk 21 kick (Perform) |qmc
       lane 6
         c 0:0 1:0 |zale
           lp 0:0 1:0
@@ -1581,7 +1581,7 @@ sec song
       o 62:12
     c 1465:372 561:0 |zann
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
-  trk 24 piano (Perform) |wvb
+  trk 24 piano (Perform) |yjd
       lane 4
         c 0:0 148:0 |zano
           lp 0:0 148:0
@@ -1722,7 +1722,7 @@ sec song
       o 62:12
     c 1465:372 561:0 |zapf
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
-  trk 26 bass (Perform) |urh
+  trk 26 bass (Perform) |iwl
       lane 4
         c 0:0 148:0 |zapg
           lp 0:0 148:0
@@ -1780,7 +1780,7 @@ sec song
       lp 0:0 54:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
       o 40:0
-  trk 28 snare (Perform) |scn
+  trk 28 snare (Perform) |awm
       lane 6
         c 0:0 54:0 |zapx
           lp 0:0 54:0
@@ -1834,7 +1834,7 @@ sec song
     c 24:0 8:0 |zaqw
     c 32:0 2:213 |zaqx
     c 160:0 0:203 |zaqy
-  trk 33 sub37 -m (Perform) |dhn
+  trk 33 sub37 -m (Perform) |bkw
       lane 6
         c 0:0 1:0 |zaqr
           lp 0:0 1:0
@@ -1946,7 +1946,7 @@ sec song
         n F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 D2 E2 A2 E2 F2 A2 D2 F2 A2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2 F2 D2 F2 A2 E2 A2 E2 D2 F2 A2 E2 F2 A2 E2 A2 E2 A2 E2 E2 A2 E2 F2 D2 F2 D2
         t 0:2 -2:-1 1:6 0:9 0:6 -3:4 -2:9 -2:4 1:6 1:5 -3:4 2:5 -3:1 1:2 2:12 2:6 1:7 -1:1 -3:1 -3:2 1:7 -3:-3 -2:8 0:1 -2:5 -1:7 2:11 -2:6 1:7 1:8 0:6 1:6 -2:4 -3:-3 2:9 1:1 -1:5 1:4 0:9 0:4 -1:0 -3:-1 -1:1 1:9 -2:1 1:10 0:6 2:8 -2:4 -2:6 0:5 1:-1 -2:3 -3:-3 -1:1 0:5 -2:7 0:1 -2:0
     c 256:0 2:182 |zaru
-  trk 35 polybrute -m (Perform) |bef
+  trk 35 polybrute -m (Perform) |jmi
       lane 4
         c 0:0 8:0 |zarg
           lp 0:0 8:0
@@ -2029,7 +2029,7 @@ sec song
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-  trk 39 heartbeat (Perform) |eca
+  trk 39 heartbeat (Perform) |zpg
       lane 6
         c 0:0 16:0 |zatb
           lp 0:0 16:0
@@ -2086,7 +2086,7 @@ sec song
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-  trk 41 heartbeat (Perform) |cfc
+  trk 41 heartbeat (Perform) |xnf
       lane 6
         c 0:0 16:0 |zatu
           lp 0:0 16:0
@@ -2224,7 +2224,7 @@ sec song
         .
         v 100
         n B4
-  trk 43 29-Skaka (Perform) |vvn
+  trk 43 29-Skaka (Perform) |nll
       lane 6
         c 0:0 1:0 |zauh
           lp 0:0 1:0
@@ -2276,7 +2276,7 @@ sec song
       lp 0:0 48:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 40:0
-  trk 46 Audio (Perform) |spk
+  trk 46 Audio (Perform) |stp
       lane 0
         c 0:0 8:0 |zauu
           lp 0:0 8:0
@@ -2334,7 +2334,7 @@ sec song
       lp 0:0 32:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
-  trk 48 Audio (Perform) |tyv
+  trk 48 Audio (Perform) |ado
       lane 6
         c 0:0 32:0 |zavk
           lp 0:0 32:0
@@ -2377,7 +2377,7 @@ sec song
       lp 0:0 161:32
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 40:0
-  trk 50 Audio (Perform) |cxx
+  trk 50 Audio (Perform) |soq
       lane 6
         c 0:0 161:32 |zavx
           lp 0:0 161:32
@@ -2424,7 +2424,7 @@ sec song
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-  trk 52 Audio (Perform) |giw
+  trk 52 Audio (Perform) |dnx
       lane 6
         c 0:0 16:0 |zawk
           lp 0:0 16:0
@@ -2496,7 +2496,7 @@ sec song
           o 8:0
         c 160:0 0:203 |zaxm
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0002 [2021-09-18 010314].aif'
-  trk 55 matriarch (Perform) |cih
+  trk 55 matriarch (Perform) |nrb
       lane 4
         c 0:0 148:0 |zaxd
           lp 0:0 148:0
@@ -2565,7 +2565,7 @@ sec song
       lp 208:0 561:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 248:0
-  trk 57 sub37 (Perform) |qkb
+  trk 57 sub37 (Perform) |ukp
       lane 4
         c 0:0 148:0 |zayf
           lp 0:0 148:0
@@ -2628,7 +2628,7 @@ sec song
       p w8 _w40
         v 100
         n A2
-  trk 59 38-Surge (Perform) |gdr
+  trk 59 38-Surge (Perform) |cpj
       lane 3
         c 0:0 1:0 |zays
           lp 0:0 1:0
@@ -2653,7 +2653,7 @@ sec song
     c 328:0 16:0 |zayy
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
-  trk 61 Audio (Perform) |qdc
+  trk 61 Audio (Perform) |tnw
       lane 0
         c 0:0 8:0 |zayz
           lp 0:0 8:0
@@ -2691,7 +2691,7 @@ sec song
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-  trk 63 Audio (Perform) |gfx
+  trk 63 Audio (Perform) |sjt
       lane 0
         c 0:0 2:0 |zazi
           lp 0:0 2:0
