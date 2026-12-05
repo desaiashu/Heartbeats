@@ -1,155 +1,95 @@
 {
   "metadata": {
-    "id": "zcxonl",
+    "id": "josmvc",
     "name": "Heartbeats",
     "createdAt": "",
     "modifiedAt": ""
   },
   "markers": {
-    "eez": {
-      "id": "eez",
+    "ahe": {
+      "id": "ahe",
       "name": "Verse",
       "beat": 0.0
     },
-    "hlh": {
-      "id": "hlh",
+    "ouj": {
+      "id": "ouj",
       "name": "Chorus",
       "beat": 128.0
     },
-    "mgb": {
-      "id": "mgb",
+    "fkd": {
+      "id": "fkd",
       "name": "Verse",
       "beat": 288.0
     },
-    "ozd": {
-      "id": "ozd",
+    "blq": {
+      "id": "blq",
       "name": "Pre-chorus",
       "beat": 352.0
     },
-    "ucd": {
-      "id": "ucd",
+    "xcv": {
+      "id": "xcv",
       "name": "Chorus",
       "beat": 384.0
     },
-    "opi": {
-      "id": "opi",
+    "pou": {
+      "id": "pou",
       "name": "Bridge",
       "beat": 512.0
     },
-    "wln": {
-      "id": "wln",
+    "vxm": {
+      "id": "vxm",
       "name": "Pre-chorus",
       "beat": 736.0
     },
-    "sbu": {
-      "id": "sbu",
+    "lpq": {
+      "id": "lpq",
       "name": "Chorus",
       "beat": 768.0
     },
-    "yfe": {
-      "id": "yfe",
+    "auq": {
+      "id": "auq",
       "name": "Outro",
       "beat": 864.0
     },
-    "hke": {
-      "id": "hke",
+    "ebk": {
+      "id": "ebk",
       "name": "End",
       "beat": 928.0
     },
-    "use": {
-      "id": "use",
+    "dif": {
+      "id": "dif",
       "name": "Start",
       "beat": 1024.0
     },
-    "qzm": {
-      "id": "qzm",
+    "jwe": {
+      "id": "jwe",
       "name": "Chorus",
       "beat": 1088.0
     },
-    "eja": {
-      "id": "eja",
+    "vkv": {
+      "id": "vkv",
       "name": "Chorus",
       "beat": 1248.0
     },
-    "tcp": {
-      "id": "tcp",
+    "lrd": {
+      "id": "lrd",
       "name": "Bridge",
       "beat": 1376.0
     },
-    "eze": {
-      "id": "eze",
+    "pec": {
+      "id": "pec",
       "name": "Chorus",
       "beat": 1632.0
     },
-    "fha": {
-      "id": "fha",
+    "lhi": {
+      "id": "lhi",
       "name": "Outro",
       "beat": 1728.0
     },
-    "rtv": {
-      "id": "rtv",
+    "cmr": {
+      "id": "cmr",
       "name": "End",
       "beat": 1792.0
-    },
-    "txa": {
-      "id": "txa",
-      "name": "Scene 1:  1",
-      "beat": 9088.0
-    },
-    "hbe": {
-      "id": "hbe",
-      "name": "Scene 2:  2",
-      "beat": 9120.0
-    },
-    "caj": {
-      "id": "caj",
-      "name": "Scene 3:  3",
-      "beat": 9312.0
-    },
-    "skx": {
-      "id": "skx",
-      "name": "Scene 7:  7",
-      "beat": 9408.0
-    },
-    "hgf": {
-      "id": "hgf",
-      "name": "Scene 19:  19",
-      "beat": 9412.0
-    },
-    "lru": {
-      "id": "lru",
-      "name": "Scene 21:  21",
-      "beat": 10004.0
-    },
-    "cbg": {
-      "id": "cbg",
-      "name": "Scene 22: Recordings",
-      "beat": 10020.0
-    },
-    "pgr": {
-      "id": "pgr",
-      "name": "Scene 26:  26",
-      "beat": 12264.0
-    },
-    "ver": {
-      "id": "ver",
-      "name": "Scene 29",
-      "beat": 14036.0
-    },
-    "osm": {
-      "id": "osm",
-      "name": "Scene 30",
-      "beat": 16280.0
-    },
-    "ugu": {
-      "id": "ugu",
-      "name": "Scene 35",
-      "beat": 18524.0
-    },
-    "zsr": {
-      "id": "zsr",
-      "name": "Scene 38",
-      "beat": 18652.0
     }
   },
   "regions": {},
@@ -162,40 +102,40 @@
   "videoFilePath": null,
   "spaces": [
     {
-      "id": "space-nvcjdu",
+      "id": "space-vtchmf",
       "view": "arrange",
       "name": "Record",
       "mixerStage": "record"
     },
     {
-      "id": "space-bztggo",
+      "id": "space-lmmuyv",
       "view": "palette",
       "name": "Sound Design"
     },
     {
-      "id": "space-xzpoje",
+      "id": "space-txujul",
       "view": "arrange",
       "name": "Compose",
       "mixerStage": "compose"
     },
     {
-      "id": "space-uzpfed",
+      "id": "space-xbjgvs",
       "view": "arrange",
       "name": "Mix",
       "mixerStage": "mix"
     },
     {
-      "id": "space-rtiupz",
+      "id": "space-jklrih",
       "view": "arrange",
       "name": "Master",
       "mixerStage": "master"
     },
     {
-      "id": "space-cpttxu",
+      "id": "space-azfuxl",
       "view": "perform"
     },
     {
-      "id": "space-dsnbyi",
+      "id": "space-ghilyp",
       "view": "custom"
     }
   ]

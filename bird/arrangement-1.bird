@@ -4,12 +4,12 @@ sig
   scale C chromatic
 
 arr
-  song 5224 |ead
+  song 2268 |hgf
 
 tracks
-  1 Atmosphere |nyq
+  1 Atmosphere |lfj
     type midi
-  2 2-Group |jnz
+  2 2-Group |dsq
     type midi
   3 Audio |taa
     type audio
@@ -23,73 +23,119 @@ tracks
     type audio
   8 Pad |taf
     type audio
-  9 Pad |tag
+  9 Pad (Perform) |ayt
     type audio
-  10 Pad |tah
+  10 Pad |tag
     type audio
-  11 11-Kaiser Permanente San Francisco Medical Center |tai
+  11 Pad (Perform) |wca
+    type audio
+  12 Pad |tah
+    type audio
+  13 Pad (Perform) |dfy
+    type audio
+  14 11-Kaiser Permanente San Francisco Medical Center |tai
     type midi
-  12 12-Group |erm
+  15 12-Group |uwi
     type midi
-  13 sidechain |taj
+  16 sidechain |taj
     type midi
-  14 kick |tak
+  17 sidechain (Perform) |juc
     type midi
-  15 kick |tal
+  18 kick |tak
     type midi
-  16 16-KORG MS-20 V |tam
+  19 kick (Perform) |qxk
     type midi
-  17 piano |tan
-    type audio
-  18 bass |tao
-    type audio
-  19 snare |tap
-    type audio
-  20 midi |aek
+  20 kick |tal
     type midi
-  21 matriarch -m |taq
+  21 kick (Perform) |krk
     type midi
-  22 juno -m |tar
+  22 16-KORG MS-20 V |tam
     type midi
-  23 sub37 -m |tas
+  23 piano |tan
+    type audio
+  24 piano (Perform) |wvb
+    type audio
+  25 bass |tao
+    type audio
+  26 bass (Perform) |urh
+    type audio
+  27 snare |tap
+    type audio
+  28 snare (Perform) |scn
+    type audio
+  29 midi |wge
     type midi
-  24 polybrute -m |tat
+  30 matriarch -m |taq
     type midi
-  25 piano -m |tau
+  31 juno -m |tar
     type midi
-  26 juno -e |tav
+  32 sub37 -m |tas
     type midi
-  27 heartbeat |taw
-    type audio
-  28 heartbeat |tax
-    type audio
-  29 29-Skaka |tay
+  33 sub37 -m (Perform) |dhn
     type midi
-  30 30-Group |vgr
+  34 polybrute -m |tat
     type midi
-  31 Audio |taz
-    type audio
-  32 Audio |tba
-    type audio
-  33 Audio |tbb
-    type audio
-  34 Audio |tbc
-    type audio
-  35 Audio |tbd
-    type audio
-  36 matriarch |tbe
-    type audio
-  37 sub37 |tbf
-    type audio
-  38 38-Surge |tbg
+  35 polybrute -m (Perform) |bef
     type midi
-  39 Audio |tbh
+  36 piano -m |tau
+    type midi
+  37 juno -e |tav
+    type midi
+  38 heartbeat |taw
     type audio
-  40 Audio |tbi
+  39 heartbeat (Perform) |eca
     type audio
-  41 Audio |tbj
+  40 heartbeat |tax
     type audio
-  42 Audio |tbk
+  41 heartbeat (Perform) |cfc
+    type audio
+  42 29-Skaka |tay
+    type midi
+  43 29-Skaka (Perform) |vvn
+    type midi
+  44 30-Group |xso
+    type midi
+  45 Audio |taz
+    type audio
+  46 Audio (Perform) |spk
+    type audio
+  47 Audio |tba
+    type audio
+  48 Audio (Perform) |tyv
+    type audio
+  49 Audio |tbb
+    type audio
+  50 Audio (Perform) |cxx
+    type audio
+  51 Audio |tbc
+    type audio
+  52 Audio (Perform) |giw
+    type audio
+  53 Audio |tbd
+    type audio
+  54 matriarch |tbe
+    type audio
+  55 matriarch (Perform) |cih
+    type audio
+  56 sub37 |tbf
+    type audio
+  57 sub37 (Perform) |qkb
+    type audio
+  58 38-Surge |tbg
+    type midi
+  59 38-Surge (Perform) |gdr
+    type midi
+  60 Audio |tbh
+    type audio
+  61 Audio (Perform) |qdc
+    type audio
+  62 Audio |tbi
+    type audio
+  63 Audio (Perform) |gfx
+    type audio
+  64 Audio |tbj
+    type audio
+  65 Audio |tbk
     type audio
 
 sec song
@@ -448,23 +494,35 @@ sec song
       lp 288:0 320:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 304:0 12s
-    c 2353:0 148:0 |zaeu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
-    c 2501:0 4:0 |zaev
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
-    c 2505:0 561:0 |zaew
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-    c 3509:0 561:0 |zaex
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0 12s
-    c 4070:0 561:0 |zaey
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-    c 4663:0 561:0 |zaez
-      lp 288:0 320:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-  trk 9 Pad |tag
+  trk 9 Pad (Perform) |ayt
+      lane 4
+        c 0:0 148:0 |zaeu
+          lp 0:0 148:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
+      lane 5
+        c 0:0 4:0 |zaev
+          lp 0:0 4:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
+      lane 6
+        c 0:0 561:0 |zaew
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      lane 8
+        c 0:0 561:0 |zaex
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 192:0 12s
+      lane 9
+        c 0:0 561:0 |zaey
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 192:0
+      lane 11
+        c 0:0 32:0 |zaez
+          lp 288:0 320:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 288:0 12s
+  trk 10 Pad |tag
     c 0:0 8:0 |zafa
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
@@ -553,24 +611,35 @@ sec song
       lp 384:0 416:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 400:0 7s
-    c 2353:0 148:0 |zagd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
-    c 2501:0 4:0 |zage
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
-    c 2505:0 561:0 |zagf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-    c 3509:0 561:0 |zagg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0 12s
-    c 4070:0 561:0 |zagh
-      lp 192:0 208:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0 7s
-    c 4663:0 561:0 |zagi
-      lp 192:0 208:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0 7s
-  trk 10 Pad |tah
+  trk 11 Pad (Perform) |wca
+      lane 4
+        c 0:0 148:0 |zagd
+          lp 0:0 148:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
+      lane 5
+        c 0:0 4:0 |zage
+          lp 0:0 4:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
+      lane 6
+        c 0:0 561:0 |zagf
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      lane 8
+        c 0:0 561:0 |zagg
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 192:0 12s
+      lane 9
+        c 0:0 16:0 |zagh
+          lp 192:0 208:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 192:0 7s
+      lane 11
+        c 0:0 16:0 |zagi
+          lp 192:0 208:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 192:0 7s
+  trk 12 Pad |tah
     c 0:0 8:0 |zagj
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
@@ -659,23 +728,35 @@ sec song
       lp 0:0 561:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 2353:0 148:0 |zahm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
-    c 2501:0 4:0 |zahn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
-    c 2505:0 561:0 |zaho
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-    c 3509:0 561:0 |zahp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-    c 4070:0 561:0 |zahq
-      lp 288:0 320:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 4663:0 561:0 |zahr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-  trk 11 11-Kaiser Permanente San Francisco Medical Center |tai
+  trk 13 Pad (Perform) |dfy
+      lane 4
+        c 0:0 148:0 |zahm
+          lp 0:0 148:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0001 [2023-05-16 205215].aif'
+      lane 5
+        c 0:0 4:0 |zahn
+          lp 0:0 4:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif'
+      lane 6
+        c 0:0 561:0 |zaho
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      lane 8
+        c 0:0 561:0 |zahp
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 192:0
+      lane 9
+        c 0:0 32:0 |zahq
+          lp 288:0 320:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 288:0 12s
+      lane 11
+        c 0:0 561:0 |zahr
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+          o 192:0
+  trk 14 11-Kaiser Permanente San Francisco Medical Center |tai
     c 0:0 8:0 |zahs
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
@@ -806,7 +887,7 @@ sec song
       p _hd _x q _w1250 _hd _xxd
         v 92
         n C5
-  trk 13 sidechain |taj
+  trk 16 sidechain |taj
     c 0:0 96:0 |zais
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w95 _xxd
@@ -862,12 +943,14 @@ sec song
       p x _xxd x _xxd x _xxd x _w1251 _xxd
         v 100
         n C4
-    c 2505:0 561:0 |zajd
-      lp 0:0 1:0
-      p x _xxd x _xxd x _xxd x _w560 _xxd
-        v 100
-        n C4
-  trk 14 kick |tak
+  trk 17 sidechain (Perform) |juc
+      lane 6
+        c 0:0 1:0 |zajd
+          lp 0:0 1:0
+          p x _xxd x _xxd x _xxd x _xxd
+            v 100
+            n C4
+  trk 18 kick |tak
     c 0:0 8:0 |zaje
       lp 0:0 1:0
       sw xx 0.0664
@@ -1008,23 +1091,27 @@ sec song
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 2505:0 561:0 |zajy
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w560 _xxd
-        v 100 100 41 100 25 100
-        n E4
-        t . . 0:1 . . .
-    c 3066:0 443:0 |zajz
-      lp 0:0 1:0
-      sw xx 0.0664
-    c 4070:0 561:0 |zaka
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _xxd x _xxd x _w560 _xxd
-        v 87
-        n E4
-  trk 15 kick |tal
+  trk 19 kick (Perform) |qxk
+      lane 6
+        c 0:0 1:0 |zajy
+          lp 0:0 1:0
+          sw xx 0.0664
+          p x _xxd x _x s _x _s x x _xx x _xxd
+            v 100 100 41 100 25 100
+            n E4
+            t . . 0:1 . . .
+      lane 7
+        c 0:0 1:0 |zajz
+          lp 0:0 1:0
+          sw xx 0.0664
+      lane 9
+        c 0:0 1:0 |zaka
+          lp 0:0 1:0
+          sw xx 0.0664
+          p x _xxd x _xxd x _xxd x _xxd
+            v 87
+            n E4
+  trk 20 kick |tal
     c 0:0 8:0 |zakb
       lp 0:0 1:0
       sw xx 0.0664
@@ -1213,23 +1300,27 @@ sec song
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 2505:0 561:0 |zale
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w560 _xxd
-        v 100 100 41 100 25 100
-        n E4
-        t . . 0:1 . . .
-    c 3066:0 443:0 |zalf
-      lp 0:0 1:0
-      sw xx 0.0664
-    c 4070:0 561:0 |zalg
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _xxd x _xxd x _w560 _xxd
-        v 87
-        n E4
-  trk 16 16-KORG MS-20 V |tam
+  trk 21 kick (Perform) |krk
+      lane 6
+        c 0:0 1:0 |zale
+          lp 0:0 1:0
+          sw xx 0.0664
+          p x _xxd x _x s _x _s x x _xx x _xxd
+            v 100 100 41 100 25 100
+            n E4
+            t . . 0:1 . . .
+      lane 7
+        c 0:0 1:0 |zalf
+          lp 0:0 1:0
+          sw xx 0.0664
+      lane 9
+        c 0:0 1:0 |zalg
+          lp 0:0 1:0
+          sw xx 0.0664
+          p x _xxd x _xxd x _xxd x _xxd
+            v 87
+            n E4
+  trk 22 16-KORG MS-20 V |tam
     c 216:0 14:161 |zalh
       p _w _h _s xx~s xx~s _w _h _xx _s xx _s _s xx _s _s h~x _w _x _s x~s _x _s xx _s _s qd~s _w8 _xx _s _s
         v 92 71 66 56 47 73 66 73
@@ -1375,7 +1466,7 @@ sec song
         n F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 D2 E2 A2 E2 F2 A2 D2 F2 A2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2 F2 D2 F2 A2 E2 A2 E2 D2 F2 A2 E2 F2 A2 E2 A2 E2 A2 E2 E2 A2 E2 F2 D2 F2 D2
         t 1:2 -1:0 1:7 1:9 1:7 -2:4 -2:9 -1:4 1:6 1:5 -2:4 2:5 -3:1 1:2 2:12 2:7 2:8 -1:1 -2:1 -2:3 2:8 -2:9 -2:8 1:1 -2:5 0:7 2:11 -2:7 2:7 1:8 0:6 1:6 -1:5 -3:-3 2:10 1:1 0:5 1:5 0:9 0:4 . -3:0 0:1 2:10 -2:1 1:10 1:7 2:9 -2:5 -2:7 0:6 1:0 -2:3 -3:-2 0:2 0:5 -2:7 0:1 -2:6
     c 256:0 1:230 |zamb
-  trk 17 piano |tan
+  trk 23 piano |tan
     c 31:0 1:0 |zamc
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:12
@@ -1490,21 +1581,33 @@ sec song
       o 62:12
     c 1465:372 561:0 |zann
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
-    c 2353:0 148:0 |zano
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0001 [2023-05-16 205215].aif'
-    c 2501:0 4:0 |zanp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0002 [2023-05-16 205222].aif'
-    c 2505:0 561:0 |zanq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
-    c 3066:0 443:0 |zanr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0005 [2023-05-16 213636].aif'
-    c 4070:0 561:0 |zans
-      lp 0:0 500:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0007 [2023-05-16 220138].aif'
-    c 4631:0 32:0 |zant
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-  trk 18 bass |tao
+  trk 24 piano (Perform) |wvb
+      lane 4
+        c 0:0 148:0 |zano
+          lp 0:0 148:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0001 [2023-05-16 205215].aif'
+      lane 5
+        c 0:0 4:0 |zanp
+          lp 0:0 4:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0002 [2023-05-16 205222].aif'
+      lane 6
+        c 0:0 561:0 |zanq
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      lane 7
+        c 0:0 443:0 |zanr
+          lp 0:0 443:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0005 [2023-05-16 213636].aif'
+      lane 9
+        c 0:0 500:0 |zans
+          lp 0:0 500:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0007 [2023-05-16 220138].aif'
+      lane 10
+        c 0:0 32:0 |zant
+          lp 61:0 93:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+          o 62:12
+  trk 25 bass |tao
     c 31:0 1:0 |zanu
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
       o 61:12
@@ -1619,21 +1722,33 @@ sec song
       o 62:12
     c 1465:372 561:0 |zapf
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
-    c 2353:0 148:0 |zapg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0001 [2023-05-16 205215].aif'
-    c 2501:0 4:0 |zaph
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0002 [2023-05-16 205222].aif'
-    c 2505:0 561:0 |zapi
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
-    c 3066:0 443:0 |zapj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0005 [2023-05-16 213636].aif'
-    c 4070:0 561:0 |zapk
-      lp 0:0 500:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0007 [2023-05-16 220138].aif'
-    c 4631:0 32:0 |zapl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-  trk 19 snare |tap
+  trk 26 bass (Perform) |urh
+      lane 4
+        c 0:0 148:0 |zapg
+          lp 0:0 148:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0001 [2023-05-16 205215].aif'
+      lane 5
+        c 0:0 4:0 |zaph
+          lp 0:0 4:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0002 [2023-05-16 205222].aif'
+      lane 6
+        c 0:0 561:0 |zapi
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      lane 7
+        c 0:0 443:0 |zapj
+          lp 0:0 443:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0005 [2023-05-16 213636].aif'
+      lane 9
+        c 0:0 500:0 |zapk
+          lp 0:0 500:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0007 [2023-05-16 220138].aif'
+      lane 10
+        c 0:0 32:0 |zapl
+          lp 61:0 93:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+          o 62:12
+  trk 27 snare |tap
     c 64:0 32:0 |zapm
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
@@ -1665,10 +1780,12 @@ sec song
       lp 0:0 54:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
       o 40:0
-    c 2505:0 561:0 |zapx
-      lp 0:0 54:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
-  trk 21 matriarch -m |taq
+  trk 28 snare (Perform) |scn
+      lane 6
+        c 0:0 54:0 |zapx
+          lp 0:0 54:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+  trk 30 matriarch -m |taq
     c 208:0 5:253 |zapy
     c 0:0 8:0 |zapz
     c 8:0 8:0 |zaqa
@@ -1676,7 +1793,7 @@ sec song
     c 24:0 8:0 |zaqc
     c 32:0 2:213 |zaqd
     c 160:0 0:203 |zaqe
-  trk 22 juno -m |tar
+  trk 31 juno -m |tar
     c 208:0 5:253 |zaqf
     c 0:0 8:0 |zaqg
     c 8:0 8:0 |zaqh
@@ -1684,7 +1801,7 @@ sec song
     c 24:0 8:0 |zaqj
     c 32:0 2:213 |zaqk
     c 160:0 0:203 |zaql
-  trk 23 sub37 -m |tas
+  trk 32 sub37 -m |tas
     c 40:0 38:0 |zaqm
       lp 0:0 1:0
       p x x x x x x x x x x x x x x x x _w37
@@ -1710,11 +1827,6 @@ sec song
       p x x x x x x x x x x x x x x x x _w15
         v 100
         n A3
-    c 2505:0 561:0 |zaqr
-      lp 0:0 1:0
-      p x x x x x x x x x x x x x x x x _w560
-        v 100
-        n A3
     c 208:0 5:253 |zaqs
     c 0:0 8:0 |zaqt
     c 8:0 8:0 |zaqu
@@ -1722,7 +1834,14 @@ sec song
     c 24:0 8:0 |zaqw
     c 32:0 2:213 |zaqx
     c 160:0 0:203 |zaqy
-  trk 24 polybrute -m |tat
+  trk 33 sub37 -m (Perform) |dhn
+      lane 6
+        c 0:0 1:0 |zaqr
+          lp 0:0 1:0
+          p x x x x x x x x x x x x x x x x
+            v 100
+            n A3
+  trk 34 polybrute -m |tat
     c 40:0 38:0 |zaqz
       p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w11 _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _hd _x _s _s
         v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28
@@ -1778,17 +1897,6 @@ sec song
         v 59 10 24 34 31 46 36 63
         n A4 A4 A#4 G4 G4 G4 D4 F3
         t -1:2 1:10 0:1 -3:3 0:8 -1:7 1:2 2:9
-    c 2353:0 148:0 |zarg
-      lp 0:0 8:0
-    c 2505:0 561:0 |zarh
-      p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w11 _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _w54 _hd _x _s w _w7 _h _x q~x~s _hd _xxd _s w8~h~xx~s _w450 _h
-        v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28 9 38 59
-        n F4 F4 F4 F4 G4 G4 G4 G4 A4 A#4 A4 G4 G4 A4 B4 B4 A4 B4 F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3 F4 F4 A3
-        t 0:9 . -2:4 -1:-1 2:12 -2:7 1:2 -2:6 -1:6 -3:-2 0:10 0:5 1:11 -1:8 0:10 . -1:6 -1:10 1:7 -1:6 -2:2 -1:3 -3:-1 -3:-3 0:8 -3:4 1:10 . -3:2 -2:9 -1:4 -3:-2 0:7 0:2 -3:3 2:12
-      p _w4 _h _xx _s q _hd _s _s xxd~s _w17 _xxd _s _s xxd~s _h _xx _s _s xx~s _q q~s _w6 _h _xx _s xx _xxd _s xx _ww _qd _x _s _s xx _w66 _q _x _s qd~s _w3 _h _xx _s q~x~s _w455 _hd _x _s
-        v 59 10 24 34 31 46 36 63 17 51
-        n A4 A4 A#4 G4 G4 G4 D4 F3 F5 A4
-        t -1:2 1:10 0:1 -3:3 0:8 -1:7 1:2 2:9 1:6 2:4
     c 208:0 5:253 |zari
     c 296:145 15:239 |zarj
       p _hd _x _s _s xx _w _qd x _s s _s _s s _x s _x s _x s _w8 _s x _x _s _s s _x _s s _q _s _s x _x _s _s x _q _s x _x _s _s xx _x _s xx _x _s _s xx~s _x _s _s xx _xx _s x~s _xx _s x _xxd x~s _xx xx _xx _s xx _xx _s xx _x _s _s xx _xx xx _xx xx _xx x~s _xx _s _s
@@ -1838,7 +1946,22 @@ sec song
         n F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 D2 E2 A2 E2 F2 A2 D2 F2 A2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2 F2 D2 F2 A2 E2 A2 E2 D2 F2 A2 E2 F2 A2 E2 A2 E2 A2 E2 E2 A2 E2 F2 D2 F2 D2
         t 0:2 -2:-1 1:6 0:9 0:6 -3:4 -2:9 -2:4 1:6 1:5 -3:4 2:5 -3:1 1:2 2:12 2:6 1:7 -1:1 -3:1 -3:2 1:7 -3:-3 -2:8 0:1 -2:5 -1:7 2:11 -2:6 1:7 1:8 0:6 1:6 -2:4 -3:-3 2:9 1:1 -1:5 1:4 0:9 0:4 -1:0 -3:-1 -1:1 1:9 -2:1 1:10 0:6 2:8 -2:4 -2:6 0:5 1:-1 -2:3 -3:-3 -1:1 0:5 -2:7 0:1 -2:0
     c 256:0 2:182 |zaru
-  trk 25 piano -m |tau
+  trk 35 polybrute -m (Perform) |bef
+      lane 4
+        c 0:0 8:0 |zarg
+          lp 0:0 8:0
+      lane 6
+        c 0:0 561:0 |zarh
+          lp 0:0 561:0
+          p _ww _hd _s xx _x _s h~xx~s _hd _s _s q _xxd q~x _x qd~x~s _q _x _s hd~x~s _hd _s h~s _xxd qd~s _x xxd~s _x q _s _s x~s _q _x xx~s _x _s x~s _x _s _s xx _s xx~s _qd _s _s xx _s x~s _s xxd~s _w11 _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _w54 _hd _x _s w _w7 _h _x q~x~s _hd _xxd _s w8~h~xx~s _w450 _h
+            v 32 32 29 38 10 5 8 4 32 24 10 29 24 19 36 23 16 20 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28 9 38 59
+            n F4 F4 F4 F4 G4 G4 G4 G4 A4 A#4 A4 G4 G4 A4 B4 B4 A4 B4 F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3 F4 F4 A3
+            t 0:9 . -2:4 -1:-1 2:12 -2:7 1:2 -2:6 -1:6 -3:-2 0:10 0:5 1:11 -1:8 0:10 . -1:6 -1:10 1:7 -1:6 -2:2 -1:3 -3:-1 -3:-3 0:8 -3:4 1:10 . -3:2 -2:9 -1:4 -3:-2 0:7 0:2 -3:3 2:12
+          p _w4 _h _xx _s q _hd _s _s xxd~s _w17 _xxd _s _s xxd~s _h _xx _s _s xx~s _q q~s _w6 _h _xx _s xx _xxd _s xx _ww _qd _x _s _s xx _w66 _q _x _s qd~s _w3 _h _xx _s q~x~s _w455 _hd _x _s
+            v 59 10 24 34 31 46 36 63 17 51
+            n A4 A4 A#4 G4 G4 G4 D4 F3 F5 A4
+            t -1:2 1:10 0:1 -3:3 0:8 -1:7 1:2 2:9 1:6 2:4
+  trk 36 piano -m |tau
     c 208:0 5:253 |zarv
     c 0:0 8:0 |zarw
     c 8:0 8:0 |zarx
@@ -1846,7 +1969,7 @@ sec song
     c 24:0 8:0 |zarz
     c 32:0 2:213 |zasa
     c 160:0 0:203 |zasb
-  trk 26 juno -e |tav
+  trk 37 juno -e |tav
     c 208:0 5:253 |zasc
     c 0:0 8:0 |zasd
     c 8:0 8:0 |zase
@@ -1854,7 +1977,7 @@ sec song
     c 24:0 8:0 |zasg
     c 32:0 2:213 |zash
     c 160:0 0:203 |zasi
-  trk 27 heartbeat |taw
+  trk 38 heartbeat |taw
     c 0:0 8:0 |zasj
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 8:0 8:0 |zask
@@ -1906,10 +2029,12 @@ sec song
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 2505:0 561:0 |zatb
-      lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-  trk 28 heartbeat |tax
+  trk 39 heartbeat (Perform) |eca
+      lane 6
+        c 0:0 16:0 |zatb
+          lp 0:0 16:0
+          '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+  trk 40 heartbeat |tax
     c 0:0 8:0 |zatc
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 8:0 8:0 |zatd
@@ -1961,10 +2086,12 @@ sec song
       lp 0:0 16:0
       '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 2505:0 561:0 |zatu
-      lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
-  trk 29 29-Skaka |tay
+  trk 41 heartbeat (Perform) |cfc
+      lane 6
+        c 0:0 16:0 |zatu
+          lp 0:0 16:0
+          '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+  trk 42 29-Skaka |tay
     c 32:0 64:0 |zatv
       lp 0:0 1:0
       p w _w63
@@ -2097,18 +2224,20 @@ sec song
         .
         v 100
         n B4
-    c 2505:0 561:0 |zauh
-      lp 0:0 1:0
-      p w _w560
-        v 100
-        n C4
-        .
-        v 100
-        n F4
-        .
-        v 100
-        n B4
-  trk 31 Audio |taz
+  trk 43 29-Skaka (Perform) |vvn
+      lane 6
+        c 0:0 1:0 |zauh
+          lp 0:0 1:0
+          p w
+            v 100
+            n C4
+            .
+            v 100
+            n F4
+            .
+            v 100
+            n B4
+  trk 45 Audio |taz
     c 40:0 56:0 |zaui
       lp 0:0 48:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
@@ -2147,16 +2276,24 @@ sec song
       lp 0:0 48:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
       o 40:0
-    c 2272:0 8:0 |zauu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 202632].aif'
-    c 2280:0 48:0 |zauv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Moonrock [2023-04-26 202700].wav'
-    c 2328:0 24:0 |zauw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Riff Remade [2023-04-26 202659].wav'
-    c 2505:0 561:0 |zaux
-      lp 0:0 48:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
-  trk 32 Audio |tba
+  trk 46 Audio (Perform) |spk
+      lane 0
+        c 0:0 8:0 |zauu
+          lp 0:0 8:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 202632].aif'
+      lane 1
+        c 0:0 48:0 |zauv
+          lp 0:0 48:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Moonrock [2023-04-26 202700].wav'
+      lane 2
+        c 0:0 24:0 |zauw
+          lp 0:0 24:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Riff Remade [2023-04-26 202659].wav'
+      lane 6
+        c 0:0 48:0 |zaux
+          lp 0:0 48:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+  trk 47 Audio |tba
     c 32:0 64:0 |zauy
       lp 0:0 32:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
@@ -2197,10 +2334,12 @@ sec song
       lp 0:0 32:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
-    c 2505:0 561:0 |zavk
-      lp 0:0 32:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
-  trk 33 Audio |tbb
+  trk 48 Audio (Perform) |tyv
+      lane 6
+        c 0:0 32:0 |zavk
+          lp 0:0 32:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+  trk 49 Audio |tbb
     c 40:0 56:0 |zavl
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 16:0
@@ -2238,10 +2377,12 @@ sec song
       lp 0:0 161:32
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 40:0
-    c 2505:0 561:0 |zavx
-      lp 0:0 161:32
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
-  trk 34 Audio |tbc
+  trk 50 Audio (Perform) |cxx
+      lane 6
+        c 0:0 161:32 |zavx
+          lp 0:0 161:32
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+  trk 51 Audio |tbc
     c 32:0 64:0 |zavy
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
@@ -2283,10 +2424,12 @@ sec song
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 2505:0 561:0 |zawk
-      lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
-  trk 36 matriarch |tbe
+  trk 52 Audio (Perform) |giw
+      lane 6
+        c 0:0 16:0 |zawk
+          lp 0:0 16:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+  trk 54 matriarch |tbe
     c 0:0 8:0 |zawl
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
     c 8:0 8:0 |zawm
@@ -2336,12 +2479,6 @@ sec song
       lp 0:0 561:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       o 40:0
-    c 2353:0 148:0 |zaxd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0004 [2023-05-16 205216].aif'
-    c 2501:0 4:0 |zaxe
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0005 [2023-05-16 205222].aif'
-    c 2505:0 561:0 |zaxf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
       lane 0
         c 208:0 5:253 |zaxg
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 005750].aif'
@@ -2359,7 +2496,20 @@ sec song
           o 8:0
         c 160:0 0:203 |zaxm
           '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0002 [2021-09-18 010314].aif'
-  trk 37 sub37 |tbf
+  trk 55 matriarch (Perform) |cih
+      lane 4
+        c 0:0 148:0 |zaxd
+          lp 0:0 148:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0004 [2023-05-16 205216].aif'
+      lane 5
+        c 0:0 4:0 |zaxe
+          lp 0:0 4:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0005 [2023-05-16 205222].aif'
+      lane 6
+        c 0:0 561:0 |zaxf
+          lp 0:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+  trk 56 sub37 |tbf
     c 0:0 8:0 |zaxn
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
@@ -2415,15 +2565,21 @@ sec song
       lp 208:0 561:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
       o 248:0
-    c 2353:0 148:0 |zayf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0001 [2023-05-16 205216].aif'
-    c 2501:0 4:0 |zayg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0002 [2023-05-16 205222].aif'
-    c 2505:0 561:0 |zayh
-      lp 208:0 561:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
-      o 208:0
-  trk 38 38-Surge |tbg
+  trk 57 sub37 (Perform) |qkb
+      lane 4
+        c 0:0 148:0 |zayf
+          lp 0:0 148:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0001 [2023-05-16 205216].aif'
+      lane 5
+        c 0:0 4:0 |zayg
+          lp 0:0 4:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0002 [2023-05-16 205222].aif'
+      lane 6
+        c 0:0 353:0 |zayh
+          lp 208:0 561:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+          o 208:0
+  trk 58 38-Surge |tbg
     c 32:0 64:0 |zayi
       lp 0:0 8:0
       p w8 _w56
@@ -2472,11 +2628,14 @@ sec song
       p w8 _w40
         v 100
         n A2
-    c 2352:0 1:0 |zays
-      p w
-        v 100
-        n A2
-  trk 39 Audio |tbh
+  trk 59 38-Surge (Perform) |gdr
+      lane 3
+        c 0:0 1:0 |zays
+          lp 0:0 1:0
+          p w
+            v 100
+            n A2
+  trk 60 Audio |tbh
     c 64:0 32:0 |zayt
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
@@ -2494,9 +2653,12 @@ sec song
     c 328:0 16:0 |zayy
       lp 0:0 8:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
-    c 2272:0 8:0 |zayz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
-  trk 40 Audio |tbi
+  trk 61 Audio (Perform) |qdc
+      lane 0
+        c 0:0 8:0 |zayz
+          lp 0:0 8:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
+  trk 62 Audio |tbi
     c 48:0 24:0 |zaza
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
@@ -2529,11 +2691,13 @@ sec song
       lp 0:0 2:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 2272:0 8:0 |zazi
-      lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
-      g 3.12
-  trk 41 Audio |tbj
+  trk 63 Audio (Perform) |gfx
+      lane 0
+        c 0:0 2:0 |zazi
+          lp 0:0 2:0
+          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+          g 3.12
+  trk 64 Audio |tbj
     c 68:0 27:336 |zazj
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
@@ -2565,7 +2729,7 @@ sec song
     c 400:0 8:0 |zazq
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
       g 0.16
-  trk 42 Audio |tbk
+  trk 65 Audio |tbk
     c 0:0 96:0 |zazr
       lp 0:0 16:0
       '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'

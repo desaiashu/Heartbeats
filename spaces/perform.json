@@ -1,5 +1,321 @@
 {
-  "lanes": [],
-  "concepts": [],
-  "slots": {}
+  "lanes": [
+    {
+      "laneId": "pad-1",
+      "name": "Pad",
+      "kind": "audio",
+      "paletteSlot": 0,
+      "trackId": "ayt"
+    },
+    {
+      "laneId": "pad-2",
+      "name": "Pad",
+      "kind": "audio",
+      "paletteSlot": 1,
+      "trackId": "wca"
+    },
+    {
+      "laneId": "pad-3",
+      "name": "Pad",
+      "kind": "audio",
+      "paletteSlot": 2,
+      "trackId": "dfy"
+    },
+    {
+      "laneId": "sidechain-4",
+      "name": "sidechain",
+      "kind": "midi",
+      "paletteSlot": 3,
+      "trackId": "juc"
+    },
+    {
+      "laneId": "kick-5",
+      "name": "kick",
+      "kind": "midi",
+      "paletteSlot": 4,
+      "trackId": "qxk"
+    },
+    {
+      "laneId": "kick-6",
+      "name": "kick",
+      "kind": "midi",
+      "paletteSlot": 5,
+      "trackId": "krk"
+    },
+    {
+      "laneId": "piano-7",
+      "name": "piano",
+      "kind": "audio",
+      "paletteSlot": 6,
+      "trackId": "wvb"
+    },
+    {
+      "laneId": "bass-8",
+      "name": "bass",
+      "kind": "audio",
+      "paletteSlot": 7,
+      "trackId": "urh"
+    },
+    {
+      "laneId": "snare-9",
+      "name": "snare",
+      "kind": "audio",
+      "paletteSlot": 8,
+      "trackId": "scn"
+    },
+    {
+      "laneId": "sub37-m-10",
+      "name": "sub37 -m",
+      "kind": "midi",
+      "paletteSlot": 9,
+      "trackId": "dhn"
+    },
+    {
+      "laneId": "polybrute-m-11",
+      "name": "polybrute -m",
+      "kind": "midi",
+      "paletteSlot": 10,
+      "trackId": "bef"
+    },
+    {
+      "laneId": "heartbeat-12",
+      "name": "heartbeat",
+      "kind": "audio",
+      "paletteSlot": 11,
+      "trackId": "eca"
+    },
+    {
+      "laneId": "heartbeat-13",
+      "name": "heartbeat",
+      "kind": "audio",
+      "paletteSlot": 12,
+      "trackId": "cfc"
+    },
+    {
+      "laneId": "29-skaka-14",
+      "name": "29-Skaka",
+      "kind": "midi",
+      "paletteSlot": 13,
+      "trackId": "vvn"
+    },
+    {
+      "laneId": "audio-15",
+      "name": "Audio",
+      "kind": "audio",
+      "paletteSlot": 14,
+      "trackId": "spk"
+    },
+    {
+      "laneId": "audio-16",
+      "name": "Audio",
+      "kind": "audio",
+      "paletteSlot": 15,
+      "trackId": "tyv"
+    },
+    {
+      "laneId": "audio-17",
+      "name": "Audio",
+      "kind": "audio",
+      "paletteSlot": 16,
+      "trackId": "cxx"
+    },
+    {
+      "laneId": "audio-18",
+      "name": "Audio",
+      "kind": "audio",
+      "paletteSlot": 17,
+      "trackId": "giw"
+    },
+    {
+      "laneId": "matriarch-19",
+      "name": "matriarch",
+      "kind": "audio",
+      "paletteSlot": 18,
+      "trackId": "cih"
+    },
+    {
+      "laneId": "sub37-20",
+      "name": "sub37",
+      "kind": "audio",
+      "paletteSlot": 19,
+      "trackId": "qkb"
+    },
+    {
+      "laneId": "38-surge-21",
+      "name": "38-Surge",
+      "kind": "midi",
+      "paletteSlot": 20,
+      "trackId": "gdr"
+    },
+    {
+      "laneId": "audio-22",
+      "name": "Audio",
+      "kind": "audio",
+      "paletteSlot": 21,
+      "trackId": "qdc"
+    },
+    {
+      "laneId": "audio-23",
+      "name": "Audio",
+      "kind": "audio",
+      "paletteSlot": 22,
+      "trackId": "gfx"
+    }
+  ],
+  "concepts": [
+    {
+      "conceptId": "session",
+      "name": "Heartbeats arr 4 session",
+      "parts": [
+        {
+          "partId": "s1",
+          "label": "1",
+          "slotIndex": 0
+        },
+        {
+          "partId": "s2",
+          "label": "2",
+          "slotIndex": 1
+        },
+        {
+          "partId": "s3",
+          "label": "3",
+          "slotIndex": 2
+        },
+        {
+          "partId": "s7",
+          "label": "7",
+          "slotIndex": 3
+        },
+        {
+          "partId": "s19",
+          "label": "19",
+          "slotIndex": 4
+        },
+        {
+          "partId": "s21",
+          "label": "21",
+          "slotIndex": 5
+        },
+        {
+          "partId": "s22",
+          "label": "Recordings",
+          "slotIndex": 6
+        },
+        {
+          "partId": "s26",
+          "label": "26",
+          "slotIndex": 7
+        },
+        {
+          "partId": "s29",
+          "label": "29",
+          "slotIndex": 8
+        },
+        {
+          "partId": "s30",
+          "label": "30",
+          "slotIndex": 9
+        },
+        {
+          "partId": "s35",
+          "label": "35",
+          "slotIndex": 10
+        },
+        {
+          "partId": "s38",
+          "label": "38",
+          "slotIndex": 11
+        }
+      ],
+      "laneIds": [
+        "pad-1",
+        "pad-2",
+        "pad-3",
+        "sidechain-4",
+        "kick-5",
+        "kick-6",
+        "piano-7",
+        "bass-8",
+        "snare-9",
+        "sub37-m-10",
+        "polybrute-m-11",
+        "heartbeat-12",
+        "heartbeat-13",
+        "29-skaka-14",
+        "audio-15",
+        "audio-16",
+        "audio-17",
+        "audio-18",
+        "matriarch-19",
+        "sub37-20",
+        "38-surge-21",
+        "audio-22",
+        "audio-23"
+      ],
+      "mirrorOf": null
+    }
+  ],
+  "slots": {
+    "pad-1/s19": "zaeu",
+    "pad-1/s21": "zaev",
+    "pad-1/s22": "zaew",
+    "pad-1/s29": "zaex",
+    "pad-1/s30": "zaey",
+    "pad-1/s38": "zaez",
+    "pad-2/s19": "zagd",
+    "pad-2/s21": "zage",
+    "pad-2/s22": "zagf",
+    "pad-2/s29": "zagg",
+    "pad-2/s30": "zagh",
+    "pad-2/s38": "zagi",
+    "pad-3/s19": "zahm",
+    "pad-3/s21": "zahn",
+    "pad-3/s22": "zaho",
+    "pad-3/s29": "zahp",
+    "pad-3/s30": "zahq",
+    "pad-3/s38": "zahr",
+    "sidechain-4/s22": "zajd",
+    "kick-5/s22": "zajy",
+    "kick-5/s26": "zajz",
+    "kick-5/s30": "zaka",
+    "kick-6/s22": "zale",
+    "kick-6/s26": "zalf",
+    "kick-6/s30": "zalg",
+    "piano-7/s19": "zano",
+    "piano-7/s21": "zanp",
+    "piano-7/s22": "zanq",
+    "piano-7/s26": "zanr",
+    "piano-7/s30": "zans",
+    "piano-7/s35": "zant",
+    "bass-8/s19": "zapg",
+    "bass-8/s21": "zaph",
+    "bass-8/s22": "zapi",
+    "bass-8/s26": "zapj",
+    "bass-8/s30": "zapk",
+    "bass-8/s35": "zapl",
+    "snare-9/s22": "zapx",
+    "sub37-m-10/s22": "zaqr",
+    "polybrute-m-11/s19": "zarg",
+    "polybrute-m-11/s22": "zarh",
+    "heartbeat-12/s22": "zatb",
+    "heartbeat-13/s22": "zatu",
+    "29-skaka-14/s22": "zauh",
+    "audio-15/s1": "zauu",
+    "audio-15/s2": "zauv",
+    "audio-15/s3": "zauw",
+    "audio-15/s22": "zaux",
+    "audio-16/s22": "zavk",
+    "audio-17/s22": "zavx",
+    "audio-18/s22": "zawk",
+    "matriarch-19/s19": "zaxd",
+    "matriarch-19/s21": "zaxe",
+    "matriarch-19/s22": "zaxf",
+    "sub37-20/s19": "zayf",
+    "sub37-20/s21": "zayg",
+    "sub37-20/s22": "zayh",
+    "38-surge-21/s7": "zays",
+    "audio-22/s1": "zayz",
+    "audio-23/s1": "zazi"
+  }
 }
