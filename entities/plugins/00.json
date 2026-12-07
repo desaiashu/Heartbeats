@@ -162,7 +162,8 @@
     "slot": "channelStrip",
     "enabled": true,
     "state": {
-      "inputGainDb": 8.9
+      "inputGainDb": 8.9,
+      "bassMonoOn": 1.0
     },
     "sidechainSensitivity": 0.6000000238418579
   },
