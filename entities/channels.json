@@ -181,7 +181,7 @@
     "pan": -5.960464477539063e-8,
     "inputGainDb": 0.0,
     "preampModel": "clean",
-    "muted": false,
+    "muted": true,
     "solo": false,
     "spatial": {
       "azimuth": 0.0,
