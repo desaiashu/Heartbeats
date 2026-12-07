@@ -161,7 +161,9 @@
     "typeName": "tivraStrip",
     "slot": "channelStrip",
     "enabled": true,
-    "state": null,
+    "state": {
+      "inputGainDb": 13.200000000000001
+    },
     "sidechainSensitivity": 0.6000000238418579
   },
   "mozm": {
