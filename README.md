@@ -7,7 +7,7 @@ A [Songbird](https://tivra.com) project.
 | Tempo | 120 BPM |
 | Meter | 4/4 |
 | Tracks | 68 |
-| Clips | 675 |
+| Clips | 676 |
 | Plugins | 206 |
 | Automation lanes | 0 |
 
