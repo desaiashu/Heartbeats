@@ -28,7 +28,7 @@
     "previewVolume": 0.7
   },
   "audioDevices": {
-    "audioOutputDevice": "Default",
+    "audioOutputDevice": "ZoomAudioDevice",
     "audioInputDevice": "None",
     "masterOutputPair": 0,
     "aggregateDevices": []
