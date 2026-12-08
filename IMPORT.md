@@ -1,7 +1,7 @@
 # Imported from Ableton
 
-- Source: `/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Heartbeats arr 4.als`
-- Options: none; importer 2; 2026-12-08T15:23:38
+- Source: `Heartbeats arr 4.als`
+- Options: --assets reference; importer 2; 2026-12-08T15:33:58
 
 ## Counts
 
@@ -68,5 +68,9 @@ The plugin's name would load its VST3, where Live's AU state does not restore.
 
 ## Kept from the project before this import
 
-- carried from /tmp/tiv1327-port/carry/Heartbeats: 7 spaces, 1 custom templates, 0 panel notes, 0 palette nodes
+- 7 spaces, 1 custom templates, 0 panel notes, 0 palette nodes
+
+## Assets
+
+- Samples are reference-mode manifest rows: 49 rows (50 new, 0 reused), 2,236,457,364 bytes. Clips and plugin sample keys use the rows' `samples/<name>` paths; the bytes are in the blob cache and, after a resync, on R2.
 

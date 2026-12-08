@@ -8,7 +8,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif",
+      "path": "samples/Cm - Jazz Speaks [2023-04-26 202013].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 15463892,
@@ -41,7 +41,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif",
+      "path": "samples/Cm - Jazz Speaks [2023-04-26 202017].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 1486452,
@@ -90,7 +90,7 @@
     "offsetBeats": 32.00000000000017,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif",
+      "path": "samples/Cm - Romance w_ Memory [2023-04-26 202019].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 4495610,
@@ -123,7 +123,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif",
+      "path": "samples/Cm - Scattered [2023-04-26 202038].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 1536000,
@@ -172,7 +172,7 @@
     "offsetBeats": 31.99999999999997,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif",
+      "path": "samples/Ebm - Intro Ritalin [2023-04-26 202020].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 3351273,
@@ -205,7 +205,7 @@
     "offsetBeats": 31.99999999999993,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif",
+      "path": "samples/Ebm - Intro Ritalin [2023-04-26 202020].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 3351273,
@@ -238,7 +238,7 @@
     "offsetBeats": 1184.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
+      "path": "samples/polybrute 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -804,7 +804,7 @@
     "offsetBeats": 1632.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
+      "path": "samples/polybrute 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -850,7 +850,7 @@
     "offsetBeats": 1600.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
+      "path": "samples/polybrute 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -896,7 +896,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0002 [2023-05-16 205222].aif",
+      "path": "samples/polybrute 0002 [2023-05-16 205222].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 384000,
@@ -946,7 +946,7 @@
     "offsetBeats": 800.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
+      "path": "samples/polybrute 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -991,7 +991,7 @@
     "offsetBeats": 768.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif",
+      "path": "samples/polybrute 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -1038,7 +1038,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "paakwj",
+          "id": "pvjywt",
           "note": 72,
           "velocity": 92,
           "beat": 3.25,
@@ -1075,7 +1075,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "swlpks",
+          "id": "lrmkpl",
           "note": 72,
           "velocity": 92,
           "beat": 3.25,
@@ -1112,7 +1112,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "kvlpcf",
+          "id": "oytdhy",
           "note": 36,
           "velocity": 100,
           "beat": 0.0,
@@ -1120,7 +1120,7 @@
           "channel": 0
         },
         {
-          "id": "yhejyt",
+          "id": "qwuevk",
           "note": 36,
           "velocity": 100,
           "beat": 1.0,
@@ -1128,7 +1128,7 @@
           "channel": 0
         },
         {
-          "id": "hzifxt",
+          "id": "woceqb",
           "note": 36,
           "velocity": 41,
           "beat": 1.5,
@@ -1136,7 +1136,7 @@
           "channel": 0
         },
         {
-          "id": "ipsfmp",
+          "id": "opzlxh",
           "note": 36,
           "velocity": 100,
           "beat": 2.0,
@@ -1144,7 +1144,7 @@
           "channel": 0
         },
         {
-          "id": "ttirpx",
+          "id": "qxljqu",
           "note": 36,
           "velocity": 25,
           "beat": 2.25,
@@ -1152,7 +1152,7 @@
           "channel": 0
         },
         {
-          "id": "toojmh",
+          "id": "hzerdy",
           "note": 36,
           "velocity": 100,
           "beat": 3.0,
@@ -1189,7 +1189,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "bgrnsb",
+          "id": "lkzsxl",
           "note": 64,
           "velocity": 100,
           "beat": 0.0,
@@ -1197,7 +1197,7 @@
           "channel": 0
         },
         {
-          "id": "lgycer",
+          "id": "rcppoi",
           "note": 64,
           "velocity": 100,
           "beat": 1.0,
@@ -1205,7 +1205,7 @@
           "channel": 0
         },
         {
-          "id": "gpnawd",
+          "id": "joyjxp",
           "note": 64,
           "velocity": 41,
           "beat": 1.5,
@@ -1213,7 +1213,7 @@
           "channel": 0
         },
         {
-          "id": "yvvpad",
+          "id": "rdkops",
           "note": 64,
           "velocity": 100,
           "beat": 2.0,
@@ -1221,7 +1221,7 @@
           "channel": 0
         },
         {
-          "id": "cergrc",
+          "id": "occjdz",
           "note": 64,
           "velocity": 25,
           "beat": 2.25,
@@ -1229,7 +1229,7 @@
           "channel": 0
         },
         {
-          "id": "iujckj",
+          "id": "qokdxh",
           "note": 64,
           "velocity": 100,
           "beat": 3.0,
@@ -1266,7 +1266,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "fctthm",
+          "id": "oyehll",
           "note": 64,
           "velocity": 87,
           "beat": 0.0,
@@ -1274,7 +1274,7 @@
           "channel": 0
         },
         {
-          "id": "ibrwsv",
+          "id": "qoxsov",
           "note": 64,
           "velocity": 87,
           "beat": 1.0,
@@ -1282,7 +1282,7 @@
           "channel": 0
         },
         {
-          "id": "hgrebk",
+          "id": "wduizd",
           "note": 64,
           "velocity": 87,
           "beat": 2.0,
@@ -1290,7 +1290,7 @@
           "channel": 0
         },
         {
-          "id": "goidqd",
+          "id": "gmkwdb",
           "note": 64,
           "velocity": 87,
           "beat": 3.0,
@@ -1328,7 +1328,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "zibizl",
+          "id": "lybjas",
           "note": 64,
           "velocity": 100,
           "beat": 0.0,
@@ -1336,7 +1336,7 @@
           "channel": 0
         },
         {
-          "id": "bswlhh",
+          "id": "loeath",
           "note": 64,
           "velocity": 100,
           "beat": 1.0,
@@ -1344,7 +1344,7 @@
           "channel": 0
         },
         {
-          "id": "dexjok",
+          "id": "nujwab",
           "note": 64,
           "velocity": 41,
           "beat": 1.5,
@@ -1352,7 +1352,7 @@
           "channel": 0
         },
         {
-          "id": "zfcoxt",
+          "id": "bkifnk",
           "note": 64,
           "velocity": 100,
           "beat": 2.0,
@@ -1360,7 +1360,7 @@
           "channel": 0
         },
         {
-          "id": "uwmupv",
+          "id": "yifmbx",
           "note": 64,
           "velocity": 25,
           "beat": 2.25,
@@ -1368,7 +1368,7 @@
           "channel": 0
         },
         {
-          "id": "pdgygl",
+          "id": "hlqzyw",
           "note": 64,
           "velocity": 100,
           "beat": 3.0,
@@ -1401,7 +1401,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "arheeh",
+          "id": "gdebpm",
           "note": 36,
           "velocity": 100,
           "beat": 0.0,
@@ -1409,7 +1409,7 @@
           "channel": 0
         },
         {
-          "id": "vrganj",
+          "id": "jjtrng",
           "note": 36,
           "velocity": 100,
           "beat": 1.0,
@@ -1417,7 +1417,7 @@
           "channel": 0
         },
         {
-          "id": "lbtvjj",
+          "id": "fuvoyh",
           "note": 36,
           "velocity": 41,
           "beat": 1.5,
@@ -1425,7 +1425,7 @@
           "channel": 0
         },
         {
-          "id": "aczdof",
+          "id": "nchibm",
           "note": 36,
           "velocity": 100,
           "beat": 2.0,
@@ -1433,7 +1433,7 @@
           "channel": 0
         },
         {
-          "id": "hvxryx",
+          "id": "asckdp",
           "note": 36,
           "velocity": 25,
           "beat": 2.25,
@@ -1441,7 +1441,7 @@
           "channel": 0
         },
         {
-          "id": "xaqrad",
+          "id": "eiwjix",
           "note": 36,
           "velocity": 100,
           "beat": 3.0,
@@ -1478,7 +1478,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "nynudo",
+          "id": "rmwcym",
           "note": 38,
           "velocity": 95,
           "beat": 0.08758325008329848,
@@ -1487,7 +1487,7 @@
           "releaseVelocity": 48
         },
         {
-          "id": "agqens",
+          "id": "aolrbx",
           "note": 45,
           "velocity": 100,
           "beat": 16.133000072843856,
@@ -1496,7 +1496,7 @@
           "releaseVelocity": 75
         },
         {
-          "id": "sscrqw",
+          "id": "ystvpx",
           "note": 41,
           "velocity": 119,
           "beat": 24.090333364552066,
@@ -1505,7 +1505,7 @@
           "releaseVelocity": 75
         },
         {
-          "id": "zmmzsq",
+          "id": "fwgqne",
           "note": 40,
           "velocity": 117,
           "beat": 28.064916593822886,
@@ -1514,7 +1514,7 @@
           "releaseVelocity": 71
         },
         {
-          "id": "dsxufq",
+          "id": "qxppie",
           "note": 38,
           "velocity": 90,
           "beat": 32.09137503121883,
@@ -1545,7 +1545,7 @@
     "offsetBeats": 510.125,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif",
+      "path": "samples/piano 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -1590,7 +1590,7 @@
     "offsetBeats": 248.125,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif",
+      "path": "samples/piano 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -1643,7 +1643,7 @@
     "offsetBeats": 745.125,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif",
+      "path": "samples/piano 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -1688,7 +1688,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0005 [2023-05-16 213636].aif",
+      "path": "samples/piano 0005 [2023-05-16 213636].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 42575360,
@@ -1738,7 +1738,7 @@
     "offsetBeats": 244.125,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif",
+      "path": "samples/piano 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -1783,7 +1783,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif",
+      "path": "samples/drums 0001 [2023-05-16 211417].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 5184000,
@@ -1924,7 +1924,7 @@
     "offsetBeats": 32.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav",
+      "path": "samples/Kaiser Permanente San Francisco Medical Center.wav",
       "sampleRate": 48000.0,
       "channels": 1,
       "lengthSamples": 1519552,
@@ -2589,7 +2589,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav",
+      "path": "samples/Kaiser Permanente San Francisco Medical Center.wav",
       "sampleRate": 48000.0,
       "channels": 1,
       "lengthSamples": 1519552,
@@ -3258,7 +3258,7 @@
     "offsetBeats": 32.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav",
+      "path": "samples/Am - Moonrock [2023-04-26 202700].wav",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 4608000,
@@ -3303,7 +3303,7 @@
     "offsetBeats": 32.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif",
+      "path": "samples/Cm - Fire Inside [2023-04-26 202046].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 3072000,
@@ -3352,7 +3352,7 @@
     "offsetBeats": 32.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif",
+      "path": "samples/Cm - Jazz Speaks [2023-04-26 202017].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 1486452,
@@ -3401,7 +3401,7 @@
     "offsetBeats": 32.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif",
+      "path": "samples/Cm - Jazz Speaks [2023-04-26 202017].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 1486452,
@@ -3450,7 +3450,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif",
+      "path": "samples/matriarch 0006 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 53856000,
@@ -3495,7 +3495,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif",
+      "path": "samples/Matriarch 0001 [2021-09-18 010252].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 1013248,
@@ -3541,7 +3541,7 @@
     "offsetBeats": 832.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif",
+      "path": "samples/sub37 0003 [2023-05-16 205718].aif",
       "sampleRate": 48000.0,
       "channels": 1,
       "lengthSamples": 53856000,
@@ -3588,7 +3588,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "henpdq",
+          "id": "vklihc",
           "note": 45,
           "velocity": 100,
           "beat": 0.0,
@@ -3623,7 +3623,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif",
+      "path": "samples/Am - Drone Driving [2023-04-26 200909].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 768000,
@@ -3692,7 +3692,7 @@
     "offsetBeats": 0.0,
     "source": {
       "type": "Audio",
-      "path": "/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif",
+      "path": "samples/Cm - Jazz Speaks [2023-04-26 200911].aif",
       "sampleRate": 48000.0,
       "channels": 2,
       "lengthSamples": 1486453,

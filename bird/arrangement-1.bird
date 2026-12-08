@@ -4,12 +4,12 @@ sig
   scale C chromatic
 
 arr
-  song 2268 |xym
+  song 2268 |sfd
 
 tracks
-  1 Atmosphere |ype
+  1 Atmosphere |cva
     type midi
-  2 2-Group |efz
+  2 2-Group |nsz
     type midi
   3 Audio |taa
     type audio
@@ -29,7 +29,7 @@ tracks
     type audio
   11 11-Kaiser Permanente San Francisco Medical Center |tai
     type midi
-  12 12-Group |ezf
+  12 12-Group |qex
     type midi
   13 sidechain |taj
     type midi
@@ -45,7 +45,7 @@ tracks
     type audio
   19 snare |tap
     type audio
-  20 midi |bpk
+  20 midi |wha
     type midi
   21 matriarch -m |taq
     type midi
@@ -65,7 +65,7 @@ tracks
     type audio
   29 29-Skaka |tay
     type midi
-  30 30-Group |qua
+  30 30-Group |zaz
     type midi
   31 Audio |taz
     type audio
@@ -95,536 +95,536 @@ tracks
 sec song
   trk 3 Audio |taa
     c 0:0 8:0 |zaaa
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
     c 8:0 8:0 |zaab
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
     c 16:0 8:0 |zaac
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
     c 24:0 8:0 |zaad
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
     c 32:0 64:0 |zaae
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 8:0
     c 96:0 16:0 |zaaf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
     c 112:0 16:0 |zaag
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
     c 128:0 89:32 |zaah
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 72:0
     c 256:0 8:0 |zaai
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
     c 264:0 8:0 |zaaj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
     c 272:0 40:0 |zaak
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 8:0
     c 312:0 16:0 |zaal
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
     c 328:0 16:0 |zaam
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
     c 344:0 89:32 |zaan
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 72:0
     c 1016:0 16:0 |zaao
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 40:0
   trk 4 Audio |tab
     c 0:0 8:0 |zaap
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
     c 8:0 8:0 |zaaq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
     c 16:0 8:0 |zaar
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
     c 24:0 8:0 |zaas
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
     c 32:0 64:0 |zaat
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 96:0 16:0 |zaau
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 112:0 16:0 |zaav
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 128:0 104:0 |zaaw
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 256:0 8:0 |zaax
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
     c 264:0 8:0 |zaay
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
     c 272:0 40:0 |zaaz
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 312:0 16:0 |zaba
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 328:0 16:0 |zabb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 344:0 120:0 |zabc
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
   trk 5 Audio |tac
     c 0:0 8:0 |zabd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
     c 8:0 8:0 |zabe
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
     c 16:0 8:0 |zabf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
     c 24:0 8:0 |zabg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
     c 32:0 38:318 |zabh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 70:318 25:66 |zabi
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 96:0 16:0 |zabj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 17:66
     c 112:0 16:0 |zabk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 17:66
     c 128:0 13:253 |zabl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 33:66
     c 141:253 38:318 |zabm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 180:187 38:318 |zabn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 219:122 12:262 |zabo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 256:0 8:0 |zabp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
     c 264:0 8:0 |zabq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
     c 272:0 38:318 |zabr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 310:318 1:66 |zabs
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 312:0 16:0 |zabt
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 17:66
     c 328:0 16:0 |zabu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 17:66
     c 344:0 13:253 |zabv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 33:66
     c 357:253 38:318 |zabw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 396:187 38:318 |zabx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 435:122 28:262 |zaby
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 1016:0 6:318 |zabz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 40:0
   trk 6 Audio |tad
     c 0:0 8:0 |zaca
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
     c 8:0 8:0 |zacb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
     c 16:0 8:0 |zacc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
     c 24:0 8:0 |zacd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
     c 32:0 64:0 |zace
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 8:0
     c 96:0 16:0 |zacf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 56:0
     c 112:0 16:0 |zacg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 56:0
     c 128:0 104:0 |zach
       lp 0:0 64:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 8:0
     c 256:0 8:0 |zaci
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
     c 264:0 8:0 |zacj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
     c 272:0 40:0 |zack
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 8:0
     c 312:0 16:0 |zacl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 56:0
     c 328:0 16:0 |zacm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 56:0
     c 344:0 104:0 |zacn
       lp 0:0 64:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Scattered [2023-04-26 202038].aif'
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 8:0
   trk 7 Audio |tae
     c 0:0 8:0 |zaco
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
     c 8:0 8:0 |zacp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
     c 16:0 8:0 |zacq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
     c 24:0 8:0 |zacr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
     c 32:0 26:349 |zacs
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 58:349 26:349 |zact
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 85:314 10:70 |zacu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 96:0 5:314 |zacv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 29:35
     c 101:314 10:70 |zacw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 112:0 5:314 |zacx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 29:35
     c 117:314 10:70 |zacy
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 128:0 16:279 |zacz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 18:70
     c 144:279 26:349 |zada
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 171:244 26:349 |zadb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 198:209 26:349 |zadc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 225:175 6:209 |zadd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 256:0 8:0 |zade
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
     c 264:0 8:0 |zadf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
     c 272:0 26:349 |zadg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 298:349 13:35 |zadh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 312:0 5:314 |zadi
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 29:35
     c 317:314 10:70 |zadj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 328:0 5:314 |zadk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 29:35
     c 333:314 10:70 |zadl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 344:0 16:279 |zadm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 18:70
     c 360:279 26:349 |zadn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 387:244 26:349 |zado
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 414:209 26:349 |zadp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 441:175 22:209 |zadq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
   trk 8 Pad |taf
     c 0:0 8:0 |zadr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 288:0 12s
     c 8:0 8:0 |zads
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 288:0 12s
     c 16:0 8:0 |zadt
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 288:0 12s
     c 24:0 8:0 |zadu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 288:0 12s
     c 32:0 24:0 |zadv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 56:0 24:0 |zadw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 80:0 16:0 |zadx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 96:0 16:0 |zady
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 112:0 16:0 |zadz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 128:0 8:0 |zaea
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 312:0 12s
     c 136:0 24:0 |zaeb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 160:0 24:0 |zaec
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 184:0 8:0 |zaed
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 288:0 12s
     c 192:0 16:0 |zaee
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 304:0 12s
     c 208:0 24:0 |zaef
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 256:0 8:0 |zaeg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 288:0 12s
     c 264:0 8:0 |zaeh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 288:0 12s
     c 272:0 24:0 |zaei
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 296:0 16:0 |zaej
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 312:0 16:0 |zaek
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 328:0 16:0 |zael
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 344:0 8:0 |zaem
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 312:0 12s
     c 352:0 24:0 |zaen
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 376:0 24:0 |zaeo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 400:0 8:0 |zaep
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 288:0 12s
     c 408:0 16:0 |zaeq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 304:0 12s
     c 424:0 24:0 |zaer
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 784:0 64:0 |zaes
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0 12s
     c 1016:0 1252:0 |zaet
       lp 288:0 320:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 304:0 12s
   trk 9 Pad |tag
     c 0:0 8:0 |zafa
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
     c 8:0 8:0 |zafb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
     c 16:0 8:0 |zafc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
     c 24:0 8:0 |zafd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
     c 32:0 24:0 |zafe
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 56:0 24:0 |zaff
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 80:0 16:0 |zafg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 96:0 16:0 |zafh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 112:0 16:0 |zafi
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 128:0 8:0 |zafj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 408:0 7s
     c 136:0 24:0 |zafk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 160:0 24:0 |zafl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 184:0 8:0 |zafm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
     c 192:0 16:0 |zafn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 400:0 7s
     c 208:0 24:0 |zafo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 256:0 8:0 |zafp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
     c 264:0 8:0 |zafq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
     c 272:0 24:0 |zafr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 296:0 16:0 |zafs
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 312:0 16:0 |zaft
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 328:0 16:0 |zafu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 344:0 8:0 |zafv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 408:0 7s
     c 352:0 24:0 |zafw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 376:0 24:0 |zafx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 400:0 8:0 |zafy
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
     c 408:0 16:0 |zafz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 400:0 7s
     c 424:0 24:0 |zaga
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 784:0 64:0 |zagb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0 12s
     c 1016:0 1252:0 |zagc
       lp 384:0 416:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 400:0 7s
   trk 10 Pad |tah
     c 0:0 8:0 |zagj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 8:0 8:0 |zagk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 16:0 8:0 |zagl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 24:0 8:0 |zagm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 32:0 24:0 |zagn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 56:0 24:0 |zago
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 80:0 16:0 |zagp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 96:0 16:0 |zagq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 112:0 16:0 |zagr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 128:0 8:0 |zags
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 216:0
     c 136:0 24:0 |zagt
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 160:0 24:0 |zagu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 184:0 8:0 |zagv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 192:0 16:0 |zagw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
     c 208:0 24:0 |zagx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 256:0 8:0 |zagy
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 264:0 8:0 |zagz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 272:0 24:0 |zaha
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 296:0 16:0 |zahb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 312:0 16:0 |zahc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 328:0 16:0 |zahd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 344:0 8:0 |zahe
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 216:0
     c 352:0 24:0 |zahf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 376:0 24:0 |zahg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 400:0 8:0 |zahh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 408:0 16:0 |zahi
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
     c 424:0 24:0 |zahj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 784:0 64:0 |zahk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
     c 1016:0 1252:0 |zahl
       lp 0:0 561:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/polybrute 0003 [2023-05-16 205718].aif'
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
   trk 11 11-Kaiser Permanente San Francisco Medical Center |tai
     c 0:0 8:0 |zahs
@@ -1291,265 +1291,265 @@ sec song
     c 256:0 1:230 |zamb
   trk 17 piano |tan
     c 31:0 1:0 |zamc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:12
     c 32:0 40:0 |zamd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 95:0 1:0 |zame
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:12
     c 96:0 33:192 |zamf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 129:192 59:0 |zamg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 127:204
     c 188:192 0:96 |zamh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 188:288 0:96 |zami
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 189:0 0:96 |zamj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 189:96 0:96 |zamk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 189:192 0:96 |zaml
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 189:288 0:96 |zamm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 190:0 0:96 |zamn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 190:96 0:96 |zamo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 190:192 0:96 |zamp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 190:288 0:96 |zamq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 191:0 0:96 |zamr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 191:96 0:288 |zams
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:108
     c 192:0 40:0 |zamt
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 271:0 1:0 |zamu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:12
     c 272:0 40:0 |zamv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 312:0 33:192 |zamw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 345:192 59:0 |zamx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 127:204
     c 404:192 0:96 |zamy
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 404:288 0:96 |zamz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 405:0 0:96 |zana
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 405:96 0:96 |zanb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 405:192 0:96 |zanc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 405:288 0:96 |zand
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:0 0:96 |zane
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:96 0:96 |zanf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:192 0:96 |zang
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:288 0:96 |zanh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 407:0 0:96 |zani
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 407:96 0:288 |zanj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:108
     c 408:0 40:0 |zank
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 760:0 63:0 |zanl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 190:12
     c 1208:0 64:0 |zanm
       lp 61:0 93:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 1465:372 561:0 |zann
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
   trk 18 bass |tao
     c 31:0 1:0 |zanu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:12
     c 32:0 40:0 |zanv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 95:0 1:0 |zanw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:12
     c 96:0 33:192 |zanx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 129:192 59:0 |zany
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 127:204
     c 188:192 0:96 |zanz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 188:288 0:96 |zaoa
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 189:0 0:96 |zaob
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 189:96 0:96 |zaoc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 189:192 0:96 |zaod
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 189:288 0:96 |zaoe
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 190:0 0:96 |zaof
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 190:96 0:96 |zaog
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 190:192 0:96 |zaoh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 190:288 0:96 |zaoi
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 191:0 0:96 |zaoj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 191:96 0:288 |zaok
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:108
     c 192:0 40:0 |zaol
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 271:0 1:288 |zaom
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:12
     c 272:288 39:96 |zaon
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:300
     c 312:0 33:192 |zaoo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 345:192 59:0 |zaop
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 127:204
     c 404:192 0:96 |zaoq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 404:288 0:96 |zaor
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 405:0 0:96 |zaos
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 405:96 0:96 |zaot
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 405:192 0:96 |zaou
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 405:288 0:96 |zaov
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:0 0:96 |zaow
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:96 0:96 |zaox
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:192 0:96 |zaoy
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:288 0:96 |zaoz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 407:0 0:96 |zapa
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 407:96 0:288 |zapb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:108
     c 408:0 40:0 |zapc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 760:0 63:0 |zapd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 190:12
     c 1208:0 64:0 |zape
       lp 61:0 93:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
     c 1465:372 561:0 |zapf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/piano 0003 [2023-05-16 205718].aif'
+      'samples/piano 0003 [2023-05-16 205718].aif'
   trk 19 snare |tap
     c 64:0 32:0 |zapm
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 96:0 16:0 |zapn
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 112:0 16:0 |zapo
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 128:0 5:0 |zapp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 192:0 32:0 |zapq
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 304:0 8:0 |zapr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 312:0 16:0 |zaps
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 328:0 16:0 |zapt
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 344:0 5:0 |zapu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 408:0 32:0 |zapv
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 1016:0 1252:0 |zapw
       lp 0:0 54:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/drums 0001 [2023-05-16 211417].aif'
+      'samples/drums 0001 [2023-05-16 211417].aif'
       o 40:0
   trk 21 matriarch -m |taq
     c 208:0 5:253 |zapy
@@ -1723,107 +1723,107 @@ sec song
     c 160:0 0:203 |zasi
   trk 27 heartbeat |taw
     c 0:0 8:0 |zasj
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 8:0 8:0 |zask
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 16:0 8:0 |zasl
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 24:0 8:0 |zasm
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 32:0 40:0 |zasn
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 72:0 24:0 |zaso
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 96:0 16:0 |zasp
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 112:0 16:0 |zasq
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 128:0 6:0 |zasr
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 184:0 32:0 |zass
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 256:0 8:0 |zast
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 264:0 8:0 |zasu
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 272:0 40:0 |zasv
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 312:0 16:0 |zasw
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 328:0 16:0 |zasx
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 344:0 6:0 |zasy
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 400:0 32:0 |zasz
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 1016:0 1252:0 |zata
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
   trk 28 heartbeat |tax
     c 0:0 8:0 |zatc
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 8:0 8:0 |zatd
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 16:0 8:0 |zate
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 24:0 8:0 |zatf
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 32:0 40:0 |zatg
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 72:0 24:0 |zath
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 96:0 16:0 |zati
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 112:0 16:0 |zatj
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 128:0 6:0 |zatk
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 184:0 32:0 |zatl
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 256:0 8:0 |zatm
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 264:0 8:0 |zatn
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 272:0 40:0 |zato
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0 1s
     c 312:0 16:0 |zatp
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 328:0 16:0 |zatq
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 344:0 6:0 |zatr
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 400:0 32:0 |zats
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 1016:0 1252:0 |zatt
       lp 0:0 16:0
-      '/Users/Ashu/Studio/Tivra/Heartbeats/samples/Kaiser Permanente San Francisco Medical Center.wav'
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
   trk 29 29-Skaka |tay
     c 32:0 64:0 |zatv
@@ -1961,285 +1961,285 @@ sec song
   trk 31 Audio |taz
     c 40:0 56:0 |zaui
       lp 0:0 48:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 16:0
     c 96:0 16:0 |zauj
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 8:0
     c 112:0 16:0 |zauk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 8:0
     c 128:0 6:0 |zaul
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 24:0
     c 176:0 40:0 |zaum
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 24:0
     c 280:0 32:0 |zaun
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 16:0
     c 312:0 16:0 |zauo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 8:0
     c 328:0 16:0 |zaup
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 8:0
     c 344:0 6:0 |zauq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 24:0
     c 392:0 15:0 |zaur
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 24:0
     c 408:0 24:0 |zaus
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 40:0
     c 1016:0 1252:0 |zaut
       lp 0:0 48:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Tisnat_Moonrock [2023-04-26 202623].wav'
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 40:0
   trk 32 Audio |tba
     c 32:0 64:0 |zauy
       lp 0:0 32:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
     c 96:0 16:0 |zauz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
     c 112:0 16:0 |zava
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
     c 128:0 6:0 |zavb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
     c 176:0 40:0 |zavc
       lp 0:0 32:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
     c 272:0 40:0 |zavd
       lp 0:0 32:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
     c 312:0 16:0 |zave
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
     c 328:0 16:0 |zavf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
     c 344:0 6:0 |zavg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
     c 392:0 15:0 |zavh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
     c 408:0 24:0 |zavi
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
     c 1016:0 1252:0 |zavj
       lp 0:0 32:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Fire Inside [2023-04-26 202046].aif'
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
   trk 33 Audio |tbb
     c 40:0 56:0 |zavl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 16:0
     c 96:0 16:0 |zavm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
     c 112:0 16:0 |zavn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
     c 128:0 6:0 |zavo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 72:0
     c 176:0 40:0 |zavp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 120:0
     c 280:0 32:0 |zavq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 16:0
     c 312:0 16:0 |zavr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
     c 328:0 16:0 |zavs
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 56:0
     c 344:0 6:0 |zavt
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 72:0
     c 392:0 15:0 |zavu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 120:0
     c 408:0 24:0 |zavv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 136:0
     c 1016:0 1252:0 |zavw
       lp 0:0 161:32
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 40:0
   trk 34 Audio |tbc
     c 32:0 64:0 |zavy
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 96:0 16:0 |zavz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 112:0 16:0 |zawa
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 128:0 6:0 |zawb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 176:0 40:0 |zawc
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 272:0 40:0 |zawd
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 312:0 16:0 |zawe
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 328:0 16:0 |zawf
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 344:0 6:0 |zawg
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 392:0 15:0 |zawh
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 408:0 24:0 |zawi
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
     c 1016:0 1252:0 |zawj
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
   trk 36 matriarch |tbe
     c 0:0 8:0 |zawl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
     c 8:0 8:0 |zawm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
     c 16:0 8:0 |zawn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
     c 24:0 8:0 |zawo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
     c 32:0 64:0 |zawp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 8:0
     c 96:0 16:0 |zawq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
     c 112:0 16:0 |zawr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
     c 128:0 5:192 |zaws
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 72:0
     c 192:0 40:0 |zawt
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 136:0
     c 256:0 8:0 |zawu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
     c 264:0 8:0 |zawv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
     c 272:0 40:0 |zaww
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 8:0
     c 312:0 16:0 |zawx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
     c 328:0 16:0 |zawy
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
     c 344:0 5:192 |zawz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 72:0
     c 408:0 40:0 |zaxa
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 136:0
     c 728:0 224:0 |zaxb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 200:0
     c 1016:0 1252:0 |zaxc
       lp 0:0 561:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/matriarch 0006 [2023-05-16 205718].aif'
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 40:0
       lane 0
         c 208:0 5:253 |zaxg
-          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 005750].aif'
+          'samples/Matriarch 0001 [2021-09-18 005750].aif'
       lane 1
         c 0:0 8:0 |zaxh
-          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
+          'samples/Matriarch 0001 [2021-09-18 010252].aif'
         c 8:0 8:0 |zaxi
-          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
+          'samples/Matriarch 0001 [2021-09-18 010252].aif'
         c 16:0 8:0 |zaxj
-          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
+          'samples/Matriarch 0001 [2021-09-18 010252].aif'
         c 24:0 8:0 |zaxk
-          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
+          'samples/Matriarch 0001 [2021-09-18 010252].aif'
         c 32:0 2:213 |zaxl
-          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0001 [2021-09-18 010252].aif'
+          'samples/Matriarch 0001 [2021-09-18 010252].aif'
           o 8:0
         c 160:0 0:203 |zaxm
-          '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/Matriarch 0002 [2021-09-18 010314].aif'
+          'samples/Matriarch 0002 [2021-09-18 010314].aif'
   trk 37 sub37 |tbf
     c 0:0 8:0 |zaxn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
     c 8:0 8:0 |zaxo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
     c 16:0 8:0 |zaxp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
     c 24:0 8:0 |zaxq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
     c 32:0 64:0 |zaxr
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 216:0
     c 96:0 16:0 |zaxs
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
     c 112:0 16:0 |zaxt
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
     c 128:0 5:192 |zaxu
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 280:0
     c 192:0 40:0 |zaxv
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 344:0
     c 256:0 8:0 |zaxw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
     c 264:0 8:0 |zaxx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
     c 272:0 40:0 |zaxy
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 216:0
     c 312:0 16:0 |zaxz
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
     c 328:0 16:0 |zaya
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
     c 344:0 5:192 |zayb
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 280:0
     c 408:0 40:0 |zayc
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 344:0
     c 728:0 153:0 |zayd
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 408:0
     c 1016:0 1252:0 |zaye
       lp 208:0 561:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Recorded/sub37 0003 [2023-05-16 205718].aif'
+      'samples/sub37 0003 [2023-05-16 205718].aif'
       o 248:0
   trk 38 38-Surge |tbg
     c 32:0 64:0 |zayi
@@ -2293,106 +2293,106 @@ sec song
   trk 39 Audio |tbh
     c 64:0 32:0 |zayt
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
+      'samples/Am - Rabbits [2023-04-26 201509].aif'
     c 96:0 16:0 |zayu
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
+      'samples/Am - Rabbits [2023-04-26 201509].aif'
     c 112:0 16:0 |zayv
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
+      'samples/Am - Rabbits [2023-04-26 201509].aif'
     c 304:0 8:0 |zayw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
+      'samples/Am - Rabbits [2023-04-26 201509].aif'
     c 312:0 16:0 |zayx
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
+      'samples/Am - Rabbits [2023-04-26 201509].aif'
     c 328:0 16:0 |zayy
       lp 0:0 8:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Rabbits [2023-04-26 201509].aif'
+      'samples/Am - Rabbits [2023-04-26 201509].aif'
   trk 40 Audio |tbi
     c 48:0 24:0 |zaza
       lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
     c 72:0 20:0 |zazb
       lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
     c 96:0 12:0 |zazc
       lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
     c 112:0 12:0 |zazd
       lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
     c 192:0 24:0 |zaze
       lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
     c 300:0 32:0 |zazf
       lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
     c 332:0 8:0 |zazg
       lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
     c 408:0 24:0 |zazh
       lp 0:0 2:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Am - Drone Driving [2023-04-26 200909].aif'
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
   trk 41 Audio |tbj
     c 68:0 27:336 |zazj
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 12:0
       g 0.16
     c 96:0 15:336 |zazk
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
     c 112:0 8:0 |zazl
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
     c 184:0 8:0 |zazm
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       g 0.16
     c 308:0 4:0 |zazn
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 12:0
       g 0.16
     c 312:0 15:336 |zazo
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
     c 328:0 8:0 |zazp
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
     c 400:0 8:0 |zazq
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       g 0.16
   trk 42 Audio |tbk
     c 0:0 96:0 |zazr
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
     c 96:0 16:0 |zazs
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
     c 112:0 16:0 |zazt
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
     c 184:0 48:0 |zazu
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
       o 8:0
     c 256:0 56:0 |zazv
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
     c 312:0 16:0 |zazw
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
     c 328:0 16:0 |zazx
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
     c 400:0 48:0 |zazy
       lp 0:0 16:0
-      '/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Samples/Imported/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
       o 8:0

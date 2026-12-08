@@ -1,3 +1,253 @@
 {
+  "samples/Am - Drone Driving [2023-04-26 200909].aif": {
+    "sha256": "8286f1604c17a888a9cddeb9ea36058c50af9565d66897f7f5af544b3feb3bec",
+    "bytes": 3072054,
+    "external": true
+  },
+  "samples/Am - Drone Driving [2023-04-26 202632].aif": {
+    "sha256": "afb7c69edc873bec03114e6db6caadcc66a349c35951317328061e2e15aca8af",
+    "bytes": 3072054,
+    "external": true
+  },
+  "samples/Am - Moonrock [2023-04-26 202700].wav": {
+    "sha256": "22388574aedeb4bc353529afde09add580df209da642e15432b0419fa30e930d",
+    "bytes": 36864044,
+    "external": true
+  },
+  "samples/Am - Rabbits [2023-04-26 201509].aif": {
+    "sha256": "f94083093c758c3ef495f293a62da439fa215e7f79c8fef00071a3ba0f73aaa9",
+    "bytes": 3544670,
+    "external": true
+  },
+  "samples/Am - Riff Remade [2023-04-26 202659].wav": {
+    "sha256": "3864049944b91b259e67ae47fcf0c7454e0d1390606c426f8f60137ca502ba39",
+    "bytes": 18432044,
+    "external": true
+  },
+  "samples/Am - Tisnat_Moonrock [2023-04-26 202623].wav": {
+    "sha256": "22388574aedeb4bc353529afde09add580df209da642e15432b0419fa30e930d",
+    "bytes": 36864044,
+    "external": true
+  },
+  "samples/BTD Kick 55Hz A Angel.wav": {
+    "sha256": "7b84344973b0c52b4355a38afc39ef9287579ab9473a2b7cd7c315e28035598f",
+    "bytes": 66194,
+    "external": true
+  },
+  "samples/Bm - Berlin Breaks [2023-04-26 200908].aif": {
+    "sha256": "675ddafc08f4bd870e0a4fa58dcfb2cb8eeadbc430010fd11837222b47ca7f5b",
+    "bytes": 5210642,
+    "external": true
+  },
+  "samples/Cm - Fire Inside [2023-04-26 202046].aif": {
+    "sha256": "90649475b1dec1f3316f274e3c0975751c57766f4665f50bed8817bb15af7ec2",
+    "bytes": 12288054,
+    "external": true
+  },
+  "samples/Cm - Jazz Speaks [2023-04-26 200911].aif": {
+    "sha256": "2a12d6bbfba16801eccb6c5392ac9cb804e154058898928cc822fbfbdea8b113",
+    "bytes": 5945866,
+    "external": true
+  },
+  "samples/Cm - Jazz Speaks [2023-04-26 202013].aif": {
+    "sha256": "ad9f1ed8ddf4f58ea72ff28d14c5c875b4161762d84680dd83de98d6209b776a",
+    "bytes": 61855622,
+    "external": true
+  },
+  "samples/Cm - Jazz Speaks [2023-04-26 202017].aif": {
+    "sha256": "5e48c3dfeb98706ec2ceec7f83768c890d7c921422d6c0ee3a8a9396db41c1d5",
+    "bytes": 5945862,
+    "external": true
+  },
+  "samples/Cm - Romance w_ Memory [2023-04-26 202019].aif": {
+    "sha256": "07b3ccd72a6944a0c3f3158f5eee9110acf739a455ae67b74a3e887c7d564c5f",
+    "bytes": 17982494,
+    "external": true
+  },
+  "samples/Cm - Scattered [2023-04-26 202038].aif": {
+    "sha256": "5b997e2cbaddc19f002df9c889828ddcb7c736583865c0c6c995c9dfdb966d72",
+    "bytes": 6144054,
+    "external": true
+  },
+  "samples/Ebm - Intro Ritalin [2023-04-26 202020].aif": {
+    "sha256": "35b46cb143033b6ad29e05aa7f6794e6e66777dd717a577579e455cda2bf3d90",
+    "bytes": 13405146,
+    "external": true
+  },
+  "samples/KM_DM_KICK07-1.wav": {
+    "sha256": "f70bf102b77e5c3e229448ac4e9fb94bcc0850edb0113f64e9fda6e524dea50c",
+    "bytes": 168034,
+    "external": true
+  },
+  "samples/KM_DM_KICK08-1.wav": {
+    "sha256": "35d537a557e823965b21b2e61c4d0e629bd1e73ce3ab4a9c1eaa8b8bcc43fa04",
+    "bytes": 201406,
+    "external": true
+  },
+  "samples/KM_DM_KICK14-1.wav": {
+    "sha256": "f6de055ef2fa79c59b1f236c4763956b1c87ebf3eb1a13e8dae1b64c5ff52e41",
+    "bytes": 134556,
+    "external": true
+  },
+  "samples/Kaiser Permanente San Francisco Medical Center.wav": {
+    "sha256": "b298da835d59d1c8a3ff4de65a0a594b0eb4d66ba4e29c29e2c02d2f6520dab8",
+    "bytes": 4562752,
+    "external": true
+  },
+  "samples/Liebing_Boom_Kick.wav": {
+    "sha256": "5358ea0d939075c267edb82dbc148e366b07ab12151a7a38c9778a01d7768ace",
+    "bytes": 121238,
+    "external": true
+  },
+  "samples/Liebing_Chip_Kick.wav": {
+    "sha256": "bb11606c1f951197da195744ff694596de1f838e7cd69815ed82d10ddf5e57ec",
+    "bytes": 128078,
+    "external": true
+  },
+  "samples/Liebing_Frantic_kick.wav": {
+    "sha256": "7bc9c8e2b2079473451dbd109e6146de75caa0580a7a2d00b6991622e33950ba",
+    "bytes": 504044,
+    "external": true
+  },
+  "samples/Liebing_Life Kick.wav": {
+    "sha256": "048d1da3fa1c8722380d0aa201069be12ee9bff7d86a30b7c32a741894e65829",
+    "bytes": 508076,
+    "external": true
+  },
+  "samples/Liebing_Muscle_kick.wav": {
+    "sha256": "9f8551bfa5f6278c12fc34df5396d4dc9d50d38e2381bb90e9f16c3a20babe25",
+    "bytes": 2016044,
+    "external": true
+  },
+  "samples/Liebing_No Regrets Kick.wav": {
+    "sha256": "e2c42849352235a3fcdb054cad63a0bfc10ec55567185d03262c19678a8b343e",
+    "bytes": 1000112,
+    "external": true
+  },
+  "samples/Liebing_Pow_Kick.wav": {
+    "sha256": "93bcfc22f316c82934562ae2b74b0b358ca758a1db3884c4721bbcfab7ff8f1e",
+    "bytes": 122168,
+    "external": true
+  },
+  "samples/Liebing_Punch_Kick.wav": {
+    "sha256": "c5db63db080ba744edaea03b7faa64b5d865e852f39d2a245f0c3f6af944f347",
+    "bytes": 155132,
+    "external": true
+  },
+  "samples/Liebing_Stream Kick.wav": {
+    "sha256": "c1d4adc267da62f53058bbdf0db30fd20737f40f680b94dde51c28f1b11dee27",
+    "bytes": 508076,
+    "external": true
+  },
+  "samples/Liebing_What the Kick.wav": {
+    "sha256": "c35b144eddb548dd7b37bc8213dba3c1422cc622001e6ef6c6adca039445a04b",
+    "bytes": 1835052,
+    "external": true
+  },
+  "samples/Liebing_heavytwo Kick.wav": {
+    "sha256": "c7103d91dcac79a17dec8f66b1d61252dfe27ba3f19aba40020020252d94a23f",
+    "bytes": 977030,
+    "external": true
+  },
+  "samples/Liebing_no drama Kick.wav": {
+    "sha256": "f59fa36c48c0da24ec449c569011cfe9224b0516a3d33442e895f0879b124fa3",
+    "bytes": 5861954,
+    "external": true
+  },
+  "samples/Liebing_thick_kick.wav": {
+    "sha256": "40afb2aaeb236cbc9423d2c4190514ff5d78960b2d0a705f378ec5690c921cc2",
+    "bytes": 1954016,
+    "external": true
+  },
+  "samples/Matriarch 0001 [2021-09-18 005750].aif": {
+    "sha256": "6caefdb17927087b437f6601a436d15e02cb058e7e94d7c564b84fb78c69875d",
+    "bytes": 3259446,
+    "external": true
+  },
+  "samples/Matriarch 0001 [2021-09-18 010252].aif": {
+    "sha256": "b8eb70ae2ed39fcd67f9fe8b345e07df00983663cf6bc4a66f257a7306348515",
+    "bytes": 6079542,
+    "external": true
+  },
+  "samples/Matriarch 0002 [2021-09-18 010314].aif": {
+    "sha256": "51ee557d29f36de6bc7bdc7897653b630c01ede9adacbb7f4ab8552e150f0517",
+    "bytes": 304182,
+    "external": true
+  },
+  "samples/drums 0001 [2023-05-16 211417].aif": {
+    "sha256": "8a660c860395cb3114c00d8d27f5052f03c74b9c9ad4a71dc6081893241ab257",
+    "bytes": 31104054,
+    "external": true
+  },
+  "samples/matriarch 0004 [2023-05-16 205216].aif": {
+    "sha256": "b71080875ce840106125c49080a6902b42ac5f78d4baf3442afe015f42e613fb",
+    "bytes": 85248054,
+    "external": true
+  },
+  "samples/matriarch 0005 [2023-05-16 205222].aif": {
+    "sha256": "c219da8abbffc08dad610dc2924fb2e8b026c4fadf6ddd721b74ac2b9a7fb62e",
+    "bytes": 2304054,
+    "external": true
+  },
+  "samples/matriarch 0006 [2023-05-16 205718].aif": {
+    "sha256": "d8dc2c829dccf45f8195b37f86ac3f2ed40207fbcf9fe2c42dedd1bff04e6cfd",
+    "bytes": 323136054,
+    "external": true
+  },
+  "samples/piano 0001 [2023-05-16 205215].aif": {
+    "sha256": "b4558a7bd038e2a2a21d7efb0c5c5a60d4667ba96750122145e946e4c0004aa7",
+    "bytes": 85248054,
+    "external": true
+  },
+  "samples/piano 0002 [2023-05-16 205222].aif": {
+    "sha256": "c5a5565b1a5f5ac2e6dd8036035f04fcbb0d38d04319f829c50ec51b63c4e6f2",
+    "bytes": 2304054,
+    "external": true
+  },
+  "samples/piano 0003 [2023-05-16 205718].aif": {
+    "sha256": "bd5260fbe7f4208e05721719cc65a5760f66c3000c02bac6d103eedde1e76fc9",
+    "bytes": 323136054,
+    "external": true
+  },
+  "samples/piano 0005 [2023-05-16 213636].aif": {
+    "sha256": "004eaa89248a351b633e431e7032fc27438a32879b83f080eef171a85842690d",
+    "bytes": 255452214,
+    "external": true
+  },
+  "samples/piano 0007 [2023-05-16 220138].aif": {
+    "sha256": "f50ac7eb97fdeed84c9052c39de872c1107bea40f50f2bda3d2316dabca68bf8",
+    "bytes": 288262710,
+    "external": true
+  },
+  "samples/polybrute 0001 [2023-05-16 205215].aif": {
+    "sha256": "35185c02ea8ae1b72953e0af48eb5e576f75ef6d061a551e3ceccbe4171ec520",
+    "bytes": 85248054,
+    "external": true
+  },
+  "samples/polybrute 0002 [2023-05-16 205222].aif": {
+    "sha256": "370be279294a470072936812a16fcb7144d7c3eeffe3300fc93961b62a1c1d4c",
+    "bytes": 2304054,
+    "external": true
+  },
+  "samples/polybrute 0003 [2023-05-16 205718].aif": {
+    "sha256": "e501d3a2c72560e27870690a9e6fd6219da5ba87d049d6d094c0cd20d8200b77",
+    "bytes": 323136054,
+    "external": true
+  },
+  "samples/sub37 0001 [2023-05-16 205216].aif": {
+    "sha256": "4aa66c243db04101268321c9419138b340d1da12d0efdb3491ad8b4de683797a",
+    "bytes": 42624054,
+    "external": true
+  },
+  "samples/sub37 0002 [2023-05-16 205222].aif": {
+    "sha256": "41de43e152f9e6506a065b99eba9ff347454c81db97cf4c610c708363e29b996",
+    "bytes": 1152054,
+    "external": true
+  },
+  "samples/sub37 0003 [2023-05-16 205718].aif": {
+    "sha256": "9f7aeba1f2ddd95a5490eee98efe0cc5e5c8fa7a0f4ce80997f41b395320c25a",
+    "bytes": 161568054,
+    "external": true
+  },
   "schemaVersion": 7
 }
