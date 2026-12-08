@@ -1,6 +1,5 @@
 {
   "taa": {
-    "sendMode": "post",
     "gain": 0.6918309330940247,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -16,7 +15,6 @@
     "monoSource": "sum"
   },
   "tab": {
-    "sendMode": "post",
     "gain": 0.8912508487701416,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -32,7 +30,6 @@
     "monoSource": "sum"
   },
   "tac": {
-    "sendMode": "post",
     "gain": 1.2302688360214233,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -48,7 +45,6 @@
     "monoSource": "sum"
   },
   "tad": {
-    "sendMode": "post",
     "gain": 0.8222426772117615,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -64,7 +60,6 @@
     "monoSource": "sum"
   },
   "tae": {
-    "sendMode": "post",
     "gain": 0.630957305431366,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -80,7 +75,6 @@
     "monoSource": "sum"
   },
   "taf": {
-    "sendMode": "post",
     "gain": 0.21819275617599487,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -96,7 +90,6 @@
     "monoSource": "sum"
   },
   "tag": {
-    "sendMode": "post",
     "gain": 0.029778767377138138,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -112,7 +105,6 @@
     "monoSource": "sum"
   },
   "tah": {
-    "sendMode": "post",
     "gain": 0.24600405991077423,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -128,7 +120,6 @@
     "monoSource": "sum"
   },
   "tai": {
-    "sendMode": "post",
     "gain": 0.7161433100700378,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -144,7 +135,6 @@
     "monoSource": "sum"
   },
   "taj": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": -5.960464477539063e-8,
     "inputGainDb": 0.0,
@@ -160,7 +150,6 @@
     "monoSource": "sum"
   },
   "tak": {
-    "sendMode": "post",
     "gain": 0.25118860602378845,
     "pan": -5.960464477539063e-8,
     "inputGainDb": 0.0,
@@ -176,7 +165,6 @@
     "monoSource": "sum"
   },
   "tal": {
-    "sendMode": "post",
     "gain": 0.23988328874111176,
     "pan": -5.960464477539063e-8,
     "inputGainDb": 0.0,
@@ -192,7 +180,6 @@
     "monoSource": "sum"
   },
   "tam": {
-    "sendMode": "post",
     "gain": 0.23988328874111176,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -208,7 +195,6 @@
     "monoSource": "sum"
   },
   "tan": {
-    "sendMode": "post",
     "gain": 0.7244359254837036,
     "pan": -5.960464477539063e-8,
     "inputGainDb": 0.0,
@@ -224,7 +210,6 @@
     "monoSource": "sum"
   },
   "tao": {
-    "sendMode": "post",
     "gain": 0.2786121368408203,
     "pan": -5.960464477539063e-8,
     "inputGainDb": 0.0,
@@ -240,7 +225,6 @@
     "monoSource": "sum"
   },
   "tap": {
-    "sendMode": "post",
     "gain": 1.6032453775405884,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -256,7 +240,6 @@
     "monoSource": "sum"
   },
   "taq": {
-    "sendMode": "post",
     "gain": 0.0003162277571391314,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -272,7 +255,6 @@
     "monoSource": "sum"
   },
   "tar": {
-    "sendMode": "post",
     "gain": 0.0003162277571391314,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -288,7 +270,6 @@
     "monoSource": "sum"
   },
   "tas": {
-    "sendMode": "post",
     "gain": 0.0003162277571391314,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -304,7 +285,6 @@
     "monoSource": "sum"
   },
   "tat": {
-    "sendMode": "post",
     "gain": 0.0003162277571391314,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -320,7 +300,6 @@
     "monoSource": "sum"
   },
   "tau": {
-    "sendMode": "post",
     "gain": 0.0003162277571391314,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -336,7 +315,6 @@
     "monoSource": "sum"
   },
   "tav": {
-    "sendMode": "post",
     "gain": 0.0003162277571391314,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -352,7 +330,6 @@
     "monoSource": "sum"
   },
   "taw": {
-    "sendMode": "post",
     "gain": 1.9952623844146729,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -368,7 +345,6 @@
     "monoSource": "sum"
   },
   "tax": {
-    "sendMode": "post",
     "gain": 0.4415704607963562,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -384,7 +360,6 @@
     "monoSource": "sum"
   },
   "tay": {
-    "sendMode": "post",
     "gain": 0.3548133373260498,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -400,7 +375,6 @@
     "monoSource": "sum"
   },
   "taz": {
-    "sendMode": "post",
     "gain": 0.17782795429229736,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -416,7 +390,6 @@
     "monoSource": "sum"
   },
   "tba": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -432,7 +405,6 @@
     "monoSource": "sum"
   },
   "tbb": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -448,7 +420,6 @@
     "monoSource": "sum"
   },
   "tbc": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": -0.005693197250366211,
     "inputGainDb": 0.0,
@@ -464,7 +435,6 @@
     "monoSource": "sum"
   },
   "tbd": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -480,7 +450,6 @@
     "monoSource": "sum"
   },
   "tbe": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": -5.960464477539063e-8,
     "inputGainDb": 0.0,
@@ -496,7 +465,6 @@
     "monoSource": "sum"
   },
   "tbf": {
-    "sendMode": "post",
     "gain": 0.8912508487701416,
     "pan": -5.960464477539063e-8,
     "inputGainDb": 0.0,
@@ -512,7 +480,6 @@
     "monoSource": "sum"
   },
   "tbg": {
-    "sendMode": "post",
     "gain": 0.06309572607278824,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -528,7 +495,6 @@
     "monoSource": "sum"
   },
   "tbh": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -544,7 +510,6 @@
     "monoSource": "sum"
   },
   "tbi": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -560,7 +525,6 @@
     "monoSource": "sum"
   },
   "tbj": {
-    "sendMode": "post",
     "gain": 0.7585775852203369,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -576,7 +540,6 @@
     "monoSource": "sum"
   },
   "tbk": {
-    "sendMode": "post",
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -591,7 +554,7 @@
     "channelFormat": "stereo",
     "monoSource": "sum"
   },
-  "utj": {
+  "drc": {
     "gain": 0.2917426824569702,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -606,7 +569,7 @@
     "channelFormat": "stereo",
     "monoSource": "sum"
   },
-  "tfs": {
+  "ejv": {
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -621,8 +584,7 @@
     "channelFormat": "stereo",
     "monoSource": "sum"
   },
-  "lgb": {
-    "sendMode": "post",
+  "grk": {
     "gain": 0.5011872053146362,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -637,7 +599,7 @@
     "channelFormat": "stereo",
     "monoSource": "sum"
   },
-  "xxy": {
+  "ysn": {
     "gain": 0.6531305313110352,
     "pan": 0.0,
     "inputGainDb": 0.0,
@@ -652,375 +614,7 @@
     "channelFormat": "stereo",
     "monoSource": "sum"
   },
-  "syz": {
-    "gain": 1.0,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "zsr": {
-    "sendMode": "post",
-    "gain": 0.21819275617599487,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "nsr": {
-    "sendMode": "post",
-    "gain": 0.029778767377138138,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "qwv": {
-    "sendMode": "post",
-    "gain": 0.24600405991077423,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "vaq": {
-    "sendMode": "post",
-    "gain": 1.0,
-    "pan": -5.960464477539063e-8,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "uxe": {
-    "sendMode": "post",
-    "gain": 0.25118860602378845,
-    "pan": -5.960464477539063e-8,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "qmc": {
-    "sendMode": "post",
-    "gain": 0.23988328874111176,
-    "pan": -5.960464477539063e-8,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "yjd": {
-    "sendMode": "post",
-    "gain": 0.7244359254837036,
-    "pan": -5.960464477539063e-8,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "iwl": {
-    "sendMode": "post",
-    "gain": 0.2786121368408203,
-    "pan": -5.960464477539063e-8,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "awm": {
-    "sendMode": "post",
-    "gain": 1.6032453775405884,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "bkw": {
-    "sendMode": "post",
-    "gain": 0.0003162277571391314,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "jmi": {
-    "sendMode": "post",
-    "gain": 0.0003162277571391314,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "zpg": {
-    "sendMode": "post",
-    "gain": 1.9952623844146729,
-    "pan": -0.005693197250366211,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "xnf": {
-    "sendMode": "post",
-    "gain": 0.4415704607963562,
-    "pan": -0.005693197250366211,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "nll": {
-    "sendMode": "post",
-    "gain": 0.3548133373260498,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "stp": {
-    "sendMode": "post",
-    "gain": 0.17782795429229736,
-    "pan": -0.005693197250366211,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "ado": {
-    "sendMode": "post",
-    "gain": 1.0,
-    "pan": -0.005693197250366211,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "soq": {
-    "sendMode": "post",
-    "gain": 1.0,
-    "pan": -0.005693197250366211,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "dnx": {
-    "sendMode": "post",
-    "gain": 1.0,
-    "pan": -0.005693197250366211,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "nrb": {
-    "sendMode": "post",
-    "gain": 1.0,
-    "pan": -5.960464477539063e-8,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "ukp": {
-    "sendMode": "post",
-    "gain": 0.8912508487701416,
-    "pan": -5.960464477539063e-8,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "cpj": {
-    "sendMode": "post",
-    "gain": 0.06309572607278824,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": true,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "tnw": {
-    "sendMode": "post",
-    "gain": 1.0,
-    "pan": 0.0,
-    "inputGainDb": 0.0,
-    "preampModel": "clean",
-    "muted": false,
-    "solo": false,
-    "spatial": {
-      "azimuth": 0.0,
-      "elevation": 0.0,
-      "distance": 1.0
-    },
-    "channelFormat": "stereo",
-    "monoSource": "sum"
-  },
-  "sjt": {
-    "sendMode": "post",
+  "aum": {
     "gain": 1.0,
     "pan": 0.0,
     "inputGainDb": 0.0,

@@ -1,93 +1,93 @@
 {
   "metadata": {
-    "id": "hjwggi",
+    "id": "vpqpcp",
     "name": "Heartbeats",
     "createdAt": "",
     "modifiedAt": ""
   },
   "markers": {
-    "wxf": {
-      "id": "wxf",
+    "yqd": {
+      "id": "yqd",
       "name": "Verse",
       "beat": 0.0
     },
-    "uec": {
-      "id": "uec",
+    "uxm": {
+      "id": "uxm",
       "name": "Chorus",
       "beat": 128.0
     },
-    "ejd": {
-      "id": "ejd",
+    "uzj": {
+      "id": "uzj",
       "name": "Verse",
       "beat": 288.0
     },
-    "ohi": {
-      "id": "ohi",
+    "djn": {
+      "id": "djn",
       "name": "Pre-chorus",
       "beat": 352.0
     },
-    "zvi": {
-      "id": "zvi",
+    "feh": {
+      "id": "feh",
       "name": "Chorus",
       "beat": 384.0
     },
-    "ano": {
-      "id": "ano",
+    "mom": {
+      "id": "mom",
       "name": "Bridge",
       "beat": 512.0
     },
-    "ewu": {
-      "id": "ewu",
+    "znc": {
+      "id": "znc",
       "name": "Pre-chorus",
       "beat": 736.0
     },
-    "ebg": {
-      "id": "ebg",
+    "wxg": {
+      "id": "wxg",
       "name": "Chorus",
       "beat": 768.0
     },
-    "bfd": {
-      "id": "bfd",
+    "eth": {
+      "id": "eth",
       "name": "Outro",
       "beat": 864.0
     },
-    "wlo": {
-      "id": "wlo",
+    "cla": {
+      "id": "cla",
       "name": "End",
       "beat": 928.0
     },
-    "ozx": {
-      "id": "ozx",
+    "yap": {
+      "id": "yap",
       "name": "Start",
       "beat": 1024.0
     },
-    "ltc": {
-      "id": "ltc",
+    "cij": {
+      "id": "cij",
       "name": "Chorus",
       "beat": 1088.0
     },
-    "xmw": {
-      "id": "xmw",
+    "jky": {
+      "id": "jky",
       "name": "Chorus",
       "beat": 1248.0
     },
-    "urc": {
-      "id": "urc",
+    "uii": {
+      "id": "uii",
       "name": "Bridge",
       "beat": 1376.0
     },
-    "mwu": {
-      "id": "mwu",
+    "ami": {
+      "id": "ami",
       "name": "Chorus",
       "beat": 1632.0
     },
-    "hpn": {
-      "id": "hpn",
+    "dlh": {
+      "id": "dlh",
       "name": "Outro",
       "beat": 1728.0
     },
-    "mfu": {
-      "id": "mfu",
+    "kif": {
+      "id": "kif",
       "name": "End",
       "beat": 1792.0
     }
@@ -98,62 +98,44 @@
     "bufferSize": 512
   },
   "trackAppearance": {},
-  "embeddedTemplates": {
-    "vibes-mxe3k7kzpzal": {
-      "formatVersion": 1,
-      "id": "vibes-mxe3k7kzpzal",
-      "kind": "vibes",
-      "name": "New space",
-      "description": "",
-      "version": 1,
-      "files": {
-        "logic": "// Custom Space — logic (Rune). Editor::new declares the params and\n// triggers the panel binds to by id (ui.knob('amount'), ui.button('go')).\n\npub fn describe() {\n  Editor::new(\"Space\").knob(\"amount\", 0.0, 1.0, 0.5).trigger(\"go\")\n}\n\npub fn new() { #{ amount: 0.5 } }\n\npub fn param(state, id, value) {\n  if id == \"amount\" { state.amount = value; }\n}\n\npub fn trigger(state, id, args) {\n  emit(id, #{ amount: state.amount });\n  []\n}\n",
-        "logicRs": "// Custom Space — logic (Rust, compiled to wasm32). Same shape as the Rune\n// starter: describe params / triggers by id, keep state, react to them.\n// The panel binds to the ids (ui.knob('amount'), ui.button('go')).\nuse songbird_vibefx_sdk::EditorDescriptor;\n\nsongbird_vibefx_sdk::editor! {\n    describe: EditorDescriptor::new(\"Space\").knob(\"amount\", 0.0, 1.0, 0.5).trigger(\"go\"),\n\n    state: { amount: f64 = 0.5 },\n\n    param(state, id, value, _out) {\n        if id == \"amount\" { state.amount = value; }\n    }\n\n    trigger(state, id, _args, out) {\n        out.emit(id, serde_json::json!({ \"amount\": state.amount }));\n    }\n}\n",
-        "main.ts": "// New space — panel. Compose the design-system builders\n// and mount the tree once; `.link(id)` binds a knob to a param the logic declares,\n// `button(id)` fires a declared trigger. The Docs pane has the full vocabulary.\n\nmount(\n  shell({ accent: 'teal' },\n    section('New space', { icon: 'Activity' },\n      knob().link('amount'),\n      button('go', { label: 'Go' }))));\n",
-        "prompt": ""
-      },
-      "meta": {},
-      "createdAt": 1796697935459,
-      "modifiedAt": 1796697935460
-    }
-  },
+  "embeddedTemplates": {},
   "videoFilePath": null,
   "spaces": [
     {
-      "id": "space-envgti",
+      "id": "space-vbqoda",
       "view": "arrange",
       "name": "Record",
       "mixerStage": "record"
     },
     {
-      "id": "space-mzwdtf",
+      "id": "space-zifsjb",
       "view": "palette",
       "name": "Sound Design"
     },
     {
-      "id": "space-duyltc",
+      "id": "space-jnrufx",
       "view": "arrange",
       "name": "Compose",
       "mixerStage": "compose"
     },
     {
-      "id": "space-xdjcwj",
+      "id": "space-vrklye",
       "view": "arrange",
       "name": "Mix",
       "mixerStage": "mix"
     },
     {
-      "id": "space-pkouyc",
+      "id": "space-ozjegb",
       "view": "arrange",
       "name": "Master",
       "mixerStage": "master"
     },
     {
-      "id": "space-zmdygm",
+      "id": "space-ojnupf",
       "view": "perform"
     },
     {
-      "id": "space-vobyal",
+      "id": "space-orryeq",
       "view": "custom"
     }
   ]

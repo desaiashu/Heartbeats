@@ -856,7 +856,7 @@
   },
   "zagg": {
     "id": "zagg",
-    "trackId": "nsr",
+    "trackId": "tag",
     "name": "polybrute 3",
     "startBeat": 0.0,
     "lengthBeats": 2244.0,
@@ -889,7 +889,7 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "laneIndex": 8,
+    "performSlot": 8,
     "gain": 1.0,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
@@ -1006,7 +1006,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "jbjkga",
+          "id": "xjalkr",
           "note": 72,
           "velocity": 92,
           "beat": 3.25,
@@ -1043,7 +1043,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "aqbkwj",
+          "id": "mhxxze",
           "note": 72,
           "velocity": 92,
           "beat": 3.25,
@@ -1080,7 +1080,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "quesvo",
+          "id": "ewkrdk",
           "note": 60,
           "velocity": 100,
           "beat": 0.0,
@@ -1088,7 +1088,7 @@
           "channel": 0
         },
         {
-          "id": "wfaery",
+          "id": "lyarmk",
           "note": 60,
           "velocity": 100,
           "beat": 1.0,
@@ -1096,7 +1096,7 @@
           "channel": 0
         },
         {
-          "id": "hjqfiu",
+          "id": "zitpbp",
           "note": 60,
           "velocity": 100,
           "beat": 2.0,
@@ -1104,7 +1104,7 @@
           "channel": 0
         },
         {
-          "id": "xxvuzw",
+          "id": "rqqajj",
           "note": 60,
           "velocity": 100,
           "beat": 3.0,
@@ -1132,7 +1132,7 @@
   },
   "zajd": {
     "id": "zajd",
-    "trackId": "vaq",
+    "trackId": "taj",
     "name": "sidechain - clip",
     "startBeat": 0.0,
     "lengthBeats": 4.0,
@@ -1141,7 +1141,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "utkxkt",
+          "id": "quyoby",
           "note": 60,
           "velocity": 100,
           "beat": 0.0,
@@ -1149,7 +1149,7 @@
           "channel": 0
         },
         {
-          "id": "torrrm",
+          "id": "kziuay",
           "note": 60,
           "velocity": 100,
           "beat": 1.0,
@@ -1157,7 +1157,7 @@
           "channel": 0
         },
         {
-          "id": "hwjxvc",
+          "id": "hyprfk",
           "note": 60,
           "velocity": 100,
           "beat": 2.0,
@@ -1165,7 +1165,7 @@
           "channel": 0
         },
         {
-          "id": "pqqmym",
+          "id": "cgobfw",
           "note": 60,
           "velocity": 100,
           "beat": 3.0,
@@ -1176,7 +1176,7 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "laneIndex": 6,
+    "performSlot": 6,
     "gain": 1.0,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
@@ -1203,7 +1203,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "ertecv",
+          "id": "oseacd",
           "note": 36,
           "velocity": 100,
           "beat": 0.0,
@@ -1211,7 +1211,7 @@
           "channel": 0
         },
         {
-          "id": "ceccrc",
+          "id": "wawyey",
           "note": 36,
           "velocity": 100,
           "beat": 1.0,
@@ -1219,7 +1219,7 @@
           "channel": 0
         },
         {
-          "id": "gltvqj",
+          "id": "ikgmid",
           "note": 36,
           "velocity": 41,
           "beat": 1.5,
@@ -1227,7 +1227,7 @@
           "channel": 0
         },
         {
-          "id": "xssohf",
+          "id": "zizwsq",
           "note": 36,
           "velocity": 100,
           "beat": 2.0,
@@ -1235,7 +1235,7 @@
           "channel": 0
         },
         {
-          "id": "zjovjf",
+          "id": "shytus",
           "note": 36,
           "velocity": 25,
           "beat": 2.25,
@@ -1243,7 +1243,7 @@
           "channel": 0
         },
         {
-          "id": "codqul",
+          "id": "sxfptv",
           "note": 36,
           "velocity": 100,
           "beat": 3.0,
@@ -1280,7 +1280,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "hcizih",
+          "id": "jowpgt",
           "note": 36,
           "velocity": 100,
           "beat": 0.0,
@@ -1288,7 +1288,7 @@
           "channel": 0
         },
         {
-          "id": "leviuu",
+          "id": "mjzedg",
           "note": 36,
           "velocity": 100,
           "beat": 1.0,
@@ -1296,7 +1296,7 @@
           "channel": 0
         },
         {
-          "id": "beozec",
+          "id": "nbzxxq",
           "note": 36,
           "velocity": 41,
           "beat": 1.5,
@@ -1304,7 +1304,7 @@
           "channel": 0
         },
         {
-          "id": "uxwceu",
+          "id": "bhnxxx",
           "note": 36,
           "velocity": 100,
           "beat": 2.0,
@@ -1312,7 +1312,7 @@
           "channel": 0
         },
         {
-          "id": "ikyfiw",
+          "id": "pleyfd",
           "note": 36,
           "velocity": 25,
           "beat": 2.25,
@@ -1320,7 +1320,7 @@
           "channel": 0
         },
         {
-          "id": "ybelwx",
+          "id": "jipyhs",
           "note": 36,
           "velocity": 100,
           "beat": 3.0,
@@ -1357,7 +1357,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "ihcogd",
+          "id": "dqnoyq",
           "note": 64,
           "velocity": 100,
           "beat": 0.0,
@@ -1365,7 +1365,7 @@
           "channel": 0
         },
         {
-          "id": "pqrged",
+          "id": "akjfwe",
           "note": 64,
           "velocity": 100,
           "beat": 1.0,
@@ -1373,7 +1373,7 @@
           "channel": 0
         },
         {
-          "id": "acqcve",
+          "id": "wqnoie",
           "note": 64,
           "velocity": 41,
           "beat": 1.5,
@@ -1397,7 +1397,7 @@
   },
   "zalf": {
     "id": "zalf",
-    "trackId": "qmc",
+    "trackId": "tal",
     "name": "kick - clip",
     "startBeat": 0.0,
     "lengthBeats": 4.0,
@@ -1408,7 +1408,7 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "laneIndex": 7,
+    "performSlot": 7,
     "gain": 1.0,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
@@ -1435,7 +1435,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "yqyluf",
+          "id": "tqbnnl",
           "note": 38,
           "velocity": 90,
           "beat": 0.09137503121883128,
@@ -1549,7 +1549,7 @@
   },
   "zanp": {
     "id": "zanp",
-    "trackId": "yjd",
+    "trackId": "tan",
     "name": "piano 2",
     "startBeat": 0.0,
     "lengthBeats": 16.0,
@@ -1581,7 +1581,7 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "laneIndex": 5,
+    "performSlot": 5,
     "gain": 1.0,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
@@ -1775,7 +1775,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "bxmiuy",
+          "id": "jmbhed",
           "note": 57,
           "velocity": 100,
           "beat": 0.0,
@@ -1783,7 +1783,7 @@
           "channel": 0
         },
         {
-          "id": "morzsa",
+          "id": "yvxqzg",
           "note": 57,
           "velocity": 100,
           "beat": 0.25,
@@ -1791,7 +1791,7 @@
           "channel": 0
         },
         {
-          "id": "hadzhs",
+          "id": "xretxw",
           "note": 57,
           "velocity": 100,
           "beat": 0.5,
@@ -1799,7 +1799,7 @@
           "channel": 0
         },
         {
-          "id": "dgkpsv",
+          "id": "dxqxno",
           "note": 57,
           "velocity": 100,
           "beat": 0.75,
@@ -1807,7 +1807,7 @@
           "channel": 0
         },
         {
-          "id": "oihywd",
+          "id": "duwhpj",
           "note": 57,
           "velocity": 100,
           "beat": 1.0,
@@ -1815,7 +1815,7 @@
           "channel": 0
         },
         {
-          "id": "xfqdoc",
+          "id": "ysmqcx",
           "note": 57,
           "velocity": 100,
           "beat": 1.25,
@@ -1823,7 +1823,7 @@
           "channel": 0
         },
         {
-          "id": "uisecr",
+          "id": "swwisb",
           "note": 57,
           "velocity": 100,
           "beat": 1.5,
@@ -1831,7 +1831,7 @@
           "channel": 0
         },
         {
-          "id": "nrejuw",
+          "id": "ufruhi",
           "note": 57,
           "velocity": 100,
           "beat": 1.75,
@@ -1839,7 +1839,7 @@
           "channel": 0
         },
         {
-          "id": "jpmfxo",
+          "id": "gufxqv",
           "note": 57,
           "velocity": 100,
           "beat": 2.0,
@@ -1847,7 +1847,7 @@
           "channel": 0
         },
         {
-          "id": "hlwzgq",
+          "id": "fihoty",
           "note": 57,
           "velocity": 100,
           "beat": 2.25,
@@ -1855,7 +1855,7 @@
           "channel": 0
         },
         {
-          "id": "zialad",
+          "id": "vgzxsl",
           "note": 57,
           "velocity": 100,
           "beat": 2.5,
@@ -1863,7 +1863,7 @@
           "channel": 0
         },
         {
-          "id": "xssara",
+          "id": "ytlgfi",
           "note": 57,
           "velocity": 100,
           "beat": 2.75,
@@ -1871,7 +1871,7 @@
           "channel": 0
         },
         {
-          "id": "oolffm",
+          "id": "udniei",
           "note": 57,
           "velocity": 100,
           "beat": 3.0,
@@ -1879,7 +1879,7 @@
           "channel": 0
         },
         {
-          "id": "emmqng",
+          "id": "solzsq",
           "note": 57,
           "velocity": 100,
           "beat": 3.25,
@@ -1887,7 +1887,7 @@
           "channel": 0
         },
         {
-          "id": "dkaktj",
+          "id": "nntssf",
           "note": 57,
           "velocity": 100,
           "beat": 3.5,
@@ -1895,7 +1895,7 @@
           "channel": 0
         },
         {
-          "id": "ivblel",
+          "id": "tvmmrr",
           "note": 57,
           "velocity": 100,
           "beat": 3.75,
@@ -3367,7 +3367,7 @@
   },
   "zavx": {
     "id": "zavx",
-    "trackId": "soq",
+    "trackId": "tbb",
     "name": "Cm - Jazz Speaks [2023-04-26 202013]",
     "startBeat": 0.0,
     "lengthBeats": 644.3288573405761,
@@ -3399,7 +3399,7 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "laneIndex": 6,
+    "performSlot": 6,
     "gain": 1.0,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
@@ -3611,7 +3611,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "hrxyhj",
+          "id": "joaivl",
           "note": 45,
           "velocity": 100,
           "beat": 0.0,
@@ -3794,30 +3794,6 @@
       "beatGridUserEdited": true,
       "gridAnchorBeat": null,
       "gridDownbeatBeat": 0.0
-    },
-    "araEnabled": false,
-    "araBypassed": false,
-    "gain": 1.0,
-    "fadeInBeats": 0.0,
-    "fadeOutBeats": 0.0,
-    "fadeCurve": 1.0,
-    "loopEnabled": false,
-    "reversed": false,
-    "swing": {
-      "amount": 0.0,
-      "mode": "eighth"
-    }
-  },
-  "pvob": {
-    "id": "pvob",
-    "trackId": "taq",
-    "name": "MIDI",
-    "startBeat": 576.0,
-    "lengthBeats": 64.0,
-    "offsetBeats": 0.0,
-    "source": {
-      "type": "Midi",
-      "notes": []
     },
     "araEnabled": false,
     "araBypassed": false,

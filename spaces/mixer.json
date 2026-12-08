@@ -1,7 +1,7 @@
 {
   "master": {
     "id": "mxx",
-    "gain": 0.5710843801498413,
+    "gain": 1.0,
     "muted": false,
     "mono": false
   },
@@ -113,279 +113,27 @@
   },
   "sends": [
     {
-      "trackId": "ado",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "ado",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "ado",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "awm",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "awm",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "awm",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "bkw",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "bkw",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "bkw",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "cpj",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "cpj",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "cpj",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "dnx",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "dnx",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "dnx",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "iwl",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "iwl",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "iwl",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "jmi",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "jmi",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "jmi",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "lgb",
+      "trackId": "grk",
       "returnId": "raa",
       "gain": 0.5011872053146362,
       "preFader": false,
       "feedback": false
     },
     {
-      "trackId": "lgb",
+      "trackId": "grk",
       "returnId": "rab",
       "gain": 0.26001596450805664,
       "preFader": false,
       "feedback": false
     },
     {
-      "trackId": "lgb",
+      "trackId": "grk",
       "returnId": "rac",
       "gain": 0.3467368483543396,
       "preFader": false,
       "feedback": false
     },
     {
-      "trackId": "nll",
-      "returnId": "raa",
-      "gain": 0.18620871007442474,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "nll",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "nll",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "nrb",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "nrb",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "nrb",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "nsr",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "nsr",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "nsr",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qmc",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qmc",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qmc",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qwv",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qwv",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "qwv",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
       "trackId": "raa",
       "returnId": "raa",
       "gain": 0.0,
@@ -443,69 +191,6 @@
     },
     {
       "trackId": "rac",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "sjt",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "sjt",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "sjt",
-      "returnId": "rac",
-      "gain": 0.05011871084570885,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "soq",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "soq",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "soq",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "stp",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "stp",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "stp",
       "returnId": "rac",
       "gain": 0.0,
       "preFader": false,
@@ -1287,181 +972,13 @@
       "gain": 0.0,
       "preFader": false,
       "feedback": false
-    },
-    {
-      "trackId": "tnw",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tnw",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "tnw",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "ukp",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "ukp",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "ukp",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "uxe",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "uxe",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "uxe",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "vaq",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "vaq",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "vaq",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "xnf",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "xnf",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "xnf",
-      "returnId": "rac",
-      "gain": 0.5011872053146362,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "yjd",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "yjd",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "yjd",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "zpg",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "zpg",
-      "returnId": "rab",
-      "gain": 0.25703954696655273,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "zpg",
-      "returnId": "rac",
-      "gain": 0.5011872053146362,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "zsr",
-      "returnId": "raa",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "zsr",
-      "returnId": "rab",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
-    },
-    {
-      "trackId": "zsr",
-      "returnId": "rac",
-      "gain": 0.0,
-      "preFader": false,
-      "feedback": false
     }
   ],
   "returns": {
     "raa": {
       "id": "raa",
       "name": "A-hall",
-      "letter": "A",
+      "letter": "",
       "busIndex": 0,
       "gain": 1.0,
       "pan": -5.960464477539063e-8,
@@ -1470,7 +987,7 @@
     "rab": {
       "id": "rab",
       "name": "B-plate",
-      "letter": "B",
+      "letter": "",
       "busIndex": 1,
       "gain": 1.0,
       "pan": -5.960464477539063e-8,
@@ -1479,7 +996,7 @@
     "rac": {
       "id": "rac",
       "name": "C-delay",
-      "letter": "C",
+      "letter": "",
       "busIndex": 2,
       "gain": 1.0,
       "pan": -5.960464477539063e-8,

@@ -1330,7 +1330,7 @@
   },
   "zaez": {
     "id": "zaez",
-    "trackId": "zsr",
+    "trackId": "taf",
     "name": "polybrute 3",
     "startBeat": 0.0,
     "lengthBeats": 128.0,
@@ -1883,7 +1883,7 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "laneIndex": 11,
+    "performSlot": 11,
     "gain": 1.0,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
@@ -1992,7 +1992,7 @@
   },
   "zahm": {
     "id": "zahm",
-    "trackId": "qwv",
+    "trackId": "tah",
     "name": "polybrute 1",
     "startBeat": 0.0,
     "lengthBeats": 592.0,
@@ -2024,7 +2024,7 @@
     },
     "araEnabled": false,
     "araBypassed": false,
-    "laneIndex": 4,
+    "performSlot": 4,
     "gain": 1.0,
     "fadeInBeats": 0.0,
     "fadeOutBeats": 0.0,
@@ -2051,7 +2051,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "zaknea",
+          "id": "jxbjxr",
           "note": 72,
           "velocity": 92,
           "beat": 3.25,
@@ -2088,7 +2088,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "hlzyfy",
+          "id": "kpvabt",
           "note": 60,
           "velocity": 100,
           "beat": 0.0,
@@ -2096,7 +2096,7 @@
           "channel": 0
         },
         {
-          "id": "rcxfkj",
+          "id": "qvdsda",
           "note": 60,
           "velocity": 100,
           "beat": 1.0,
@@ -2104,7 +2104,7 @@
           "channel": 0
         },
         {
-          "id": "fxcldn",
+          "id": "zpmawp",
           "note": 60,
           "velocity": 100,
           "beat": 2.0,
@@ -2112,7 +2112,7 @@
           "channel": 0
         },
         {
-          "id": "opqgit",
+          "id": "oafwvg",
           "note": 60,
           "velocity": 100,
           "beat": 3.0,
@@ -2149,7 +2149,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "hmxiqk",
+          "id": "kgvglu",
           "note": 36,
           "velocity": 100,
           "beat": 0.0,
@@ -2157,7 +2157,7 @@
           "channel": 0
         },
         {
-          "id": "fknoqh",
+          "id": "mxpwhv",
           "note": 36,
           "velocity": 100,
           "beat": 1.0,
@@ -2165,7 +2165,7 @@
           "channel": 0
         },
         {
-          "id": "igabev",
+          "id": "umhskh",
           "note": 36,
           "velocity": 41,
           "beat": 1.5,
@@ -2173,7 +2173,7 @@
           "channel": 0
         },
         {
-          "id": "upxekh",
+          "id": "zomgcx",
           "note": 36,
           "velocity": 100,
           "beat": 2.0,
@@ -2181,7 +2181,7 @@
           "channel": 0
         },
         {
-          "id": "lktwlc",
+          "id": "yjwcto",
           "note": 36,
           "velocity": 25,
           "beat": 2.25,
@@ -2189,7 +2189,7 @@
           "channel": 0
         },
         {
-          "id": "scyzqi",
+          "id": "copmrl",
           "note": 36,
           "velocity": 100,
           "beat": 3.0,
@@ -2226,7 +2226,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "wfrlox",
+          "id": "sofigg",
           "note": 36,
           "velocity": 100,
           "beat": 0.0,
@@ -2234,7 +2234,7 @@
           "channel": 0
         },
         {
-          "id": "duqcmc",
+          "id": "cjuckg",
           "note": 36,
           "velocity": 100,
           "beat": 1.0,
@@ -2242,7 +2242,7 @@
           "channel": 0
         },
         {
-          "id": "vbzeaj",
+          "id": "pgskca",
           "note": 36,
           "velocity": 41,
           "beat": 1.5,
@@ -2250,7 +2250,7 @@
           "channel": 0
         },
         {
-          "id": "pafdqf",
+          "id": "fuyknu",
           "note": 36,
           "velocity": 100,
           "beat": 2.0,
@@ -2258,7 +2258,7 @@
           "channel": 0
         },
         {
-          "id": "xsxcjr",
+          "id": "pkohno",
           "note": 36,
           "velocity": 25,
           "beat": 2.25,
@@ -2266,7 +2266,7 @@
           "channel": 0
         },
         {
-          "id": "bqcfpz",
+          "id": "fbknax",
           "note": 36,
           "velocity": 100,
           "beat": 3.0,
@@ -2303,7 +2303,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "aivlzr",
+          "id": "nplikf",
           "note": 64,
           "velocity": 100,
           "beat": 0.0,
@@ -2311,7 +2311,7 @@
           "channel": 0
         },
         {
-          "id": "qskgei",
+          "id": "dopnvp",
           "note": 64,
           "velocity": 100,
           "beat": 1.0,
@@ -2319,7 +2319,7 @@
           "channel": 0
         },
         {
-          "id": "bxpyaq",
+          "id": "rufxnx",
           "note": 64,
           "velocity": 41,
           "beat": 1.5,
@@ -2327,7 +2327,7 @@
           "channel": 0
         },
         {
-          "id": "rpanbu",
+          "id": "zyskvd",
           "note": 64,
           "velocity": 100,
           "beat": 2.0,
@@ -2335,7 +2335,7 @@
           "channel": 0
         },
         {
-          "id": "pxhtil",
+          "id": "tqizzi",
           "note": 64,
           "velocity": 25,
           "beat": 2.25,
@@ -2343,7 +2343,7 @@
           "channel": 0
         },
         {
-          "id": "eyqhia",
+          "id": "iuhfep",
           "note": 64,
           "velocity": 100,
           "beat": 3.0,
@@ -2376,7 +2376,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "pahxyz",
+          "id": "jombtq",
           "note": 64,
           "velocity": 100,
           "beat": 0.0,
@@ -2384,7 +2384,7 @@
           "channel": 0
         },
         {
-          "id": "gdwghx",
+          "id": "rxlhwz",
           "note": 64,
           "velocity": 100,
           "beat": 1.0,
@@ -2392,7 +2392,7 @@
           "channel": 0
         },
         {
-          "id": "mswuut",
+          "id": "sjzdto",
           "note": 64,
           "velocity": 41,
           "beat": 1.5,
@@ -2400,7 +2400,7 @@
           "channel": 0
         },
         {
-          "id": "ddkgyg",
+          "id": "sljzrp",
           "note": 64,
           "velocity": 100,
           "beat": 2.0,
@@ -2408,7 +2408,7 @@
           "channel": 0
         },
         {
-          "id": "lnpnrh",
+          "id": "kgefmk",
           "note": 64,
           "velocity": 25,
           "beat": 2.25,
@@ -2416,7 +2416,7 @@
           "channel": 0
         },
         {
-          "id": "yhbjks",
+          "id": "nnotvi",
           "note": 64,
           "velocity": 100,
           "beat": 3.0,
@@ -2453,7 +2453,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "teqqsa",
+          "id": "ksddyc",
           "note": 38,
           "velocity": 82,
           "beat": 0.0,
@@ -4232,7 +4232,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "djfgnt",
+          "id": "nktzdw",
           "note": 60,
           "velocity": 100,
           "beat": 0.0,
@@ -4240,7 +4240,7 @@
           "channel": 0
         },
         {
-          "id": "hfexwb",
+          "id": "yummvz",
           "note": 65,
           "velocity": 100,
           "beat": 0.0,
@@ -4248,7 +4248,7 @@
           "channel": 0
         },
         {
-          "id": "glyfsk",
+          "id": "egpmlr",
           "note": 71,
           "velocity": 100,
           "beat": 0.0,
@@ -4511,7 +4511,7 @@
       "type": "Midi",
       "notes": [
         {
-          "id": "hsdzpl",
+          "id": "agmspk",
           "note": 45,
           "velocity": 100,
           "beat": 0.0,
@@ -4519,7 +4519,7 @@
           "channel": 0
         },
         {
-          "id": "xpgnou",
+          "id": "lhrajj",
           "note": 45,
           "velocity": 100,
           "beat": 8.0,

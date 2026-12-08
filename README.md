@@ -6,9 +6,9 @@ A [Songbird](https://tivra.com) project.
 |---|---|
 | Tempo | 120 BPM |
 | Meter | 4/4 |
-| Tracks | 68 |
-| Clips | 676 |
-| Plugins | 206 |
+| Tracks | 45 |
+| Clips | 675 |
+| Plugins | 126 |
 | Automation lanes | 0 |
 
 ## Tracks
@@ -21,61 +21,38 @@ A [Songbird](https://tivra.com) project.
 - Audio
 - Audio
 - Pad
-- Pad (Perform)
 - Pad
-- Pad (Perform)
 - Pad
-- Pad (Perform)
 - 11-Kaiser Permanente San Francisco Medical Center
 - 12-Group
 - sidechain
-- sidechain (Perform)
 - kick
-- kick (Perform)
 - kick
-- kick (Perform)
 - 16-KORG MS-20 V
 - piano
-- piano (Perform)
 - bass
-- bass (Perform)
 - snare
-- snare (Perform)
 - midi
 - matriarch -m
 - juno -m
 - sub37 -m
-- sub37 -m (Perform)
 - polybrute -m
-- polybrute -m (Perform)
 - piano -m
 - juno -e
 - heartbeat
-- heartbeat (Perform)
 - heartbeat
-- heartbeat (Perform)
 - 29-Skaka
-- 29-Skaka (Perform)
 - 30-Group
 - Audio
-- Audio (Perform)
 - Audio
-- Audio (Perform)
 - Audio
-- Audio (Perform)
 - Audio
-- Audio (Perform)
 - Audio
 - matriarch
-- matriarch (Perform)
 - sub37
-- sub37 (Perform)
 - 38-Surge
-- 38-Surge (Perform)
 - Audio
-- Audio (Perform)
 - Audio
-- Audio (Perform)
 - Audio
 - Audio
 - A-hall
