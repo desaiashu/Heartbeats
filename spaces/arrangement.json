@@ -417,8 +417,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "drc": {
-      "id": "drc",
+    "efz": {
+      "id": "efz",
       "name": "2-Group",
       "trackType": "group",
       "auditionLane": null,
@@ -427,8 +427,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "ejv": {
-      "id": "ejv",
+    "bpk": {
+      "id": "bpk",
       "name": "midi",
       "trackType": "group",
       "auditionLane": null,
@@ -437,8 +437,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "grk": {
-      "id": "grk",
+    "qua": {
+      "id": "qua",
       "name": "30-Group",
       "trackType": "group",
       "auditionLane": null,
@@ -447,8 +447,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "ysn": {
-      "id": "ysn",
+    "ype": {
+      "id": "ype",
       "name": "Atmosphere",
       "trackType": "group",
       "auditionLane": null,
@@ -457,8 +457,8 @@
       "dubState": "empty",
       "audioTakeLaneCount": 0
     },
-    "aum": {
-      "id": "aum",
+    "ezf": {
+      "id": "ezf",
       "name": "12-Group",
       "trackType": "group",
       "auditionLane": null,
@@ -469,8 +469,8 @@
     }
   },
   "trackOrder": [
-    "ysn",
-    "drc",
+    "ype",
+    "efz",
     "taa",
     "tab",
     "tac",
@@ -480,7 +480,7 @@
     "tag",
     "tah",
     "tai",
-    "aum",
+    "ezf",
     "taj",
     "tak",
     "tal",
@@ -488,7 +488,7 @@
     "tan",
     "tao",
     "tap",
-    "ejv",
+    "bpk",
     "taq",
     "tar",
     "tas",
@@ -498,7 +498,7 @@
     "taw",
     "tax",
     "tay",
-    "grk",
+    "qua",
     "taz",
     "tba",
     "tbb",
@@ -516,8 +516,8 @@
     "rac"
   ],
   "groups": {
-    "drc": {
-      "id": "drc",
+    "efz": {
+      "id": "efz",
       "members": [
         "taa",
         "tab",
@@ -526,8 +526,8 @@
         "tae"
       ]
     },
-    "ejv": {
-      "id": "ejv",
+    "bpk": {
+      "id": "bpk",
       "members": [
         "taq",
         "tar",
@@ -537,8 +537,8 @@
         "tav"
       ]
     },
-    "grk": {
-      "id": "grk",
+    "qua": {
+      "id": "qua",
       "members": [
         "taz",
         "tba",
@@ -546,18 +546,18 @@
         "tbc"
       ]
     },
-    "ysn": {
-      "id": "ysn",
+    "ype": {
+      "id": "ype",
       "members": [
-        "drc",
+        "efz",
         "taf",
         "tag",
         "tah",
         "tai"
       ]
     },
-    "aum": {
-      "id": "aum",
+    "ezf": {
+      "id": "ezf",
       "members": [
         "taj",
         "tak",
@@ -566,17 +566,17 @@
         "tan",
         "tao",
         "tap",
-        "ejv",
+        "bpk",
         "taw",
         "tax",
         "tay",
-        "grk"
+        "qua"
       ]
     }
   },
   "sections": {
-    "ybz": {
-      "id": "ybz",
+    "xym": {
+      "id": "xym",
       "name": "song",
       "startBeat": 0.0,
       "lengthBeats": 9072.0,

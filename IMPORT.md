@@ -1,7 +1,7 @@
 # Imported from Ableton
 
 - Source: `/Users/Ashu/Desktop/Studio Collective/Sunday Sessions/Heartbeats Project/Heartbeats arr 4.als`
-- Options: none; importer 2; 2026-12-08T15:21:21
+- Options: none; importer 2; 2026-12-08T15:23:38
 
 ## Counts
 
@@ -65,4 +65,8 @@ The plugin's name would load its VST3, where Live's AU state does not restore.
 - automation in clips: MIDI controller or clip-internal envelope (out of scope) (×29)
 - automation: send level (Tivra lanes cannot drive sends)
 - drum pads over 16 on kick: KM_DM_KICK30, KM_DM_KICK31, KM_DM_KICK15 (×2)
+
+## Kept from the project before this import
+
+- carried from /tmp/tiv1327-port/carry/Heartbeats: 7 spaces, 1 custom templates, 0 panel notes, 0 palette nodes
 

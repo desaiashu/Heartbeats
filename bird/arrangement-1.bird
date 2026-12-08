@@ -4,12 +4,12 @@ sig
   scale C chromatic
 
 arr
-  song 2268 |ybz
+  song 2268 |xym
 
 tracks
-  1 Atmosphere |ysn
+  1 Atmosphere |ype
     type midi
-  2 2-Group |drc
+  2 2-Group |efz
     type midi
   3 Audio |taa
     type audio
@@ -29,7 +29,7 @@ tracks
     type audio
   11 11-Kaiser Permanente San Francisco Medical Center |tai
     type midi
-  12 12-Group |aum
+  12 12-Group |ezf
     type midi
   13 sidechain |taj
     type midi
@@ -45,7 +45,7 @@ tracks
     type audio
   19 snare |tap
     type audio
-  20 midi |ejv
+  20 midi |bpk
     type midi
   21 matriarch -m |taq
     type midi
@@ -65,7 +65,7 @@ tracks
     type audio
   29 29-Skaka |tay
     type midi
-  30 30-Group |grk
+  30 30-Group |qua
     type midi
   31 Audio |taz
     type audio
