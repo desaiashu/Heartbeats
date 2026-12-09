@@ -1,12 +1,12 @@
 # Imported from Ableton
 
 - Source: `Heartbeats arr 4.als`
-- Options: --assets reference; importer 2; 2026-12-08T15:33:58
+- Options: --assets reference; importer 2; 2026-12-08T22:58:27
 
 ## Counts
 
 - Tracks: 24 audio + 13 MIDI + 5 groups + 3 returns in → 45 out.
-- Clips: 675 in (61 on take lanes, 60 in Perform) → 675 out; notes 1762; warp grids 407 (10738 markers); muted 15.
+- Clips: 675 in (61 on take lanes, 60 in Perform) → 675 out; notes 1595; warp grids 407 (10738 markers); muted 15.
 - Perform: 23 lanes, 12 parts, 60 slots.
 - Automation: 0 lanes, 0 points; clip lanes 0.
 - Plugins: 126 instances, 74 with Live's saved state, 9 sidechains; sampler zones 2.
@@ -72,5 +72,5 @@ The plugin's name would load its VST3, where Live's AU state does not restore.
 
 ## Assets
 
-- Samples are reference-mode manifest rows: 49 rows (50 new, 0 reused), 2,236,457,364 bytes. Clips and plugin sample keys use the rows' `samples/<name>` paths; the bytes are in the blob cache and, after a resync, on R2.
+- Samples are reference-mode manifest rows: 49 rows (0 new, 49 reused), 2,236,457,364 bytes. Clips and plugin sample keys use the rows' `samples/<name>` paths; the bytes are in the blob cache and, after a resync, on R2.
 
