@@ -94,75 +94,67 @@ tracks
 
 sec song
   trk 3 Audio |taa
-    c 0:0 8:0 |zaaa
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-    c 8:0 8:0 |zaab
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-    c 16:0 8:0 |zaac
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-    c 24:0 8:0 |zaad
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-    c 32:0 64:0 |zaae
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 8:0
-    c 96:0 16:0 |zaaf
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 56:0
-    c 112:0 16:0 |zaag
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 56:0
-    c 128:0 89:32 |zaah
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 72:0
-    c 256:0 8:0 |zaai
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-    c 264:0 8:0 |zaaj
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-    c 272:0 40:0 |zaak
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 8:0
-    c 312:0 16:0 |zaal
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 56:0
-    c 328:0 16:0 |zaam
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 56:0
-    c 344:0 89:32 |zaan
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 72:0
     c 1016:0 16:0 |zaao
       'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 40:0
+    c 24:0 8:0 |zaad
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+    c 256:0 8:0 |zaai
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+    c 344:0 89:32 |zaan
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 72:0
+    c 16:0 8:0 |zaac
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+    c 128:0 89:32 |zaah
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 72:0
+    c 328:0 16:0 |zaam
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 56:0
+    c 8:0 8:0 |zaab
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+    c 112:0 16:0 |zaag
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 56:0
+    c 312:0 16:0 |zaal
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 56:0
+    c 0:0 8:0 |zaaa
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+    c 96:0 16:0 |zaaf
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 56:0
+    c 272:0 40:0 |zaak
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 8:0
+    c 32:0 64:0 |zaae
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 8:0
+    c 264:0 8:0 |zaaj
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
   trk 4 Audio |tab
-    c 0:0 8:0 |zaap
+    c 328:0 16:0 |zabb
+      lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-    c 8:0 8:0 |zaaq
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-    c 16:0 8:0 |zaar
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-    c 24:0 8:0 |zaas
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      o 8:0
     c 32:0 64:0 |zaat
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 96:0 16:0 |zaau
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 112:0 16:0 |zaav
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 128:0 104:0 |zaaw
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 256:0 8:0 |zaax
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
     c 264:0 8:0 |zaay
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-    c 272:0 40:0 |zaaz
+    c 344:0 120:0 |zabc
+      lp 0:0 16:0
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      o 8:0
+    c 24:0 8:0 |zaas
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+    c 256:0 8:0 |zaax
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+    c 16:0 8:0 |zaar
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+    c 128:0 104:0 |zaaw
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
@@ -170,95 +162,103 @@ sec song
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 328:0 16:0 |zabb
+    c 8:0 8:0 |zaaq
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+    c 112:0 16:0 |zaav
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 344:0 120:0 |zabc
+    c 0:0 8:0 |zaap
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+    c 96:0 16:0 |zaau
+      lp 0:0 16:0
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      o 8:0
+    c 272:0 40:0 |zaaz
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
   trk 5 Audio |tac
-    c 0:0 8:0 |zabd
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-    c 8:0 8:0 |zabe
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-    c 16:0 8:0 |zabf
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-    c 24:0 8:0 |zabg
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-    c 32:0 38:318 |zabh
+    c 272:0 38:318 |zabr
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 70:318 25:66 |zabi
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
-    c 96:0 16:0 |zabj
+    c 435:122 28:262 |zaby
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      o 8:0
+    c 0:0 8:0 |zabd
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+    c 312:0 16:0 |zabt
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 17:66
-    c 112:0 16:0 |zabk
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-      o 17:66
-    c 128:0 13:253 |zabl
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-      o 33:66
-    c 141:253 38:318 |zabm
+    c 310:318 1:66 |zabs
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 180:187 38:318 |zabn
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
-    c 219:122 12:262 |zabo
+    c 8:0 8:0 |zabe
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-      o 8:0
-    c 256:0 8:0 |zabp
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-    c 264:0 8:0 |zabq
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-    c 272:0 38:318 |zabr
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-      o 8:0
-    c 310:318 1:66 |zabs
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-      o 8:0
-    c 312:0 16:0 |zabt
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-      o 17:66
     c 328:0 16:0 |zabu
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 17:66
+    c 256:0 8:0 |zabp
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+    c 219:122 12:262 |zabo
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      o 8:0
+    c 96:0 16:0 |zabj
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      o 17:66
+    c 1016:0 6:318 |zabz
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      o 40:0
+    c 264:0 8:0 |zabq
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+    c 128:0 13:253 |zabl
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      o 33:66
+    c 112:0 16:0 |zabk
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      o 17:66
+    c 16:0 8:0 |zabf
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
     c 344:0 13:253 |zabv
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 33:66
-    c 357:253 38:318 |zabw
+    c 141:253 38:318 |zabm
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+      o 8:0
+    c 32:0 38:318 |zabh
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
     c 396:187 38:318 |zabx
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
-    c 435:122 28:262 |zaby
+    c 24:0 8:0 |zabg
+      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
+    c 357:253 38:318 |zabw
       'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
       o 8:0
-    c 1016:0 6:318 |zabz
-      'samples/Cm - Romance w_ Memory [2023-04-26 202019].aif'
-      o 40:0
   trk 6 Audio |tad
-    c 0:0 8:0 |zaca
-      'samples/Cm - Scattered [2023-04-26 202038].aif'
-    c 8:0 8:0 |zacb
-      'samples/Cm - Scattered [2023-04-26 202038].aif'
-    c 16:0 8:0 |zacc
-      'samples/Cm - Scattered [2023-04-26 202038].aif'
-    c 24:0 8:0 |zacd
-      'samples/Cm - Scattered [2023-04-26 202038].aif'
     c 32:0 64:0 |zace
       lp 0:0 64:0
       'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 8:0
-    c 96:0 16:0 |zacf
+    c 344:0 104:0 |zacn
       lp 0:0 64:0
       'samples/Cm - Scattered [2023-04-26 202038].aif'
-      o 56:0
+      o 8:0
+    c 16:0 8:0 |zacc
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
+    c 24:0 8:0 |zacd
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
+    c 256:0 8:0 |zaci
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
+    c 8:0 8:0 |zacb
+      'samples/Cm - Scattered [2023-04-26 202038].aif'
     c 112:0 16:0 |zacg
       lp 0:0 64:0
       'samples/Cm - Scattered [2023-04-26 202038].aif'
@@ -267,10 +267,14 @@ sec song
       lp 0:0 64:0
       'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 8:0
-    c 256:0 8:0 |zaci
+    c 328:0 16:0 |zacm
+      lp 0:0 64:0
       'samples/Cm - Scattered [2023-04-26 202038].aif'
-    c 264:0 8:0 |zacj
+      o 56:0
+    c 96:0 16:0 |zacf
+      lp 0:0 64:0
       'samples/Cm - Scattered [2023-04-26 202038].aif'
+      o 56:0
     c 272:0 40:0 |zack
       'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 8:0
@@ -278,400 +282,371 @@ sec song
       lp 0:0 64:0
       'samples/Cm - Scattered [2023-04-26 202038].aif'
       o 56:0
-    c 328:0 16:0 |zacm
-      lp 0:0 64:0
+    c 0:0 8:0 |zaca
       'samples/Cm - Scattered [2023-04-26 202038].aif'
-      o 56:0
-    c 344:0 104:0 |zacn
-      lp 0:0 64:0
+    c 264:0 8:0 |zacj
       'samples/Cm - Scattered [2023-04-26 202038].aif'
-      o 8:0
   trk 7 Audio |tae
-    c 0:0 8:0 |zaco
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-    c 8:0 8:0 |zacp
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-    c 16:0 8:0 |zacq
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-    c 24:0 8:0 |zacr
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-    c 32:0 26:349 |zacs
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 58:349 26:349 |zact
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
     c 85:314 10:70 |zacu
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 96:0 5:314 |zacv
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 29:35
-    c 101:314 10:70 |zacw
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 112:0 5:314 |zacx
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 29:35
-    c 117:314 10:70 |zacy
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 128:0 16:279 |zacz
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 18:70
-    c 144:279 26:349 |zada
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 171:244 26:349 |zadb
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 198:209 26:349 |zadc
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 225:175 6:209 |zadd
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 256:0 8:0 |zade
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-    c 264:0 8:0 |zadf
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-    c 272:0 26:349 |zadg
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 298:349 13:35 |zadh
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 312:0 5:314 |zadi
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 29:35
-    c 317:314 10:70 |zadj
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 328:0 5:314 |zadk
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 29:35
-    c 333:314 10:70 |zadl
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 344:0 16:279 |zadm
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 18:70
-    c 360:279 26:349 |zadn
-      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
-      o 8:0
-    c 387:244 26:349 |zado
       'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
     c 414:209 26:349 |zadp
       'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
+    c 328:0 5:314 |zadk
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 29:35
+    c 32:0 26:349 |zacs
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 264:0 8:0 |zadf
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+    c 58:349 26:349 |zact
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 144:279 26:349 |zada
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
     c 441:175 22:209 |zadq
       'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
       o 8:0
+    c 117:314 10:70 |zacy
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 333:314 10:70 |zadl
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 24:0 8:0 |zacr
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+    c 272:0 26:349 |zadg
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 101:314 10:70 |zacw
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 171:244 26:349 |zadb
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 112:0 5:314 |zacx
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 29:35
+    c 344:0 16:279 |zadm
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 18:70
+    c 298:349 13:35 |zadh
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 96:0 5:314 |zacv
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 29:35
+    c 198:209 26:349 |zadc
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 360:279 26:349 |zadn
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 312:0 5:314 |zadi
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 29:35
+    c 16:0 8:0 |zacq
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+    c 225:175 6:209 |zadd
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 128:0 16:279 |zacz
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 18:70
+    c 387:244 26:349 |zado
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 0:0 8:0 |zaco
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+    c 317:314 10:70 |zadj
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+      o 8:0
+    c 8:0 8:0 |zacp
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
+    c 256:0 8:0 |zade
+      'samples/Ebm - Intro Ritalin [2023-04-26 202020].aif'
   trk 8 Pad |taf
-    c 0:0 8:0 |zadr
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 8:0 8:0 |zads
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 16:0 8:0 |zadt
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 24:0 8:0 |zadu
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 32:0 24:0 |zadv
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 56:0 24:0 |zadw
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 80:0 16:0 |zadx
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 96:0 16:0 |zady
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 112:0 16:0 |zadz
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 128:0 8:0 |zaea
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 312:0 12s
-    c 136:0 24:0 |zaeb
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
     c 160:0 24:0 |zaec
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 184:0 8:0 |zaed
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 192:0 16:0 |zaee
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 304:0 12s
-    c 208:0 24:0 |zaef
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 256:0 8:0 |zaeg
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 264:0 8:0 |zaeh
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 272:0 24:0 |zaei
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 296:0 16:0 |zaej
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 312:0 16:0 |zaek
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 328:0 16:0 |zael
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 344:0 8:0 |zaem
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 312:0 12s
-    c 352:0 24:0 |zaen
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 376:0 24:0 |zaeo
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 296:0 12s
-    c 400:0 8:0 |zaep
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 288:0 12s
-    c 408:0 16:0 |zaeq
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 304:0 12s
-    c 424:0 24:0 |zaer
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 296:0 12s
     c 784:0 64:0 |zaes
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0 12s
+    c 264:0 8:0 |zaeh
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+    c 32:0 24:0 |zadv
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 192:0 16:0 |zaee
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 304:0 12s
+    c 136:0 24:0 |zaeb
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 424:0 24:0 |zaer
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 376:0 24:0 |zaeo
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 56:0 24:0 |zadw
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 184:0 8:0 |zaed
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
     c 1016:0 1252:0 |zaet
       lp 288:0 320:0
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 304:0 12s
+    c 0:0 8:0 |zadr
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+    c 128:0 8:0 |zaea
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 312:0 12s
+    c 408:0 16:0 |zaeq
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 304:0 12s
+    c 352:0 24:0 |zaen
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 80:0 16:0 |zadx
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 312:0 16:0 |zaek
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 8:0 8:0 |zads
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+    c 400:0 8:0 |zaep
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+    c 344:0 8:0 |zaem
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 312:0 12s
+    c 96:0 16:0 |zady
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 296:0 16:0 |zaej
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 16:0 8:0 |zadt
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+    c 256:0 8:0 |zaeg
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+    c 328:0 16:0 |zael
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 112:0 16:0 |zadz
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 272:0 24:0 |zaei
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
+    c 24:0 8:0 |zadu
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 288:0 12s
+    c 208:0 24:0 |zaef
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 296:0 12s
   trk 9 Pad |tag
-    c 0:0 8:0 |zafa
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 8:0 8:0 |zafb
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 16:0 8:0 |zafc
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 24:0 8:0 |zafd
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 32:0 24:0 |zafe
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
     c 56:0 24:0 |zaff
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 80:0 16:0 |zafg
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 96:0 16:0 |zafh
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 112:0 16:0 |zafi
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 128:0 8:0 |zafj
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 408:0 7s
-    c 136:0 24:0 |zafk
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 160:0 24:0 |zafl
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 184:0 8:0 |zafm
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 192:0 16:0 |zafn
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 400:0 7s
-    c 208:0 24:0 |zafo
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 256:0 8:0 |zafp
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 264:0 8:0 |zafq
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 384:0 7s
-    c 272:0 24:0 |zafr
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 296:0 16:0 |zafs
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 312:0 16:0 |zaft
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 328:0 16:0 |zafu
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
     c 344:0 8:0 |zafv
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 408:0 7s
+    c 184:0 8:0 |zafm
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 784:0 64:0 |zagb
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0 12s
+    c 256:0 8:0 |zafp
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 80:0 16:0 |zafg
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
     c 352:0 24:0 |zafw
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
-    c 376:0 24:0 |zafx
+    c 128:0 8:0 |zafj
       'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 392:0 7s
-    c 400:0 8:0 |zafy
+      o 408:0 7s
+    c 408:0 16:0 |zafz
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 400:0 7s
+    c 0:0 8:0 |zafa
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 384:0 7s
-    c 408:0 16:0 |zafz
+    c 264:0 8:0 |zafq
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 24:0 8:0 |zafd
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 312:0 16:0 |zaft
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 136:0 24:0 |zafk
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 192:0 16:0 |zafn
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 400:0 7s
     c 424:0 24:0 |zaga
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 392:0 7s
-    c 784:0 64:0 |zagb
+    c 32:0 24:0 |zafe
       'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0 12s
+      o 392:0 7s
+    c 328:0 16:0 |zafu
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 96:0 16:0 |zafh
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 376:0 24:0 |zafx
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 208:0 24:0 |zafo
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 8:0 8:0 |zafb
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 272:0 24:0 |zafr
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 112:0 16:0 |zafi
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
+    c 400:0 8:0 |zafy
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 160:0 24:0 |zafl
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
     c 1016:0 1252:0 |zagc
       lp 384:0 416:0
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 400:0 7s
+    c 16:0 8:0 |zafc
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 384:0 7s
+    c 296:0 16:0 |zafs
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 392:0 7s
   trk 10 Pad |tah
-    c 0:0 8:0 |zagj
+    c 256:0 8:0 |zagy
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 8:0 8:0 |zagk
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-    c 16:0 8:0 |zagl
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-    c 24:0 8:0 |zagm
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-    c 32:0 24:0 |zagn
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 200:0
-    c 56:0 24:0 |zago
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 200:0
-    c 80:0 16:0 |zagp
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 200:0
-    c 96:0 16:0 |zagq
+    c 328:0 16:0 |zahd
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 112:0 16:0 |zagr
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 128:0 8:0 |zags
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 216:0
-    c 136:0 24:0 |zagt
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 200:0
-    c 160:0 24:0 |zagu
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 200:0
-    c 184:0 8:0 |zagv
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-    c 192:0 16:0 |zagw
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 208:0
-    c 208:0 24:0 |zagx
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 200:0
-    c 256:0 8:0 |zagy
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-    c 264:0 8:0 |zagz
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 192:0
-    c 272:0 24:0 |zaha
+    c 56:0 24:0 |zago
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 296:0 16:0 |zahb
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
-    c 312:0 16:0 |zahc
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 200:0
-    c 328:0 16:0 |zahd
+    c 208:0 24:0 |zagx
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 344:0 8:0 |zahe
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 216:0
-    c 352:0 24:0 |zahf
-      'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 200:0
-    c 376:0 24:0 |zahg
+    c 160:0 24:0 |zagu
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
     c 400:0 8:0 |zahh
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
+    c 32:0 24:0 |zagn
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 200:0
+    c 312:0 16:0 |zahc
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 200:0
+    c 8:0 8:0 |zagk
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
+    c 352:0 24:0 |zahf
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 200:0
+    c 136:0 24:0 |zagt
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 200:0
     c 408:0 16:0 |zahi
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 208:0
+    c 96:0 16:0 |zagq
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 200:0
+    c 1016:0 1252:0 |zahl
+      lp 0:0 561:0
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 208:0
+    c 0:0 8:0 |zagj
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
+    c 264:0 8:0 |zagz
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
+    c 376:0 24:0 |zahg
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 200:0
+    c 192:0 16:0 |zagw
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 208:0
     c 424:0 24:0 |zahj
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 200:0
+    c 80:0 16:0 |zagp
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 200:0
+    c 24:0 8:0 |zagm
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
+    c 184:0 8:0 |zagv
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
     c 784:0 64:0 |zahk
       'samples/polybrute 0003 [2023-05-16 205718].aif'
       o 192:0
-    c 1016:0 1252:0 |zahl
-      lp 0:0 561:0
+    c 128:0 8:0 |zags
       'samples/polybrute 0003 [2023-05-16 205718].aif'
-      o 208:0
+      o 216:0
+    c 16:0 8:0 |zagl
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 192:0
+    c 272:0 24:0 |zaha
+      'samples/polybrute 0003 [2023-05-16 205718].aif'
+      o 200:0
   trk 11 11-Kaiser Permanente San Francisco Medical Center |tai
-    c 0:0 8:0 |zahs
-      lp 0:0 2:0
-      p _hd _x q _w6 _hd _xxd
-        v 92
-        n C5
     c 8:0 8:0 |zaht
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 16:0 8:0 |zahu
+    c 256:0 8:0 |zaig
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 24:0 8:0 |zahv
-      lp 0:0 2:0
-      p _hd _x q _w6 _hd _xxd
-        v 92
-        n C5
-    c 32:0 24:0 |zahw
-      lp 0:0 2:0
-      p _hd _x q _w22 _hd _xxd
-        v 92
-        n C5
-    c 56:0 24:0 |zahx
-      lp 0:0 2:0
-      p _hd _x q _w22 _hd _xxd
-        v 92
-        n C5
-    c 80:0 16:0 |zahy
-      lp 0:0 2:0
-      p _hd _x q _w14 _hd _xxd
-        v 92
-        n C5
-    c 96:0 16:0 |zahz
+    c 328:0 16:0 |zail
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
         v 92
@@ -681,12 +656,67 @@ sec song
       p _hd _x q _w14 _hd _xxd
         v 92
         n C5
-    c 128:0 8:0 |zaib
+    c 424:0 24:0 |zaiq
+      lp 0:0 2:0
+      p _hd _x q _w22 _hd _xxd
+        v 92
+        n C5
+    c 16:0 8:0 |zahu
       lp 0:0 2:0
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 136:0 24:0 |zaic
+    c 208:0 24:0 |zaif
+      lp 0:0 2:0
+      p _hd _x q _w22 _hd _xxd
+        v 92
+        n C5
+    c 56:0 24:0 |zahx
+      lp 0:0 2:0
+      p _hd _x q _w22 _hd _xxd
+        v 92
+        n C5
+    c 312:0 16:0 |zaik
+      lp 0:0 2:0
+      p _hd _x q _w14 _hd _xxd
+        v 92
+        n C5
+    c 0:0 8:0 |zahs
+      lp 0:0 2:0
+      p _hd _x q _w6 _hd _xxd
+        v 92
+        n C5
+    c 408:0 16:0 |zaip
+      lp 0:0 2:0
+      p _hd _x q _w14 _hd _xxd
+        v 92
+        n C5
+    c 24:0 8:0 |zahv
+      lp 0:0 2:0
+      p _hd _x q _w6 _hd _xxd
+        v 92
+        n C5
+    c 192:0 16:0 |zaie
+      lp 0:0 2:0
+      p _hd _x q _w14 _hd _xxd
+        v 92
+        n C5
+    c 80:0 16:0 |zahy
+      lp 0:0 2:0
+      p _hd _x q _w14 _hd _xxd
+        v 92
+        n C5
+    c 296:0 16:0 |zaij
+      lp 0:0 2:0
+      p _hd _x q _w14 _hd _xxd
+        v 92
+        n C5
+    c 376:0 32:0 |zaio
+      lp 0:0 2:0
+      p _hd _x q _w30 _hd _xxd
+        v 92
+        n C5
+    c 32:0 24:0 |zahw
       lp 0:0 2:0
       p _hd _x q _w22 _hd _xxd
         v 92
@@ -696,24 +726,9 @@ sec song
       p _hd _x q _w30 _hd _xxd
         v 92
         n C5
-    c 192:0 16:0 |zaie
+    c 96:0 16:0 |zahz
       lp 0:0 2:0
       p _hd _x q _w14 _hd _xxd
-        v 92
-        n C5
-    c 208:0 24:0 |zaif
-      lp 0:0 2:0
-      p _hd _x q _w22 _hd _xxd
-        v 92
-        n C5
-    c 256:0 8:0 |zaig
-      lp 0:0 2:0
-      p _hd _x q _w6 _hd _xxd
-        v 92
-        n C5
-    c 264:0 8:0 |zaih
-      lp 0:0 2:0
-      p _hd _x q _w6 _hd _xxd
         v 92
         n C5
     c 272:0 24:0 |zaii
@@ -721,19 +736,19 @@ sec song
       p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 296:0 16:0 |zaij
+    c 352:0 24:0 |zain
       lp 0:0 2:0
-      p _hd _x q _w14 _hd _xxd
+      p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 312:0 16:0 |zaik
+    c 136:0 24:0 |zaic
       lp 0:0 2:0
-      p _hd _x q _w14 _hd _xxd
+      p _hd _x q _w22 _hd _xxd
         v 92
         n C5
-    c 328:0 16:0 |zail
+    c 264:0 8:0 |zaih
       lp 0:0 2:0
-      p _hd _x q _w14 _hd _xxd
+      p _hd _x q _w6 _hd _xxd
         v 92
         n C5
     c 344:0 8:0 |zaim
@@ -741,24 +756,9 @@ sec song
       p _hd _x q _w6 _hd _xxd
         v 92
         n C5
-    c 352:0 24:0 |zain
+    c 128:0 8:0 |zaib
       lp 0:0 2:0
-      p _hd _x q _w22 _hd _xxd
-        v 92
-        n C5
-    c 376:0 32:0 |zaio
-      lp 0:0 2:0
-      p _hd _x q _w30 _hd _xxd
-        v 92
-        n C5
-    c 408:0 16:0 |zaip
-      lp 0:0 2:0
-      p _hd _x q _w14 _hd _xxd
-        v 92
-        n C5
-    c 424:0 24:0 |zaiq
-      lp 0:0 2:0
-      p _hd _x q _w22 _hd _xxd
+      p _hd _x q _w6 _hd _xxd
         v 92
         n C5
     c 1016:0 1252:0 |zair
@@ -767,17 +767,12 @@ sec song
         v 92
         n C5
   trk 13 sidechain |taj
-    c 0:0 96:0 |zais
+    c 256:0 8:0 |zaiw
       lp 0:0 1:0
-      p x _xxd x _xxd x _xxd x _w95 _xxd
+      p x _xxd x _xxd x _xxd x _w7 _xxd
         v 100
         n C4
-    c 96:0 16:0 |zait
-      lp 0:0 1:0
-      p x _xxd x _xxd x _xxd x _w15 _xxd
-        v 100
-        n C4
-    c 112:0 16:0 |zaiu
+    c 328:0 16:0 |zaja
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w15 _xxd
         v 100
@@ -787,27 +782,12 @@ sec song
       p x _xxd x _xxd x _xxd x _w103 _xxd
         v 100
         n C4
-    c 256:0 8:0 |zaiw
-      lp 0:0 1:0
-      p x _xxd x _xxd x _xxd x _w7 _xxd
-        v 100
-        n C4
-    c 264:0 8:0 |zaix
-      lp 0:0 1:0
-      p x _xxd x _xxd x _xxd x _w7 _xxd
-        v 100
-        n C4
-    c 272:0 40:0 |zaiy
-      lp 0:0 1:0
-      p x _xxd x _xxd x _xxd x _w39 _xxd
-        v 100
-        n C4
-    c 312:0 16:0 |zaiz
+    c 112:0 16:0 |zaiu
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w15 _xxd
         v 100
         n C4
-    c 328:0 16:0 |zaja
+    c 312:0 16:0 |zaiz
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w15 _xxd
         v 100
@@ -817,93 +797,36 @@ sec song
       p x _xxd x _xxd x _xxd x _w119 _xxd
         v 100
         n C4
+    c 96:0 16:0 |zait
+      lp 0:0 1:0
+      p x _xxd x _xxd x _xxd x _w15 _xxd
+        v 100
+        n C4
+    c 272:0 40:0 |zaiy
+      lp 0:0 1:0
+      p x _xxd x _xxd x _xxd x _w39 _xxd
+        v 100
+        n C4
     c 1016:0 1252:0 |zajc
       lp 0:0 1:0
       p x _xxd x _xxd x _xxd x _w1251 _xxd
         v 100
         n C4
+    c 0:0 96:0 |zais
+      lp 0:0 1:0
+      p x _xxd x _xxd x _xxd x _w95 _xxd
+        v 100
+        n C4
+    c 264:0 8:0 |zaix
+      lp 0:0 1:0
+      p x _xxd x _xxd x _xxd x _w7 _xxd
+        v 100
+        n C4
   trk 14 kick |tak
-    c 0:0 8:0 |zaje
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 8:0 8:0 |zajf
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 16:0 8:0 |zajg
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 24:0 8:0 |zajh
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 32:0 64:0 |zaji
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w63 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
     c 96:0 16:0 |zajj
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w15 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 112:0 16:0 |zajk
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 128:0 5:192 |zajl
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w4 _h _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 192:0 24:0 |zajm
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w23 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 216:0 16:0 |zajn
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
-        v 100 100 41 100 25 100
-        n E4
-        t . . 0:1 . . .
-    c 256:0 7:192 |zajo
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w6 _h _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 264:0 7:0 |zajp
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w6 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
@@ -914,31 +837,24 @@ sec song
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 312:0 16:0 |zajr
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 328:0 16:0 |zajs
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 344:0 5:192 |zajt
+    c 128:0 5:192 |zajl
       lp 0:0 1:0
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _w4 _h _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 408:0 24:0 |zaju
+    c 112:0 16:0 |zajk
       lp 0:0 1:0
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w23 _xxd
+      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 8:0 8:0 |zajf
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
@@ -949,12 +865,19 @@ sec song
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 728:0 72:0 |zajw
+    c 192:0 24:0 |zajm
       lp 0:0 1:0
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w71 _xxd
+      p x _xxd x _x s _x _s x x _xx x _w23 _xxd
         v 100 100 41 100 25 100
-        n E4
+        n C2
+        t . . 0:1 . . .
+    c 24:0 8:0 |zajh
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
+        v 100 100 41 100 25 100
+        n C2
         t . . 0:1 . . .
     c 1016:0 1252:0 |zajx
       lp 0:0 1:0
@@ -963,34 +886,89 @@ sec song
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
+    c 16:0 8:0 |zajg
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 728:0 72:0 |zajw
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w71 _xxd
+        v 100 100 41 100 25 100
+        n E4
+        t . . 0:1 . . .
+    c 312:0 16:0 |zajr
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 32:0 64:0 |zaji
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w63 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 344:0 5:192 |zajt
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w4 _h _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 328:0 16:0 |zajs
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 216:0 16:0 |zajn
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
+        v 100 100 41 100 25 100
+        n E4
+        t . . 0:1 . . .
+    c 0:0 8:0 |zaje
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 408:0 24:0 |zaju
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w23 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 264:0 7:0 |zajp
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w6 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 256:0 7:192 |zajo
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w6 _h _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
   trk 15 kick |tal
-    c 0:0 8:0 |zakb
-      lp 0:0 1:0
+    c 257:0 1:0 |zakm
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
+      p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 8:0 8:0 |zakc
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 16:0 8:0 |zakd
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 24:0 8:0 |zake
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
-        v 100 100 41 100 25 100
-        n C2
+        n E4
         t . . 0:1 . . .
     c 32:0 64:0 |zakf
       lp 0:0 1:0
@@ -999,33 +977,18 @@ sec song
         v 100 100 41 100 25 100
         n C2
         t . . 0:1 . . .
-    c 96:0 16:0 |zakg
-      lp 0:0 1:0
+    c 266:0 1:0 |zakv
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
+      p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
-        n C2
+        n E4
         t . . 0:1 . . .
-    c 112:0 16:0 |zakh
+    c 728:0 72:0 |zalc
       lp 0:0 1:0
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
+      p x _xxd x _x s _x _s x x _xx x _w71 _xxd
         v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 128:0 5:192 |zaki
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w4 _h _xxd
-        v 100 100 41 100 25 100
-        n C2
-        t . . 0:1 . . .
-    c 192:0 24:0 |zakj
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w23 _xxd
-        v 100 100 41 100 25 100
-        n C2
+        n E4
         t . . 0:1 . . .
     c 216:0 16:0 |zakk
       lp 0:0 1:0
@@ -1040,13 +1003,27 @@ sec song
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 257:0 1:0 |zakm
+    c 261:0 1:0 |zakq
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 258:0 1:0 |zakn
+    c 1016:0 1252:0 |zald
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w1251 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 192:0 24:0 |zakj
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w23 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 270:0 1:0 |zakz
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
@@ -1064,29 +1041,12 @@ sec song
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 261:0 1:0 |zakq
+    c 24:0 8:0 |zake
+      lp 0:0 1:0
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _xxd
+      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
-        n E4
-        t . . 0:1 . . .
-    c 262:0 1:0 |zakr
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _xxd
-        v 100 100 41 100 25 100
-        n E4
-        t . . 0:1 . . .
-    c 263:0 0:192 |zaks
-      sw xx 0.0664
-      p x _xxd x _x s _x _s
-        v 100 100 41
-        n E4
-        t . . 0:1
-    c 264:0 1:0 |zakt
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _xxd
-        v 100 100 41 100 25 100
-        n E4
+        n C2
         t . . 0:1 . . .
     c 265:0 1:0 |zaku
       sw xx 0.0664
@@ -1094,31 +1054,33 @@ sec song
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 266:0 1:0 |zakv
+    c 258:0 1:0 |zakn
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 267:0 1:0 |zakw
+    c 8:0 8:0 |zakc
+      lp 0:0 1:0
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _xxd
+      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
-        n E4
+        n C2
         t . . 0:1 . . .
-    c 268:0 1:0 |zakx
+    c 263:0 0:192 |zaks
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _xxd
-        v 100 100 41 100 25 100
+      p x _xxd x _x s _x _s
+        v 100 100 41
         n E4
-        t . . 0:1 . . .
-    c 269:0 1:0 |zaky
+        t . . 0:1
+    c 16:0 8:0 |zakd
+      lp 0:0 1:0
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _xxd
+      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
         v 100 100 41 100 25 100
-        n E4
+        n C2
         t . . 0:1 . . .
-    c 270:0 1:0 |zakz
+    c 264:0 1:0 |zakt
       sw xx 0.0664
       p x _xxd x _x s _x _s x x _xx x _xxd
         v 100 100 41 100 25 100
@@ -1131,6 +1093,45 @@ sec song
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
+    c 128:0 5:192 |zaki
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w4 _h _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 269:0 1:0 |zaky
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _xxd
+        v 100 100 41 100 25 100
+        n E4
+        t . . 0:1 . . .
+    c 0:0 8:0 |zakb
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w7 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 262:0 1:0 |zakr
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _xxd
+        v 100 100 41 100 25 100
+        n E4
+        t . . 0:1 . . .
+    c 96:0 16:0 |zakg
+      lp 0:0 1:0
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
+        v 100 100 41 100 25 100
+        n C2
+        t . . 0:1 . . .
+    c 267:0 1:0 |zakw
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _xxd
+        v 100 100 41 100 25 100
+        n E4
+        t . . 0:1 . . .
     c 408:0 56:0 |zalb
       lp 0:0 1:0
       sw xx 0.0664
@@ -1138,19 +1139,18 @@ sec song
         v 100 100 41 100 25 100
         n E4
         t . . 0:1 . . .
-    c 728:0 72:0 |zalc
+    c 112:0 16:0 |zakh
       lp 0:0 1:0
       sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w71 _xxd
-        v 100 100 41 100 25 100
-        n E4
-        t . . 0:1 . . .
-    c 1016:0 1252:0 |zald
-      lp 0:0 1:0
-      sw xx 0.0664
-      p x _xxd x _x s _x _s x x _xx x _w1251 _xxd
+      p x _xxd x _x s _x _s x x _xx x _w15 _xxd
         v 100 100 41 100 25 100
         n C2
+        t . . 0:1 . . .
+    c 268:0 1:0 |zakx
+      sw xx 0.0664
+      p x _xxd x _x s _x _s x x _xx x _xxd
+        v 100 100 41 100 25 100
+        n E4
         t . . 0:1 . . .
   trk 16 16-KORG MS-20 V |tam
     c 216:0 14:161 |zalh
@@ -1162,72 +1162,6 @@ sec song
         v 71
         n F2
         t -1:2
-    c 230:161 25:223 |zali
-      p _w _h _x _s _s s _h _x q _hd _s xxd _w _hd _s _s xxd _xxd _s qd~x~s _w _s xx _s xx~s _s _s xxd~s _w _qd _s xx _x _s x~s _x _s _s q~s _w _q _x xx _s _s xx~s _s _s q _w _qd _s x~s _x xx _x _s xxd _w _qd _x x~s _x _s _s xx _s _s qd _w _q _s _s x~s _s _s xx _s q _xxd xxd _w _s _s xx _s _s x~s _x q _s _s xxd~s _w _xx _s _s xx _s x~s _x xx _xx _s _s qd _hd _xxd _s _s xx~s _xxd _s h~xx _w _xxd xxd _s x~s _s
-        v 30 76 . 63 73 90 66 75 97 98 97 74 85 90 100 83 88 97 83 71 103 81 58 75 95 71 73 88 102 88 97 76 88 92 85 88
-        n F2 C2 E2 A2 E2 C2 B1 C2 C2 E2 F2 F2 E2 F2 A2 F2 E2 C2 B1 C2 C2 B1 A1 F2 F2 A2 E2 F2 F2 G2 A2 A2 A2 C3 E2 F2
-        t 2:1 -3:2 -1:2 1:11 1:1 -3:-2 2:3 -2:7 1:11 -3:8 -3:7 2:12 1:9 1:2 0:8 2:11 -3:-2 -1:1 -2:4 -3:1 -2:5 -1:5 -1:9 -2:7 -2:7 1:6 -1:1 -1:2 -2:2 -3:3 -1:7 -1:6 1:2 -1:10 -1:10 -2:7
-      p _ww _qd _x _s xxd~s _hd x~s _w _hd _xx _s xx~s _w17 _h _xx _s x~s _hd qd _w _xx _s
-        v 76 85 . . 87
-        n F2 F2 F2 B2 A2
-        t -2:5 0:1 -3:5 2:13 0:11
-    c 256:0 8:0 |zalj
-    c 264:0 7:96 |zalk
-      p _s w7~xxd~s
-        v 90
-        n D2
-        t -3:0
-    c 272:0 48:0 |zall
-      p ww~s _w _s w _w3 _hd _xxd _s w _w _s ww _w3 _hd _xxd _s _s w _ww _s w _w4 w _w w~s _hd _xxd _s w~s _hd _xxd _s ww _w7 _hd _xxd _s w~h~x _qd _x _s w4~s _w _hd _xxd _s
-        v 103 124 107 113 97 99 97 93 95 116 95 88
-        n A2 E2
-        t 0:6 -2:4 2:5 0:8 2:13 -3:1 2:9 -2:-2 -3:8 0:3 -1:3 -3:3
-      p _ww _s _s w _hd _xxd _s _s w4 _hd _xxd _s _s w~s _w _hd _xxd _s _s w4 _hd _xxd _s _s ww _w _s w4~s _hd _xxd _s w _w w~s _hd _xxd _s w _w _hd _xxd _s _s w7~hd~xxd~s _w _h _s h _w4 w~hd~xxd~s _s
-        v 125 113 119 99 95 99 108 . 116 93 90 85
-        n F2 D2
-        t -2:3 2:6 -1:-1 1:11 1:11 0:4 -2:9 -2:0 2:6 1:11 -2:1 -3:6
-    c 320:0 52:0 |zalm
-      p _s w _w _s w~hd~xxd _s w~x _h _x _s _s xxd _x _s _s hd _xx _s xx _w _s _s hd~xxd w~x _h _xx xxd _w _xxd _s w _hd _x _s xx~s _w6 w _h _xx _s xxd _w _xx _s w3~s _xxd h _w _hd _s _s w _w w~hd _w19 _h _xxd _s
-        v 119 93 113 103 105 85 114 127 100 111 88 100 113 98 105 111 97
-        n A2 D2 A2 A2 E2 E2 A2 F2 F2 E2 E2 A2 E2 D2 F2 F2 D2
-        t 2:8 0:7 1:4 -1:1 -1:7 -3:8 -3:-3 -2:6 1:5 -2:1 -3:-1 -3:-3 -2:5 0:9 0:3 -2:-2 -2:-2
-      p _w _s _s hd~xxd~s _w3 _s _s h~x~s _xxd xx _hd xx~s _xx w~s _ww h~xx _xxd w~xxd _hd _xxd _s _s hd~xx _xx w6~s _hd _xxd _s h~xx~s _xxd w~xx~s _w3 _s xxd~s _qd _x _s w~hd~x _hd _xxd _s _s w _w21 _qd _x _s _s
-        v 127 124 111 98 88 122 92 85 97 121 100 98 66 116
-        n F2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2
-        t -3:8 -2:9 -2:8 1:1 -2:5 0:7 2:11 -2:7 2:7 1:8 0:6 1:6 -1:5 -3:-3
-    c 372:96 3:288 |zaln
-      p w3~h~xxd~s _s
-        v 90
-        n E2
-        t 5:12
-    c 376:0 2:144 |zalo
-      p w~q _w _s x _s
-        v 111 105
-        n A2 E2
-        t 0:9 1:12
-      p _w _q w~s _x _s
-        v 107
-        n F2
-        t 2:10
-    c 378:144 1:120 |zalp
-      p _hd _xx _s qd~s _s
-        v 82
-        n D2
-        t 1:6
-    c 380:102 1:378 |zalq
-      p w~hd~xxd~s _s
-        v 82
-        n D2
-        t 0:6
-    c 382:96 25:288 |zalr
-      p _s w~s _w w~hd~xxd~s _hd _xxd _s _s w _w _s _s hd~xxd~s _w h~xxd~s _xx _s xx _w4 ww~s _hd _xxd _s _s hd~xxd~s _ww _s w _hd w~s _hd _xxd _s ww
-        v 95 93 105 97 127 105 100 100 116 99 119
-        n A2 D2 F2 D2 F2 F2 A2 E2 F2 A2 E2
-        t -3:-1 -2:4 1:6 -3:3 -3:2 0:10 0:4 -1:8 -3:5 -2:7 .
-      p _w _s w~s _w _hd _xxd w~s _hd _xxd _s _s w~s _hd _xxd _s w~s _h _xxd xxd _x _s _s w4 _ww _s w _hd _xxd _s ww _w hd~s _w hd~xxd~s _ww
-        v 100 85 113 100 105 99 113 98 119 103
-        n F2 A2 E2 A2 E2 D2 F2 A2 E2 F2
-        t 0:5 1:5 0:9 0:4 . -3:0 0:1 2:10 -2:1 1:10
     c 408:0 24:0 |zals
       p _s w _w w _w hd~xxd~s _hd _x _s _s xx~s _ww ww _hd _xx s _x _s _s hd~xxd~s _w4 _s w~s _hd _xx ww~x~s _w _xx _s _s hd _x _s w~hd~xxd~s
         v 103 116 103 100 105 68 116 99 93 116 90
@@ -1237,6 +1171,20 @@ sec song
         v 121 111 121 95 119 108 121 97 97
         n F2 D2 F2 D2 F2 D2 F2 A2 E2
         t 1:10 -1:0 -3:2 -2:-2 0:5 1:8 -3:1 -3:4 -1:-1
+    c 372:96 3:288 |zaln
+      p w3~h~xxd~s _s
+        v 90
+        n E2
+        t 5:12
+    c 230:161 25:223 |zali
+      p _w _h _x _s _s s _h _x q _hd _s xxd _w _hd _s _s xxd _xxd _s qd~x~s _w _s xx _s xx~s _s _s xxd~s _w _qd _s xx _x _s x~s _x _s _s q~s _w _q _x xx _s _s xx~s _s _s q _w _qd _s x~s _x xx _x _s xxd _w _qd _x x~s _x _s _s xx _s _s qd _w _q _s _s x~s _s _s xx _s q _xxd xxd _w _s _s xx _s _s x~s _x q _s _s xxd~s _w _xx _s _s xx _s x~s _x xx _xx _s _s qd _hd _xxd _s _s xx~s _xxd _s h~xx _w _xxd xxd _s x~s _s
+        v 30 76 . 63 73 90 66 75 97 98 97 74 85 90 100 83 88 97 83 71 103 81 58 75 95 71 73 88 102 88 97 76 88 92 85 88
+        n F2 C2 E2 A2 E2 C2 B1 C2 C2 E2 F2 F2 E2 F2 A2 F2 E2 C2 B1 C2 C2 B1 A1 F2 F2 A2 E2 F2 F2 G2 A2 A2 A2 C3 E2 F2
+        t 2:1 -3:2 -1:2 1:11 1:1 -3:-2 2:3 -2:7 1:11 -3:8 -3:7 2:12 1:9 1:2 0:8 2:11 -3:-2 -1:1 -2:4 -3:1 -2:5 -1:5 -1:9 -2:7 -2:7 1:6 -1:1 -1:2 -2:2 -3:3 -1:7 -1:6 1:2 -1:10 -1:10 -2:7
+      p _ww _qd _x _s xxd~s _hd x~s _w _hd _xx _s xx~s _w17 _h _xx _s x~s _hd qd _w _xx _s
+        v 76 85 . . 87
+        n F2 F2 F2 B2 A2
+        t -2:5 0:1 -3:5 2:13 0:11
     c 432:0 16:0 |zalt
       p _s w4~s _w _hd _xxd _s _s w _w w7~hd~xxd~s
         v 95 119 90
@@ -1246,8 +1194,28 @@ sec song
         v 100 117
         n A2 E2
         t 1:12 0:11
+    c 376:0 2:144 |zalo
+      p w~q _w _s x _s
+        v 111 105
+        n A2 E2
+        t 0:9 1:12
+      p _w _q w~s _x _s
+        v 107
+        n F2
+        t 2:10
+    c 256:0 8:0 |zalj
     c 448:0 8:0 |zalu
       p _s w7~hd~xxd~s
+        v 90
+        n D2
+        t -3:0
+    c 378:144 1:120 |zalp
+      p _hd _xx _s qd~s _s
+        v 82
+        n D2
+        t 1:6
+    c 264:0 7:96 |zalk
+      p _s w7~xxd~s
         v 90
         n D2
         t -3:0
@@ -1256,6 +1224,38 @@ sec song
         v 90
         n D2
         t -3:0
+    c 380:102 1:378 |zalq
+      p w~hd~xxd~s _s
+        v 82
+        n D2
+        t 0:6
+    c 272:0 48:0 |zall
+      p ww~s _w _s w _w3 _hd _xxd _s w _w _s ww _w3 _hd _xxd _s _s w _ww _s w _w4 w _w w~s _hd _xxd _s w~s _hd _xxd _s ww _w7 _hd _xxd _s w~h~x _qd _x _s w4~s _w _hd _xxd _s
+        v 103 124 107 113 97 99 97 93 95 116 95 88
+        n A2 E2
+        t 0:6 -2:4 2:5 0:8 2:13 -3:1 2:9 -2:-2 -3:8 0:3 -1:3 -3:3
+      p _ww _s _s w _hd _xxd _s _s w4 _hd _xxd _s _s w~s _w _hd _xxd _s _s w4 _hd _xxd _s _s ww _w _s w4~s _hd _xxd _s w _w w~s _hd _xxd _s w _w _hd _xxd _s _s w7~hd~xxd~s _w _h _s h _w4 w~hd~xxd~s _s
+        v 125 113 119 99 95 99 108 . 116 93 90 85
+        n F2 D2
+        t -2:3 2:6 -1:-1 1:11 1:11 0:4 -2:9 -2:0 2:6 1:11 -2:1 -3:6
+    c 382:96 25:288 |zalr
+      p _s w~s _w w~hd~xxd~s _hd _xxd _s _s w _w _s _s hd~xxd~s _w h~xxd~s _xx _s xx _w4 ww~s _hd _xxd _s _s hd~xxd~s _ww _s w _hd w~s _hd _xxd _s ww
+        v 95 93 105 97 127 105 100 100 116 99 119
+        n A2 D2 F2 D2 F2 F2 A2 E2 F2 A2 E2
+        t -3:-1 -2:4 1:6 -3:3 -3:2 0:10 0:4 -1:8 -3:5 -2:7 .
+      p _w _s w~s _w _hd _xxd w~s _hd _xxd _s _s w~s _hd _xxd _s w~s _h _xxd xxd _x _s _s w4 _ww _s w _hd _xxd _s ww _w hd~s _w hd~xxd~s _ww
+        v 100 85 113 100 105 99 113 98 119 103
+        n F2 A2 E2 A2 E2 D2 F2 A2 E2 F2
+        t 0:5 1:5 0:9 0:4 . -3:0 0:1 2:10 -2:1 1:10
+    c 320:0 52:0 |zalm
+      p _s w _w _s w~hd~xxd _s w~x _h _x _s _s xxd _x _s _s hd _xx _s xx _w _s _s hd~xxd w~x _h _xx xxd _w _xxd _s w _hd _x _s xx~s _w6 w _h _xx _s xxd _w _xx _s w3~s _xxd h _w _hd _s _s w _w w~hd _w19 _h _xxd _s
+        v 119 93 113 103 105 85 114 127 100 111 88 100 113 98 105 111 97
+        n A2 D2 A2 A2 E2 E2 A2 F2 F2 E2 E2 A2 E2 D2 F2 F2 D2
+        t 2:8 0:7 1:4 -1:1 -1:7 -3:8 -3:-3 -2:6 1:5 -2:1 -3:-1 -3:-3 -2:5 0:9 0:3 -2:-2 -2:-2
+      p _w _s _s hd~xxd~s _w3 _s _s h~x~s _xxd xx _hd xx~s _xx w~s _ww h~xx _xxd w~xxd _hd _xxd _s _s hd~xx _xx w6~s _hd _xxd _s h~xx~s _xxd w~xx~s _w3 _s xxd~s _qd _x _s w~hd~x _hd _xxd _s _s w _w21 _qd _x _s _s
+        v 127 124 111 98 88 122 92 85 97 121 100 98 66 116
+        n F2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2
+        t -3:8 -2:9 -2:8 1:1 -2:5 0:7 2:11 -2:7 2:7 1:8 0:6 1:6 -1:5 -3:-3
       lane 0
         c 296:145 15:239 |zalw
           p _hd _xx _s xx _w _q _x _s _s x _s _s s _s _s s _x s _s _s s _x _s s _w8 _s x _x _s _s s _x _s s _q _s _s x _x _s _s x _q _s x _x _s _s xx _x xx _x _s _s xx~s _xx xx _xx x~s _xx _s _s x _xx _s _s x~s _xx _s xx _xx xx _xx _s xx _x _s _s xx _xx xx _xx xx _xx x~s _xx _s
@@ -1305,291 +1305,291 @@ sec song
       lane 5
         c 256:0 1:230 |zamb
   trk 17 piano |tan
-    c 31:0 1:0 |zamc
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:12
-    c 32:0 40:0 |zamd
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 95:0 1:0 |zame
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:12
-    c 96:0 33:192 |zamf
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 129:192 59:0 |zamg
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 127:204
-    c 188:192 0:96 |zamh
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 188:288 0:96 |zami
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 189:0 0:96 |zamj
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
     c 189:96 0:96 |zamk
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:192 0:96 |zaml
+    c 1465:372 561:0 |zann
       'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 189:288 0:96 |zamm
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 190:0 0:96 |zamn
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 190:96 0:96 |zamo
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
     c 190:192 0:96 |zamp
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 190:288 0:96 |zamq
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 191:0 0:96 |zamr
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 191:96 0:288 |zams
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:108
-    c 192:0 40:0 |zamt
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 271:0 1:0 |zamu
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:12
-    c 272:0 40:0 |zamv
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 312:0 33:192 |zamw
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 345:192 59:0 |zamx
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 127:204
-    c 404:192 0:96 |zamy
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 404:288 0:96 |zamz
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 405:0 0:96 |zana
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 405:96 0:96 |zanb
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 405:192 0:96 |zanc
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 405:288 0:96 |zand
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:0 0:96 |zane
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 406:96 0:96 |zanf
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 406:192 0:96 |zang
+    c 189:288 0:96 |zamm
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:288 0:96 |zanh
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
+    c 189:0 0:96 |zamj
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 404:288 0:96 |zamz
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 129:192 59:0 |zamg
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 127:204
+    c 312:0 33:192 |zamw
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 405:96 0:96 |zanb
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 189:192 0:96 |zaml
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
     c 407:0 0:96 |zani
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 188:288 0:96 |zami
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 404:192 0:96 |zamy
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 760:0 63:0 |zanl
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 190:12
+    c 96:0 33:192 |zamf
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 272:0 40:0 |zamv
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 405:192 0:96 |zanc
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 31:0 1:0 |zamc
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 61:12
+    c 191:96 0:288 |zams
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 61:108
+    c 406:96 0:96 |zanf
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 188:192 0:96 |zamh
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 345:192 59:0 |zamx
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 127:204
+    c 1208:0 64:0 |zanm
+      lp 61:0 93:0
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 95:0 1:0 |zame
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 61:12
+    c 271:0 1:0 |zamu
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 61:12
+    c 191:0 0:96 |zamr
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 406:192 0:96 |zang
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 190:96 0:96 |zamo
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 407:96 0:288 |zanj
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 61:108
+    c 32:0 40:0 |zamd
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 192:0 40:0 |zamt
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 405:0 0:96 |zana
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 190:288 0:96 |zamq
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 405:288 0:96 |zand
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 190:0 0:96 |zamn
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
     c 408:0 40:0 |zank
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
-    c 760:0 63:0 |zanl
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 190:12
-    c 1208:0 64:0 |zanm
-      lp 61:0 93:0
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 1465:372 561:0 |zann
-      'samples/piano 0003 [2023-05-16 205718].aif'
   trk 18 bass |tao
-    c 31:0 1:0 |zanu
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:12
-    c 32:0 40:0 |zanv
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 95:0 1:0 |zanw
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:12
-    c 96:0 33:192 |zanx
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 129:192 59:0 |zany
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 127:204
-    c 188:192 0:96 |zanz
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
     c 188:288 0:96 |zaoa
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 189:0 0:96 |zaob
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 189:96 0:96 |zaoc
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 189:192 0:96 |zaod
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 189:288 0:96 |zaoe
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 190:0 0:96 |zaof
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 190:96 0:96 |zaog
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 190:192 0:96 |zaoh
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 190:288 0:96 |zaoi
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 191:0 0:96 |zaoj
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 191:96 0:288 |zaok
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:108
-    c 192:0 40:0 |zaol
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 271:0 1:288 |zaom
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:12
-    c 272:288 39:96 |zaon
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:300
-    c 312:0 33:192 |zaoo
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 62:12
-    c 345:192 59:0 |zaop
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 127:204
     c 404:192 0:96 |zaoq
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 404:288 0:96 |zaor
+    c 31:0 1:0 |zanu
       'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 405:0 0:96 |zaos
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 405:96 0:96 |zaot
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 405:192 0:96 |zaou
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 405:288 0:96 |zaov
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 406:0 0:96 |zaow
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 406:96 0:96 |zaox
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 186:108
-    c 406:192 0:96 |zaoy
+      o 61:12
+    c 191:0 0:96 |zaoj
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
     c 406:288 0:96 |zaoz
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
+    c 96:0 33:192 |zanx
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 190:96 0:96 |zaog
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 406:0 0:96 |zaow
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 345:192 59:0 |zaop
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 127:204
+    c 271:0 1:288 |zaom
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 61:12
+    c 129:192 59:0 |zany
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 127:204
+    c 190:0 0:96 |zaof
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 405:288 0:96 |zaov
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 189:96 0:96 |zaoc
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 405:0 0:96 |zaos
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 192:0 40:0 |zaol
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
     c 407:0 0:96 |zapa
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 186:108
-    c 407:96 0:288 |zapb
-      'samples/piano 0003 [2023-05-16 205718].aif'
-      o 61:108
-    c 408:0 40:0 |zapc
+    c 32:0 40:0 |zanv
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
+    c 190:288 0:96 |zaoi
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 406:192 0:96 |zaoy
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
     c 760:0 63:0 |zapd
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 190:12
+    c 189:0 0:96 |zaob
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 404:288 0:96 |zaor
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 312:0 33:192 |zaoo
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 407:96 0:288 |zapb
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 61:108
+    c 95:0 1:0 |zanw
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 61:12
+    c 190:192 0:96 |zaoh
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 406:96 0:96 |zaox
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
     c 1208:0 64:0 |zape
       lp 61:0 93:0
       'samples/piano 0003 [2023-05-16 205718].aif'
       o 62:12
+    c 188:192 0:96 |zanz
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 189:288 0:96 |zaoe
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 405:192 0:96 |zaou
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 272:288 39:96 |zaon
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:300
+    c 408:0 40:0 |zapc
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 62:12
+    c 191:96 0:288 |zaok
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 61:108
     c 1465:372 561:0 |zapf
       'samples/piano 0003 [2023-05-16 205718].aif'
+    c 189:192 0:96 |zaod
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
+    c 405:96 0:96 |zaot
+      'samples/piano 0003 [2023-05-16 205718].aif'
+      o 186:108
   trk 19 snare |tap
+    c 1016:0 1252:0 |zapw
+      lp 0:0 54:0
+      'samples/drums 0001 [2023-05-16 211417].aif'
+      o 40:0
     c 64:0 32:0 |zapm
-      lp 0:0 8:0
-      'samples/drums 0001 [2023-05-16 211417].aif'
-    c 96:0 16:0 |zapn
-      lp 0:0 8:0
-      'samples/drums 0001 [2023-05-16 211417].aif'
-    c 112:0 16:0 |zapo
       lp 0:0 8:0
       'samples/drums 0001 [2023-05-16 211417].aif'
     c 128:0 5:0 |zapp
       'samples/drums 0001 [2023-05-16 211417].aif'
-    c 192:0 32:0 |zapq
+    c 96:0 16:0 |zapn
       lp 0:0 8:0
       'samples/drums 0001 [2023-05-16 211417].aif'
-    c 304:0 8:0 |zapr
-      'samples/drums 0001 [2023-05-16 211417].aif'
-    c 312:0 16:0 |zaps
+    c 192:0 32:0 |zapq
       lp 0:0 8:0
       'samples/drums 0001 [2023-05-16 211417].aif'
     c 328:0 16:0 |zapt
       lp 0:0 8:0
       'samples/drums 0001 [2023-05-16 211417].aif'
+    c 112:0 16:0 |zapo
+      lp 0:0 8:0
+      'samples/drums 0001 [2023-05-16 211417].aif'
+    c 304:0 8:0 |zapr
+      'samples/drums 0001 [2023-05-16 211417].aif'
     c 344:0 5:0 |zapu
+      'samples/drums 0001 [2023-05-16 211417].aif'
+    c 312:0 16:0 |zaps
+      lp 0:0 8:0
       'samples/drums 0001 [2023-05-16 211417].aif'
     c 408:0 32:0 |zapv
       lp 0:0 8:0
       'samples/drums 0001 [2023-05-16 211417].aif'
-    c 1016:0 1252:0 |zapw
-      lp 0:0 54:0
-      'samples/drums 0001 [2023-05-16 211417].aif'
-      o 40:0
   trk 21 matriarch -m |taq
       lane 0
         c 208:0 5:253 |zapy
       lane 1
-        c 0:0 8:0 |zapz
-        c 8:0 8:0 |zaqa
-        c 16:0 8:0 |zaqb
-        c 24:0 8:0 |zaqc
         c 32:0 2:213 |zaqd
+        c 0:0 8:0 |zapz
+        c 24:0 8:0 |zaqc
+        c 16:0 8:0 |zaqb
+        c 8:0 8:0 |zaqa
         c 160:0 0:203 |zaqe
   trk 22 juno -m |tar
       lane 0
         c 208:0 5:253 |zaqf
       lane 1
-        c 0:0 8:0 |zaqg
-        c 8:0 8:0 |zaqh
         c 16:0 8:0 |zaqi
-        c 24:0 8:0 |zaqj
-        c 32:0 2:213 |zaqk
+        c 8:0 8:0 |zaqh
+        c 0:0 8:0 |zaqg
         c 160:0 0:203 |zaql
+        c 32:0 2:213 |zaqk
+        c 24:0 8:0 |zaqj
   trk 23 sub37 -m |tas
-    c 40:0 38:0 |zaqm
+    c 280:0 32:0 |zaqo
       lp 0:0 1:0
-      p x x x x x x x x x x x x x x x x _w37
+      p x x x x x x x x x x x x x x x x _w31
         v 100
         n A3
     c 128:0 72:0 |zaqn
@@ -1597,14 +1597,9 @@ sec song
       p x x x x x x x x x x x x x x x x _w71
         v 100
         n A3
-    c 280:0 32:0 |zaqo
+    c 40:0 38:0 |zaqm
       lp 0:0 1:0
-      p x x x x x x x x x x x x x x x x _w31
-        v 100
-        n A3
-    c 344:0 72:0 |zaqp
-      lp 0:0 1:0
-      p x x x x x x x x x x x x x x x x _w71
+      p x x x x x x x x x x x x x x x x _w37
         v 100
         n A3
     c 1016:0 16:0 |zaqq
@@ -1612,35 +1607,23 @@ sec song
       p x x x x x x x x x x x x x x x x _w15
         v 100
         n A3
+    c 344:0 72:0 |zaqp
+      lp 0:0 1:0
+      p x x x x x x x x x x x x x x x x _w71
+        v 100
+        n A3
       lane 0
         c 208:0 5:253 |zaqs
       lane 1
         c 0:0 8:0 |zaqt
-        c 8:0 8:0 |zaqu
-        c 16:0 8:0 |zaqv
-        c 24:0 8:0 |zaqw
-        c 32:0 2:213 |zaqx
         c 160:0 0:203 |zaqy
+        c 32:0 2:213 |zaqx
+        c 24:0 8:0 |zaqw
+        c 16:0 8:0 |zaqv
+        c 8:0 8:0 |zaqu
   trk 24 polybrute -m |tat
-    c 40:0 38:0 |zaqz
-      p _w6 _h _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _w16 _hd _x _s _s
-        v 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28
-        n F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3
-        t 1:7 -1:6 -2:2 -1:3 -3:-1 -3:-3 0:8 -3:4 1:10 . -3:2 -2:9 -1:4 -3:-2 0:7
-      p _w7 _xx _s xxd~s _h _xx _s _s xx~s _q q~s _w6 _h _xx _s xx _xxd _s xx _ww _qd _x _s _s xx _w19 _h _x
-        v 24 34 31 46 36 63
-        n A#4 G4 G4 G4 D4 F3
-        t 0:1 -3:3 0:8 -1:7 1:2 2:9
-    c 128:0 104:0 |zara
-      p _w19 _hd _xxd _s w _w7 _h _x q~x~s _hd _xxd _s w8~h~xx~s _w65 _h
-        v 9 38 59
-        n F4 F4 A3
-        t 0:2 -3:3 2:12
-      p _w28 _hd _s qd~s _w3 _h _xx _s q~x~s _w70 _hd _x _s
-        v 17 51
-        n F5 A4
-        t 1:6 2:4
     c 256:0 2:182 |zarb
+    c 728:0 288:0 |zard
     c 258:182 189:202 |zarc
       p _w5 _h w _hd _xx _s xx _ww hd~xx~s _hd _xxd _s _s w~xx _hd _xxd _s _s w _ww w _ww hd~x~s _w _xx _s ww~s _w _hd _xxd _s hd~xxd~s _h h~s _w _x _s _s xx~s _x _s _s xx _xx xx~s _w4 _xxd _s hd~xxd _s _s w~s _w _hd _xxd _s _s w6~s _hd _xxd _s w~x _w _hd _xxd _s w _w ww _ww _s hd~xxd _s w _ww hd~xxd~s _w _s _s hd~xxd _s w~s _w hd~xxd~s _s _s w~hd~xxd _s w~x _h _x _s _s xxd _x _s _s hd _xx xx _w _s _s hd~xxd w~x _h _xx _s xxd _w _xxd w _hd _x _s xx~s _w6 w _h _xx _s xxd _w _xx _s _s w3~s _xxd h _w _hd _s w _w w~hd _w22 _s _s ww~hd~xxd _w _s w~s _ww _hd _xxd _s w~s _w w~hd~xxd~s _w w _w _s hd~xxd~s _w h~xxd~s _xx _s xx _w4 ww~s _hd _xxd _s _s hd~xxd~s _ww w _hd w~s _hd _xxd _s ww~x _hd _xxd _s w _w w~s _hd _xx _s _s hd~xx _xx _s ww~s _w _hd _xxd _s _s w~s _hd _xxd _s w4~s _hd _xxd _s hd~xxd _ww _x w~xxd _h _xxd _s _s xx _w5 _hd _xxd _s w~hd~xx _w _x _s _s w _w8 _s _s
         v 116 111 100 107 108 113 102 111 105 121 108 100 108 108 124 108 121 111 124 100 113 113 121 119 127 93 113 103 105 85 114 127 100 111 88 100 113 98 105 111 97 111 105 95 93 105 97 127 105 100 100 116 99 119 121 111 121 95 119 108 121 97 97 97 113
@@ -1650,9 +1633,26 @@ sec song
         v 113 97 119 105 122 98 117 92 121 105 100 111 76 127 100 111 121 113 105 119 119 124 111 98 88 122 92 85 97 121 100 98 66 116 107 82 100 85 113 100 105 99 113 98 119 103 103 116 103 100 105 68 116 99 93 116 90 100 88
         n F2 D2 F2 D2 F2 D2 F2 D2 F2 D2 F2 F2 D2 E2 A2 E2 F2 A2 D2 F2 A2 F2 F2 F2 D2 E2 D2 F2 D2 F2 F2 E2 A2 E2 F2 D2 F2 A2 E2 A2 E2 D2 F2 A2 E2 F2 A2 E2 A2 E2 A2 E2 E2 A2 E2 F2 D2 F2 D2
         t -1:0 -3:-2 -1:5 -1:7 -1:5 2:8 2:2 -3:2 0:4 -1:3 2:8 1:4 1:5 -1:0 0:10 0:5 0:6 -2:-1 2:5 2:7 0:6 2:13 2:12 -1:-1 2:9 -2:5 0:10 2:11 0:5 0:6 -1:5 -1:4 -3:3 1:1 0:8 -1:0 -2:3 -1:3 -2:7 -2:2 -2:-2 2:4 -2:0 0:8 2:5 -1:9 -1:5 0:7 -3:3 2:11 -2:4 -1:-2 -3:2 1:2 -2:0 -2:3 2:12 -1:0 2:4
-    c 728:0 288:0 |zard
     c 1016:0 16:0 |zare
+    c 128:0 104:0 |zara
+      p _w19 _hd _xxd _s w _w7 _h _x q~x~s _hd _xxd _s w8~h~xx~s _w65 _h
+        v 9 38 59
+        n F4 F4 A3
+        t 0:2 -3:3 2:12
+      p _w28 _hd _s qd~s _w3 _h _xx _s q~x~s _w70 _hd _x _s
+        v 17 51
+        n F5 A4
+        t 1:6 2:4
     c 1032:0 57:0 |zarf
+    c 40:0 38:0 |zaqz
+      p _w6 _h _xx _s qd~x~s _q _s h~xx _xx _s _s q~s _xxd _s qd~x~s _w5 _h _x _s _s qd~s _s _s xx~s _x _s _s xxd _xx _s xx~s _s _s q _q _x _s q~s _x _s xxd _q _s _s xx _xx _s _s h~s _xx _s h~s _s _s ww~x~s _w16 _hd _x _s _s
+        v 3 23 21 35 28 10 31 21 35 8 65 33 10 68 28
+        n F4 A4 A4 F4 D4 A4 F4 F4 D4 B3 A3 A3 A3 A3 A3
+        t 1:7 -1:6 -2:2 -1:3 -3:-1 -3:-3 0:8 -3:4 1:10 . -3:2 -2:9 -1:4 -3:-2 0:7
+      p _w7 _xx _s xxd~s _h _xx _s _s xx~s _q q~s _w6 _h _xx _s xx _xxd _s xx _ww _qd _x _s _s xx _w19 _h _x
+        v 24 34 31 46 36 63
+        n A#4 G4 G4 G4 D4 F3
+        t 0:1 -3:3 0:8 -1:7 1:2 2:9
       lane 0
         c 208:0 5:253 |zari
         c 296:145 15:239 |zarj
@@ -1661,12 +1661,9 @@ sec song
             n G2 G2 G2 G2 A2 B2 C3 G2 G2 G2 F2 F2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2 E2
             t 1:9 -2:-1 2:8 1:6 1:3 -2:3 0:4 2:13 1:10 2:10 2:3 1:10 0:4 0:2 -3:1 -2:6 1:4 -3:-3 0:1 -3:-3 2:7 -1:8 -1:8 2:9 2:9 0:4 -1:6
       lane 1
-        c 0:0 8:0 |zark
-        c 8:0 8:0 |zarl
-        c 16:0 8:0 |zarm
         c 24:0 8:0 |zarn
-        c 32:0 2:213 |zaro
         c 160:0 0:203 |zarp
+        c 32:0 2:213 |zaro
         c 272:0 40:0 |zarq
           p _xxd _s xx~s _x _s _s xx _xx _s xx _x _s xx~s _x _s _s xx _xx xx~s _x _s xx _xx xx _xx xx _xx xx~s _x _s xx _xx xx _xx xx _xx xx _x _s _s xx _x _s _s xx _xx _s xx _x _s _s x~s _xx _s xx _qd _s _s x~s _x _s _s xx _xx xx _xx _s x~s _h _xxd x _xx _s _s x~s _xx _s xx _xx xx _x _s _s x~s _xx _s xx _xx _s xx _x _s _s x~s _xx _s _s xx _xx _s x~s _xx _s x _w6 _h _xxd _s s _h _s _s q _hd _s xxd _w _hd _s _s xxd _xxd _s qd~x _w _s _s xx _s xx~s _s xxd~s _w _qd _s _s xx _x x~s _x _s _s q~s _w _q _x _s xx _s xx~s _s _s q _w _qd _s x~s _x _s xx _x xxd _w _qd _x x~s _x _s _s xx _s _s qd _w _q _s _s x~s _s _s xx _s q _xxd xxd _w _s _s xx _s _s x~s _x q _s _s xxd~s _w _xx _s _s xx _s x~s _x xx _xx _s _s qd _hd _xxd _s _s xx~s _xxd _s h~xx _w _xxd xxd _s xx _s
             v 93 85 58 90 85 76 81 85 85 . 86 85 90 73 87 95 92 88 76 75 90 88 85 85 87 81 82 85 44 88 70 69 58 66 30 76 . 63 73 90 66 75 97 98 97 74 85 90 100 83 88 97 83 71 103 81 58 75 95 71 73 88 102 88 97 76 88 92 85 88
@@ -1676,6 +1673,9 @@ sec song
             v 76 85 . . 87
             n F2 F2 F2 B2 A2
             t -1:6 2:2 -1:6 3:14 2:13
+        c 8:0 8:0 |zarl
+        c 0:0 8:0 |zark
+        c 16:0 8:0 |zarm
       lane 2
         c 272:0 14:161 |zarr
           p _w _qd _x _s _s xx~s _s xx~s _w _h _xx _s xx _x xx _s h~x _w _x _s _s x~s _x xx _x qd~s _w8 _xxd _s
@@ -1712,47 +1712,27 @@ sec song
       lane 0
         c 208:0 5:253 |zarv
       lane 1
-        c 0:0 8:0 |zarw
-        c 8:0 8:0 |zarx
         c 16:0 8:0 |zary
+        c 160:0 0:203 |zasb
         c 24:0 8:0 |zarz
         c 32:0 2:213 |zasa
-        c 160:0 0:203 |zasb
+        c 8:0 8:0 |zarx
+        c 0:0 8:0 |zarw
   trk 26 juno -e |tav
       lane 0
         c 208:0 5:253 |zasc
       lane 1
-        c 0:0 8:0 |zasd
         c 8:0 8:0 |zase
-        c 16:0 8:0 |zasf
+        c 0:0 8:0 |zasd
+        c 160:0 0:203 |zasi
         c 24:0 8:0 |zasg
         c 32:0 2:213 |zash
-        c 160:0 0:203 |zasi
+        c 16:0 8:0 |zasf
   trk 27 heartbeat |taw
-    c 0:0 8:0 |zasj
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 8:0 8:0 |zask
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 16:0 8:0 |zasl
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 24:0 8:0 |zasm
+    c 264:0 8:0 |zasu
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 32:0 40:0 |zasn
       lp 0:0 16:0
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 72:0 24:0 |zaso
-      lp 0:0 16:0
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 96:0 16:0 |zasp
-      lp 0:0 16:0
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 112:0 16:0 |zasq
-      lp 0:0 16:0
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 128:0 6:0 |zasr
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 184:0 32:0 |zass
@@ -1760,10 +1740,14 @@ sec song
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 256:0 8:0 |zast
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 264:0 8:0 |zasu
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 272:0 40:0 |zasv
+    c 1016:0 1252:0 |zata
       lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 344:0 6:0 |zasy
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 128:0 6:0 |zasr
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 312:0 16:0 |zasw
@@ -1774,73 +1758,100 @@ sec song
       lp 0:0 16:0
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 344:0 6:0 |zasy
+    c 24:0 8:0 |zasm
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 272:0 40:0 |zasv
+      lp 0:0 16:0
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
+    c 8:0 8:0 |zask
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 16:0 8:0 |zasl
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 112:0 16:0 |zasq
+      lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 0:0 8:0 |zasj
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 400:0 32:0 |zasz
       lp 0:0 16:0
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 1016:0 1252:0 |zata
+    c 72:0 24:0 |zaso
+      lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 96:0 16:0 |zasp
       lp 0:0 16:0
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
   trk 28 heartbeat |tax
-    c 0:0 8:0 |zatc
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 8:0 8:0 |zatd
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 16:0 8:0 |zate
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 24:0 8:0 |zatf
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 32:0 40:0 |zatg
-      lp 0:0 16:0
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 72:0 24:0 |zath
-      lp 0:0 16:0
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 96:0 16:0 |zati
-      lp 0:0 16:0
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0
-    c 112:0 16:0 |zatj
+    c 312:0 16:0 |zatp
       lp 0:0 16:0
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 128:0 6:0 |zatk
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 184:0 32:0 |zatl
-      lp 0:0 16:0
+    c 24:0 8:0 |zatf
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 256:0 8:0 |zatm
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 264:0 8:0 |zatn
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-    c 272:0 40:0 |zato
-      lp 0:0 16:0
-      'samples/Kaiser Permanente San Francisco Medical Center.wav'
-      o 8:0 1s
-    c 312:0 16:0 |zatp
+    c 328:0 16:0 |zatq
       lp 0:0 16:0
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
-    c 328:0 16:0 |zatq
+    c 184:0 32:0 |zatl
+      lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 32:0 40:0 |zatg
       lp 0:0 16:0
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
     c 344:0 6:0 |zatr
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
+    c 256:0 8:0 |zatm
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 72:0 24:0 |zath
+      lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 0:0 8:0 |zatc
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 400:0 32:0 |zats
       lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 264:0 8:0 |zatn
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+    c 96:0 16:0 |zati
+      lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 8:0 8:0 |zatd
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
     c 1016:0 1252:0 |zatt
       lp 0:0 16:0
       'samples/Kaiser Permanente San Francisco Medical Center.wav'
       o 8:0
+    c 272:0 40:0 |zato
+      lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0 1s
+    c 112:0 16:0 |zatj
+      lp 0:0 16:0
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
+      o 8:0
+    c 16:0 8:0 |zate
+      'samples/Kaiser Permanente San Francisco Medical Center.wav'
   trk 29 29-Skaka |tay
+    c 328:0 16:0 |zauc
+      lp 0:0 1:0
+      p w _w15
+        v 100
+        n C4
+        .
+        v 100
+        n F4
+        .
+        v 100
+        n B4
     c 32:0 64:0 |zatv
       lp 0:0 1:0
       p w _w63
@@ -1852,9 +1863,53 @@ sec song
         .
         v 100
         n B4
+    c 400:0 7:96 |zaue
+      lp 0:0 1:0
+      p w _w6 _q
+        v 100
+        n C4
+        .
+        v 100
+        n F4
+        .
+        v 100
+        n B4
+    c 312:0 16:0 |zaub
+      lp 0:0 1:0
+      p w _w15
+        v 100
+        n C4
+        .
+        v 100
+        n F4
+        .
+        v 100
+        n B4
     c 96:0 16:0 |zatw
       lp 0:0 1:0
       p w _w15
+        v 100
+        n C4
+        .
+        v 100
+        n F4
+        .
+        v 100
+        n B4
+    c 344:0 6:0 |zaud
+      lp 0:0 1:0
+      p w _w5
+        v 100
+        n C4
+        .
+        v 100
+        n F4
+        .
+        v 100
+        n B4
+    c 272:0 40:0 |zaua
+      lp 0:0 1:0
+      p w _w39
         v 100
         n C4
         .
@@ -1885,64 +1940,20 @@ sec song
         .
         v 100
         n B4
+    c 1016:0 1252:0 |zaug
+      lp 0:0 1:0
+      p w _w1251
+        v 100
+        n C4
+        .
+        v 100
+        n F4
+        .
+        v 100
+        n B4
     c 176:0 40:0 |zatz
       lp 0:0 1:0
       p w _w39
-        v 100
-        n C4
-        .
-        v 100
-        n F4
-        .
-        v 100
-        n B4
-    c 272:0 40:0 |zaua
-      lp 0:0 1:0
-      p w _w39
-        v 100
-        n C4
-        .
-        v 100
-        n F4
-        .
-        v 100
-        n B4
-    c 312:0 16:0 |zaub
-      lp 0:0 1:0
-      p w _w15
-        v 100
-        n C4
-        .
-        v 100
-        n F4
-        .
-        v 100
-        n B4
-    c 328:0 16:0 |zauc
-      lp 0:0 1:0
-      p w _w15
-        v 100
-        n C4
-        .
-        v 100
-        n F4
-        .
-        v 100
-        n B4
-    c 344:0 6:0 |zaud
-      lp 0:0 1:0
-      p w _w5
-        v 100
-        n C4
-        .
-        v 100
-        n F4
-        .
-        v 100
-        n B4
-    c 400:0 7:96 |zaue
-      lp 0:0 1:0
-      p w _w6 _q
         v 100
         n C4
         .
@@ -1962,75 +1973,60 @@ sec song
         .
         v 100
         n B4
-    c 1016:0 1252:0 |zaug
-      lp 0:0 1:0
-      p w _w1251
-        v 100
-        n C4
-        .
-        v 100
-        n F4
-        .
-        v 100
-        n B4
   trk 31 Audio |taz
-    c 40:0 56:0 |zaui
+    c 408:0 24:0 |zaus
       lp 0:0 48:0
       'samples/Am - Moonrock [2023-04-26 202700].wav'
-      o 16:0
-    c 96:0 16:0 |zauj
-      'samples/Am - Moonrock [2023-04-26 202700].wav'
-      o 8:0
-    c 112:0 16:0 |zauk
-      'samples/Am - Moonrock [2023-04-26 202700].wav'
-      o 8:0
-    c 128:0 6:0 |zaul
+      o 40:0
+    c 392:0 15:0 |zaur
       'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 24:0
-    c 176:0 40:0 |zaum
+    c 312:0 16:0 |zauo
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
+      o 8:0
+    c 1016:0 1252:0 |zaut
       lp 0:0 48:0
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
+      o 40:0
+    c 344:0 6:0 |zauq
       'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 24:0
     c 280:0 32:0 |zaun
       'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 16:0
-    c 312:0 16:0 |zauo
+    c 112:0 16:0 |zauk
       'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 8:0
     c 328:0 16:0 |zaup
       'samples/Am - Moonrock [2023-04-26 202700].wav'
       o 8:0
-    c 344:0 6:0 |zauq
-      'samples/Am - Moonrock [2023-04-26 202700].wav'
-      o 24:0
-    c 392:0 15:0 |zaur
-      'samples/Am - Moonrock [2023-04-26 202700].wav'
-      o 24:0
-    c 408:0 24:0 |zaus
+    c 176:0 40:0 |zaum
       lp 0:0 48:0
       'samples/Am - Moonrock [2023-04-26 202700].wav'
-      o 40:0
-    c 1016:0 1252:0 |zaut
+      o 24:0
+    c 96:0 16:0 |zauj
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
+      o 8:0
+    c 128:0 6:0 |zaul
+      'samples/Am - Moonrock [2023-04-26 202700].wav'
+      o 24:0
+    c 40:0 56:0 |zaui
       lp 0:0 48:0
       'samples/Am - Moonrock [2023-04-26 202700].wav'
-      o 40:0
+      o 16:0
   trk 32 Audio |tba
-    c 32:0 64:0 |zauy
-      lp 0:0 32:0
-      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
-      o 8:0
-    c 96:0 16:0 |zauz
+    c 328:0 16:0 |zavf
       lp 0:0 32:0
       'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
+    c 344:0 6:0 |zavg
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
+      o 8:0
+    c 1016:0 1252:0 |zavj
+      lp 0:0 32:0
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
+      o 8:0
     c 112:0 16:0 |zava
-      lp 0:0 32:0
-      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
-      o 24:0
-    c 128:0 6:0 |zavb
-      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
-      o 8:0
-    c 176:0 40:0 |zavc
       lp 0:0 32:0
       'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
@@ -2042,64 +2038,75 @@ sec song
       lp 0:0 32:0
       'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
-    c 328:0 16:0 |zavf
-      lp 0:0 32:0
-      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
-      o 24:0
-    c 344:0 6:0 |zavg
-      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
-      o 8:0
     c 392:0 15:0 |zavh
       lp 0:0 32:0
       'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 24:0
+    c 96:0 16:0 |zauz
+      lp 0:0 32:0
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
+      o 24:0
+    c 128:0 6:0 |zavb
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
+      o 8:0
     c 408:0 24:0 |zavi
       'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
-    c 1016:0 1252:0 |zavj
+    c 32:0 64:0 |zauy
       lp 0:0 32:0
       'samples/Cm - Fire Inside [2023-04-26 202046].aif'
       o 8:0
+    c 176:0 40:0 |zavc
+      lp 0:0 32:0
+      'samples/Cm - Fire Inside [2023-04-26 202046].aif'
+      o 24:0
   trk 33 Audio |tbb
-    c 40:0 56:0 |zavl
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 16:0
-    c 96:0 16:0 |zavm
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 56:0
-    c 112:0 16:0 |zavn
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 56:0
-    c 128:0 6:0 |zavo
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 72:0
-    c 176:0 40:0 |zavp
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 120:0
-    c 280:0 32:0 |zavq
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 16:0
-    c 312:0 16:0 |zavr
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 56:0
-    c 328:0 16:0 |zavs
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 56:0
-    c 344:0 6:0 |zavt
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 72:0
-    c 392:0 15:0 |zavu
-      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
-      o 120:0
     c 408:0 24:0 |zavv
       'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 136:0
+    c 96:0 16:0 |zavm
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 56:0
+    c 176:0 40:0 |zavp
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 120:0
     c 1016:0 1252:0 |zavw
       lp 0:0 161:32
       'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
       o 40:0
+    c 280:0 32:0 |zavq
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 16:0
+    c 344:0 6:0 |zavt
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 72:0
+    c 112:0 16:0 |zavn
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 56:0
+    c 392:0 15:0 |zavu
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 120:0
+    c 128:0 6:0 |zavo
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 72:0
+    c 312:0 16:0 |zavr
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 56:0
+    c 40:0 56:0 |zavl
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 16:0
+    c 328:0 16:0 |zavs
+      'samples/Cm - Jazz Speaks [2023-04-26 202013].aif'
+      o 56:0
   trk 34 Audio |tbc
-    c 32:0 64:0 |zavy
+    c 408:0 24:0 |zawi
+      lp 0:0 16:0
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      o 8:0
+    c 128:0 6:0 |zawb
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      o 8:0
+    c 392:0 15:0 |zawh
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
@@ -2107,14 +2114,7 @@ sec song
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 112:0 16:0 |zawa
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 128:0 6:0 |zawb
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 176:0 40:0 |zawc
+    c 312:0 16:0 |zawe
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
@@ -2122,22 +2122,7 @@ sec song
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 312:0 16:0 |zawe
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 328:0 16:0 |zawf
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 344:0 6:0 |zawg
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 392:0 15:0 |zawh
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
-      o 8:0
-    c 408:0 24:0 |zawi
+    c 112:0 16:0 |zawa
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
@@ -2145,56 +2130,71 @@ sec song
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-  trk 36 matriarch |tbe
-    c 0:0 8:0 |zawl
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-    c 8:0 8:0 |zawm
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-    c 16:0 8:0 |zawn
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-    c 24:0 8:0 |zawo
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-    c 32:0 64:0 |zawp
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
+    c 344:0 6:0 |zawg
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
       o 8:0
-    c 96:0 16:0 |zawq
+    c 32:0 64:0 |zavy
+      lp 0:0 16:0
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      o 8:0
+    c 328:0 16:0 |zawf
+      lp 0:0 16:0
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      o 8:0
+    c 176:0 40:0 |zawc
+      lp 0:0 16:0
+      'samples/Cm - Jazz Speaks [2023-04-26 202017].aif'
+      o 8:0
+  trk 36 matriarch |tbe
+    c 328:0 16:0 |zawy
       'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
     c 112:0 16:0 |zawr
       'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
-    c 128:0 5:192 |zaws
+    c 24:0 8:0 |zawo
       'samples/matriarch 0006 [2023-05-16 205718].aif'
-      o 72:0
-    c 192:0 40:0 |zawt
+    c 728:0 224:0 |zaxb
       'samples/matriarch 0006 [2023-05-16 205718].aif'
-      o 136:0
-    c 256:0 8:0 |zawu
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-    c 264:0 8:0 |zawv
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-    c 272:0 40:0 |zaww
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-      o 8:0
+      o 200:0
     c 312:0 16:0 |zawx
       'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
-    c 328:0 16:0 |zawy
+    c 256:0 8:0 |zawu
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+    c 16:0 8:0 |zawn
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+    c 1016:0 1252:0 |zaxc
+      lp 0:0 561:0
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+      o 40:0
+    c 192:0 40:0 |zawt
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+      o 136:0
+    c 96:0 16:0 |zawq
       'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 56:0
     c 344:0 5:192 |zawz
       'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 72:0
+    c 272:0 40:0 |zaww
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+      o 8:0
+    c 32:0 64:0 |zawp
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+      o 8:0
+    c 8:0 8:0 |zawm
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+    c 264:0 8:0 |zawv
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+    c 128:0 5:192 |zaws
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
+      o 72:0
+    c 0:0 8:0 |zawl
+      'samples/matriarch 0006 [2023-05-16 205718].aif'
     c 408:0 40:0 |zaxa
       'samples/matriarch 0006 [2023-05-16 205718].aif'
       o 136:0
-    c 728:0 224:0 |zaxb
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-      o 200:0
-    c 1016:0 1252:0 |zaxc
-      lp 0:0 561:0
-      'samples/matriarch 0006 [2023-05-16 205718].aif'
-      o 40:0
       lane 0
         c 208:0 5:253 |zaxg
           'samples/Matriarch 0001 [2021-09-18 005750].aif'
@@ -2203,102 +2203,81 @@ sec song
           'samples/Matriarch 0001 [2021-09-18 010252].aif'
         c 8:0 8:0 |zaxi
           'samples/Matriarch 0001 [2021-09-18 010252].aif'
-        c 16:0 8:0 |zaxj
-          'samples/Matriarch 0001 [2021-09-18 010252].aif'
-        c 24:0 8:0 |zaxk
-          'samples/Matriarch 0001 [2021-09-18 010252].aif'
         c 32:0 2:213 |zaxl
           'samples/Matriarch 0001 [2021-09-18 010252].aif'
           o 8:0
+        c 16:0 8:0 |zaxj
+          'samples/Matriarch 0001 [2021-09-18 010252].aif'
         c 160:0 0:203 |zaxm
           'samples/Matriarch 0002 [2021-09-18 010314].aif'
+        c 24:0 8:0 |zaxk
+          'samples/Matriarch 0001 [2021-09-18 010252].aif'
   trk 37 sub37 |tbf
-    c 0:0 8:0 |zaxn
+    c 112:0 16:0 |zaxt
       'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 208:0
+      o 264:0
     c 8:0 8:0 |zaxo
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 208:0
-    c 16:0 8:0 |zaxp
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 208:0
-    c 24:0 8:0 |zaxq
       'samples/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
     c 32:0 64:0 |zaxr
       'samples/sub37 0003 [2023-05-16 205718].aif'
       o 216:0
-    c 96:0 16:0 |zaxs
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 264:0
-    c 112:0 16:0 |zaxt
+    c 328:0 16:0 |zaya
       'samples/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
     c 128:0 5:192 |zaxu
       'samples/sub37 0003 [2023-05-16 205718].aif'
       o 280:0
-    c 192:0 40:0 |zaxv
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 344:0
-    c 256:0 8:0 |zaxw
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 208:0
     c 264:0 8:0 |zaxx
       'samples/sub37 0003 [2023-05-16 205718].aif'
       o 208:0
-    c 272:0 40:0 |zaxy
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 216:0
-    c 312:0 16:0 |zaxz
+    c 96:0 16:0 |zaxs
       'samples/sub37 0003 [2023-05-16 205718].aif'
       o 264:0
-    c 328:0 16:0 |zaya
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 264:0
-    c 344:0 5:192 |zayb
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 280:0
-    c 408:0 40:0 |zayc
+    c 192:0 40:0 |zaxv
       'samples/sub37 0003 [2023-05-16 205718].aif'
       o 344:0
-    c 728:0 153:0 |zayd
-      'samples/sub37 0003 [2023-05-16 205718].aif'
-      o 408:0
     c 1016:0 1252:0 |zaye
       lp 208:0 561:0
       'samples/sub37 0003 [2023-05-16 205718].aif'
       o 248:0
+    c 272:0 40:0 |zaxy
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 216:0
+    c 256:0 8:0 |zaxw
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 208:0
+    c 728:0 153:0 |zayd
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 408:0
+    c 312:0 16:0 |zaxz
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 264:0
+    c 16:0 8:0 |zaxp
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 208:0
+    c 408:0 40:0 |zayc
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 344:0
+    c 0:0 8:0 |zaxn
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 208:0
+    c 24:0 8:0 |zaxq
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 208:0
+    c 344:0 5:192 |zayb
+      'samples/sub37 0003 [2023-05-16 205718].aif'
+      o 280:0
   trk 38 38-Surge |tbg
-    c 32:0 64:0 |zayi
-      lp 0:0 8:0
-      p w8 _w56
-        v 100
-        n A2
-    c 96:0 16:0 |zayj
-      lp 0:0 8:0
-      p w8 _w8
-        v 100
-        n A2
-    c 112:0 16:0 |zayk
-      lp 0:0 8:0
-      p w8 _w8
-        v 100
-        n A2
     c 128:0 8:0 |zayl
       p w8
         v 100
         n A2
-    c 184:0 48:0 |zaym
-      lp 0:0 8:0
-      p w8 _w40
+    c 344:0 8:0 |zayq
+      p w8
         v 100
         n A2
-    c 272:0 40:0 |zayn
-      lp 0:0 8:0
-      p w _w w _w37
-        v 100
-        n A2
-    c 312:0 16:0 |zayo
+    c 112:0 16:0 |zayk
       lp 0:0 8:0
       p w8 _w8
         v 100
@@ -2308,8 +2287,29 @@ sec song
       p w8 _w8
         v 100
         n A2
-    c 344:0 8:0 |zayq
-      p w8
+    c 96:0 16:0 |zayj
+      lp 0:0 8:0
+      p w8 _w8
+        v 100
+        n A2
+    c 312:0 16:0 |zayo
+      lp 0:0 8:0
+      p w8 _w8
+        v 100
+        n A2
+    c 32:0 64:0 |zayi
+      lp 0:0 8:0
+      p w8 _w56
+        v 100
+        n A2
+    c 272:0 40:0 |zayn
+      lp 0:0 8:0
+      p w _w w _w37
+        v 100
+        n A2
+    c 184:0 48:0 |zaym
+      lp 0:0 8:0
+      p w8 _w40
         v 100
         n A2
     c 400:0 48:0 |zayr
@@ -2318,21 +2318,21 @@ sec song
         v 100
         n A2
   trk 39 Audio |tbh
-    c 64:0 32:0 |zayt
+    c 304:0 8:0 |zayw
+      'samples/Am - Rabbits [2023-04-26 201509].aif'
+    c 112:0 16:0 |zayv
       lp 0:0 8:0
       'samples/Am - Rabbits [2023-04-26 201509].aif'
     c 96:0 16:0 |zayu
       lp 0:0 8:0
       'samples/Am - Rabbits [2023-04-26 201509].aif'
-    c 112:0 16:0 |zayv
-      lp 0:0 8:0
-      'samples/Am - Rabbits [2023-04-26 201509].aif'
-    c 304:0 8:0 |zayw
-      'samples/Am - Rabbits [2023-04-26 201509].aif'
-    c 312:0 16:0 |zayx
+    c 64:0 32:0 |zayt
       lp 0:0 8:0
       'samples/Am - Rabbits [2023-04-26 201509].aif'
     c 328:0 16:0 |zayy
+      lp 0:0 8:0
+      'samples/Am - Rabbits [2023-04-26 201509].aif'
+    c 312:0 16:0 |zayx
       lp 0:0 8:0
       'samples/Am - Rabbits [2023-04-26 201509].aif'
   trk 40 Audio |tbi
@@ -2340,23 +2340,11 @@ sec song
       lp 0:0 2:0
       'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 72:0 20:0 |zazb
-      lp 0:0 2:0
-      'samples/Am - Drone Driving [2023-04-26 200909].aif'
-      g 3.12
-    c 96:0 12:0 |zazc
-      lp 0:0 2:0
-      'samples/Am - Drone Driving [2023-04-26 200909].aif'
-      g 3.12
-    c 112:0 12:0 |zazd
-      lp 0:0 2:0
-      'samples/Am - Drone Driving [2023-04-26 200909].aif'
-      g 3.12
-    c 192:0 24:0 |zaze
-      lp 0:0 2:0
-      'samples/Am - Drone Driving [2023-04-26 200909].aif'
-      g 3.12
     c 300:0 32:0 |zazf
+      lp 0:0 2:0
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
+      g 3.12
+    c 408:0 24:0 |zazh
       lp 0:0 2:0
       'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
@@ -2364,7 +2352,19 @@ sec song
       lp 0:0 2:0
       'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
-    c 408:0 24:0 |zazh
+    c 72:0 20:0 |zazb
+      lp 0:0 2:0
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
+      g 3.12
+    c 112:0 12:0 |zazd
+      lp 0:0 2:0
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
+      g 3.12
+    c 96:0 12:0 |zazc
+      lp 0:0 2:0
+      'samples/Am - Drone Driving [2023-04-26 200909].aif'
+      g 3.12
+    c 192:0 24:0 |zaze
       lp 0:0 2:0
       'samples/Am - Drone Driving [2023-04-26 200909].aif'
       g 3.12
@@ -2374,12 +2374,15 @@ sec song
       'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 12:0
       g 0.16
-    c 96:0 15:336 |zazk
-      lp 0:0 16:0
+    c 400:0 8:0 |zazq
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      g 0.16
+    c 112:0 8:0 |zazl
       'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
-    c 112:0 8:0 |zazl
+    c 96:0 15:336 |zazk
+      lp 0:0 16:0
       'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
@@ -2390,38 +2393,35 @@ sec song
       'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 12:0
       g 0.16
+    c 328:0 8:0 |zazp
+      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
+      o 8:0
+      g 0.16
     c 312:0 15:336 |zazo
       lp 0:0 16:0
       'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
       o 8:0
       g 0.16
-    c 328:0 8:0 |zazp
-      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
-      o 8:0
-      g 0.16
-    c 400:0 8:0 |zazq
-      'samples/Bm - Berlin Breaks [2023-04-26 200908].aif'
-      g 0.16
   trk 42 Audio |tbk
-    c 0:0 96:0 |zazr
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 96:0 16:0 |zazs
-      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 112:0 16:0 |zazt
-      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 184:0 48:0 |zazu
-      lp 0:0 16:0
-      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
-      o 8:0
     c 256:0 56:0 |zazv
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
-    c 312:0 16:0 |zazw
-      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
     c 328:0 16:0 |zazx
       'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
+    c 312:0 16:0 |zazw
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
+    c 0:0 96:0 |zazr
+      lp 0:0 16:0
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
     c 400:0 48:0 |zazy
+      lp 0:0 16:0
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
+      o 8:0
+    c 112:0 16:0 |zazt
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
+    c 96:0 16:0 |zazs
+      'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
+    c 184:0 48:0 |zazu
       lp 0:0 16:0
       'samples/Cm - Jazz Speaks [2023-04-26 200911].aif'
       o 8:0
